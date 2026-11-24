@@ -1357,3 +1357,9 @@ body.search-open { overflow: hidden; }
 .reco summary:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 4px; border-radius: var(--radius-media); }
 .reco__body { margin-top: var(--space-lg); display: grid; gap: var(--space-md); }
 .wrap figure:not(.plate) > img { border-radius: var(--radius-media); }
+
+/* Le centre, point 13 : la photo d'Olivia part du haut du bloc et accompagne la lecture */
+@media (min-width: 56rem) {
+  .founder--page { align-items: start; }
+  .founder--page .founder__figure { position: sticky; top: calc(var(--bar-h) + var(--space-xl)); }
+}

@@ -125,7 +125,7 @@
         {
           "nom": "Thérapie par induction ionique (Papimi) - 1ʳᵉ séance",
           "description": "Des impulsions électromagnétiques pour soutenir la régénération et revitaliser l'organisme.",
-          "duree": 45,
+          "duree": 50,
           "prix": 60,
           "apres_consultation": true,
           "axes": [

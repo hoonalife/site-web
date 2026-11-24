@@ -125,7 +125,7 @@
         {
           "nom": "Ion induction therapy (Papimi) - 1st session",
           "description": "Electromagnetic pulses to support regeneration and revitalise the body.",
-          "duree": 45,
+          "duree": 50,
           "prix": 60,
           "apres_consultation": true,
           "axes": [
