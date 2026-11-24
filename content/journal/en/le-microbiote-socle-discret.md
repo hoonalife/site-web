@@ -4,12 +4,14 @@ description: Chewing, eating sitting down, choosing whole foods, drinking light 
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
-image_alt: A bowl of noodles with vegetables and fresh herbs, prepared by the hoona chef
+image_alt: A bowl of noodles with vegetables and fresh herbs, served at hoona
 image_caption: The guesthouse kitchen · hoona
 author: The hoona team
 cta_label: Book a consultation
-cta_url: soins.html
-cta_text: Bloating, heavy digestion, energy that comes and goes? The digestive health consultation reviews your plate and your habits, in 1h20.
+cta_url: consultation.html
+cta_text: Does your digestion feel heavy, or does your energy change from one day to the next? The naturopathy consultation reviews your plate and your habits with you. The Digestive balance day takes this further with care that revives your digestive rhythm.
+cta2_label: See the Digestive balance day
+cta2_url: journees.html#journee-digestive-balance
 ---
 
 Billions of bacteria live in our gut. They digest what we cannot digest ourselves, make vitamins, train our natural defences and talk to the brain all day long. At hoona, nutrition is the first of the 7 vitality axes, and the microbiome is its foundation: when it is doing well, energy, mood and immunity follow. When it suffers, you feel it in the belly first, then everywhere else.

@@ -222,7 +222,7 @@
         },
         {
           "nom": "Sauna privé",
-          "description": "Un sauna infrarouge pour soutenir la détox, apaiser les tensions et la circulation.",
+          "description": "Un sauna infrarouge pour soutenir la détox, apaiser les tensions et relancer la circulation.",
           "duree": 60,
           "prix": 40,
           "apres_consultation": true,

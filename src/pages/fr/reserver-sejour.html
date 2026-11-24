@@ -22,9 +22,10 @@ nav: SEJOURS
 
         <fieldset class="rsv__step">
           <legend><span class="rsv__num">1</span>La date du séjour</legend>
-          <div class="rsv__dates" data-dates>
+          <div class="rsv__dates dates--fold" data-dates>
 {{SEJOURS_OPTIONS}}
           </div>
+          <button type="button" class="link" data-dates-more>Voir toutes les dates</button>
           <p class="rsv__none muted" data-none hidden>Les prochaines dates sont en préparation. Écrivez-nous à <a href="mailto:hello@hoona.life">hello@hoona.life</a> pour être prévenu·e.</p>
           <p class="error" data-err="sejour"></p>
         </fieldset>
@@ -46,24 +47,28 @@ nav: SEJOURS
           <legend><span class="rsv__num">3</span>La chambre</legend>
           <div class="rsv__rooms" data-rooms>
             <label class="rsv__room">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="Agrandir la photo de la chambre confort"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="Une chambre à lit double, avec une tête de lit en lattes de bois, un couvre-lit bleu marine et une fenêtre sur les arbres" width="1800" height="1200" loading="lazy" decoding="async"></button>
               <input type="radio" name="chambre" value="confort" data-price="2950" data-label="Chambre confort" required>
               <span class="rsv__room-name">Chambre confort</span>
-              <span class="rsv__room-desc">Lit double ou twin, salle de bain privée.</span>
+              <span class="rsv__room-desc">xx m², lit double ou twin, salle de bain privée avec douche.</span>
               <span class="rsv__room-price">2 950 € <small>par personne</small></span>
             </label>
             <label class="rsv__room">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="Agrandir la photo de la chambre premium"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="Une chambre à lit double, avec une tête de lit en lattes de bois, un couvre-lit bleu marine et une fenêtre sur les arbres" width="1800" height="1200" loading="lazy" decoding="async"></button>
               <input type="radio" name="chambre" value="premium" data-price="3350" data-label="Chambre premium">
               <span class="rsv__room-name">Chambre premium</span>
-              <span class="rsv__room-desc">Plus spacieuse, vue sur le jardin.</span>
+              <span class="rsv__room-desc">xx m², plus spacieuse, vue sur le jardin, salle de bain privée avec douche, coin bureau avec fauteuil.</span>
               <span class="rsv__room-price">3 350 € <small>par personne</small></span>
             </label>
             <label class="rsv__room" data-min-people="2">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="Agrandir la photo de la chambre partagée"><img class="rsv__room-img" src="assets/img/maison-chambre-twin.webp" alt="Une chambre sous les combles avec deux lits simples en bois, des couvre-lits bleu marine et un bureau près de la fenêtre" width="1772" height="1181" loading="lazy" decoding="async"></button>
               <input type="radio" name="chambre" value="partagee" data-price="2650" data-label="Chambre partagée">
               <span class="rsv__room-name">Chambre partagée</span>
-              <span class="rsv__room-desc">À deux, dans la même chambre. Dès deux participants.</span>
+              <span class="rsv__room-desc">xx m², à deux dans la même chambre, salle de bain privée avec douche. Dès deux participants.</span>
               <span class="rsv__room-price">2 650 € <small>par personne</small></span>
             </label>
           </div>
+          <p class="muted" style="font-size:var(--text-sm)">Le tarif de 2 650 € correspond à la chambre partagée, à partir de deux participants.</p>
           <p class="error" data-err="chambre"></p>
         </fieldset>
 
@@ -118,9 +123,9 @@ nav: SEJOURS
           <div><dt>Séjour</dt><dd data-recap="sejour">à choisir</dd></div>
           <div><dt>Participants</dt><dd data-recap="personnes">1 personne</dd></div>
           <div><dt>Chambre</dt><dd data-recap="chambre">à choisir</dd></div>
-          <div><dt>Par personne</dt><dd data-recap="unit">·</dd></div>
+          <div><dt>Par personne</dt><dd data-recap="unit">selon la chambre</dd></div>
         </dl>
-        <p class="rsv__total"><span>Total</span><strong data-recap="total">·</strong></p>
+        <p class="rsv__total"><span>Total</span><strong data-recap="total">selon la chambre</strong></p>
         <p class="rsv__deposit muted" data-recap="deposit">Un acompte de 30 % confirme la réservation. Le solde se règle avant le séjour.</p>
 
         <input type="hidden" name="sejour_libelle" data-h="sejour_libelle">
@@ -155,10 +160,11 @@ nav: SEJOURS
     </div>
     <div class="stack">
       <div class="rows rows--compact">
-        <div class="row row--3"><span class="row__title">Hébergement</span><span class="row__desc">Quatre nuits dans notre maison d'hôtes, à quelques pas du centre, petit-déjeuner compris.</span><span class="row__meta">4 nuits</span></div>
-        <div class="row row--3"><span class="row__title">Consultations</span><span class="row__desc">Une avant votre séjour, une pendant, une de suivi après votre retour.</span><span class="row__meta">3 consultations</span></div>
-        <div class="row row--3"><span class="row__title">Soins et sessions</span><span class="row__desc">Une trentaine d'heures de massages, technologies de régénération, yoga, marche nordique et sound healing.</span><span class="row__meta"><span class="row__pill"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>30h</span></span></div>
-        <div class="row row--3"><span class="row__title">Alimentation</span><span class="row__desc">Pension complète, cuisine anti-inflammatoire préparée par notre chef.</span><span class="row__meta">pension complète</span></div>
+        <div class="row row--3"><span class="row__title">Hébergement</span><span class="row__desc">5 jours et 4 nuits dans notre maison d'hôtes dédiée, en chambre confort, premium ou partagée.</span><span class="row__meta">4 nuits</span></div>
+        <div class="row row--3"><span class="row__title">Consultations individuelles</span><span class="row__desc">Trois consultations vous accompagnent, une avant, une pendant et une après le séjour.</span><span class="row__meta">3 consultations</span></div>
+        <div class="row row--3"><span class="row__title">Soins personnalisés</span><span class="row__desc">Massages et technologies de régénération, choisis selon vos besoins.</span><span class="row__meta">une quinzaine</span></div>
+        <div class="row row--3"><span class="row__title">Sessions collectives</span><span class="row__desc">Yoga, sound healing, marche nordique et cercles de partage, en petit groupe.</span><span class="row__meta">une quinzaine</span></div>
+        <div class="row row--3"><span class="row__title">Alimentation</span><span class="row__desc">Une cuisine saine, savoureuse et anti-inflammatoire, validée par notre équipe pour soutenir votre microbiote.</span><span class="row__meta">pension complète</span></div>
       </div>
       <p class="muted" style="font-size:var(--text-sm)">Une question avant de réserver ? <a href="echange-decouverte.html">Un échange découverte de 20 minutes</a> avec l'équipe, ou <a href="tel:+32471250922" style="white-space:nowrap">+32 471 25 09 22</a>.</p>
     </div>

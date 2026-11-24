@@ -8,8 +8,10 @@ image_alt: A participant, eyes closed, breathing under the timber frame of the d
 image_caption: The dome · hoona
 author: The hoona team
 cta_label: See the yoga sessions
-cta_url: sessions.html
-cta_text: Louise and the team share this kind of breathing during the yoga sessions at the dome, from Yin to Kundalini. 25 € per session, the first one free with the code ENSEMBLE.
+cta_url: sessions.html#yoga
+cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. Your first session is free with the code ENSEMBLE. To go further, the Deep calm half day gives your nervous system real time for regeneration.
+cta2_label: Discover the half day
+cta2_url: journees.html#demi-deep-calm
 ---
 
 A longer exhale is one of the simplest ways to tell your body it is safe. When the breath going out lasts longer than the breath coming in, the nervous system receives a calming signal. No equipment, no special place: a chair, a bench or your bed will do.

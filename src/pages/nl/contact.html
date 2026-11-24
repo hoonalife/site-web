@@ -17,7 +17,8 @@ nav:
       <form class="form" data-demo novalidate data-success="Bedankt, je aanvraag is verstuurd. We nemen heel snel contact met je op.">
         <div>
           <label for="c-sujet">Je aanvraag gaat over</label>
-          <select class="field" id="c-sujet" name="sujet">
+          <select class="field" id="c-sujet" name="sujet" required aria-describedby="c-sujet-err">
+            <option value="" selected disabled hidden>Kies een onderwerp</option>
             <option value="sejour">Een immersieve retreat</option>
             <option value="bilan">Een holistische vitaliteitscheck</option>
             <option value="experience">Een halve dag</option>
@@ -26,6 +27,7 @@ nav:
             <option value="cadeau">Een cadeaubon</option>
             <option value="autre">Iets anders</option>
           </select>
+          <p class="error" id="c-sujet-err"></p>
         </div>
         <div class="form__row">
           <div>
@@ -64,6 +66,7 @@ nav:
         <p class="insert">Contacteer ons</p>
         <div class="contact-lines" style="font-size:var(--text-lg)">
           <a href="tel:+32471250922"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>+32 471 25 09 22</a>
+          <p class="muted" data-todo="horaires">Uren nog te bevestigen door het team.</p>
           <a href="mailto:hello@hoona.life"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>hello@hoona.life</a>
         </div>
       </div>
@@ -72,6 +75,9 @@ nav:
         <address style="font-style:normal">hoona<br>Elisabethlaan 6<br>3080 Tervuren, België</address>
         <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=hoona%20Elisabethlaan%206%203080%20Tervuren" rel="noopener">Openen in Google Maps</a></p>
       </div>
+      <figure class="team__figure" style="margin:0">
+        <img src="assets/img/lieu-centre.webp" alt="De gevel van het hoona-centrum" width="1800" height="771" loading="lazy" decoding="async">
+      </figure>
       <p class="muted" style="font-size:var(--text-sm)">Onze verzorgingen en consultaties gebeuren in het Nederlands, het Frans of het Engels; onze groepssessies en retreats in het Frans of het Engels.</p>
     </aside>
   </div>

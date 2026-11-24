@@ -7,9 +7,11 @@ image: assets/img/sejour-chambre.webp
 image_alt: Een kamer in het gastenhuis van hoona, eiken bed en licht uit de tuin
 image_caption: Het gastenhuis · Tervuren
 author: Het hoona-team
-cta_label: Een slaapconsultatie boeken
-cta_url: soins.html
-cta_text: De basis staat al drie weken en je nachten blijven kort? De slaapconsultatie bekijkt al je assen samen, in 1 u 20, in het centrum of online.
+cta_label: Een consultatie boeken
+cta_url: consultation.html
+cta_text: De basis staat al drie weken en je nachten blijven kort? De naturopathie-consultatie bekijkt je slaap in het licht van de zeven assen, in het centrum of online. In een groepssessie helpt Yoga Nidra je lichaam ook om de weg naar rust terug te vinden.
+cta2_label: Yoga Nidra bekijken
+cta2_url: sessions.html#s-yoga-nidra
 ---
 
 Een beetje uit je ritme sinds de klok een uur terugging? Dat is normaal, en het gaat voorbij. Je lichaam draait op een ritme van 24 uur en heeft één favoriet signaal om de klok gelijk te zetten: ochtendlicht. Zodra daglicht je ogen bereikt, weet je lichaam dat de dag begonnen is. Het schakelt zijn dagritme in en bereidt, in stilte, de volgende nacht al voor. De slaapcyclus begint dus... 's ochtends.

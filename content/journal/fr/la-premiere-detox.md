@@ -1,5 +1,5 @@
 ---
-title: La première détox, c'est d'arrêter de s'intoxiquer
+title: La première détox, c'est de ne plus s'intoxiquer
 description: Avant les cures et les jus verts, un tri dans l'assiette, la salle de bain et l'armoire à compléments. Puis un geste simple pour soutenir le foie : une bouillotte, trente minutes.
 date: 2026-10-19
 axes: [detox, nutrition]
@@ -7,9 +7,11 @@ image: assets/img/espace-soins.webp
 image_alt: Une réflexologie plantaire dans l'espace Soins de hoona
 image_caption: L'espace Soins · hoona
 author: L'équipe hoona
-cta_label: Découvrir les soins détox
-cta_url: soins.html
-cta_text: Cataplasme du foie, bain aux sels de magnésium, sauna privé, hydrothérapie du côlon : les soins qui soutiennent les émonctoires, à la carte au centre, dès 30 €.
+cta_label: Réserver une consultation
+cta_url: consultation.html
+cta_text: Pour savoir ce qui soutiendra vraiment vos émonctoires, nous vous invitons à commencer par une consultation de naturopathie. Elle vous ouvre ensuite l’accès aux soins détox du centre. La journée Prévention naturelle réunit déjà plusieurs de ces soins, de la thérapie Papimi au sauna privé.
+cta2_label: Voir la journée Prévention naturelle
+cta2_url: journees.html#journee-prevention-naturelle
 ---
 
 Le mot « détox » est partout, souvent vendu en bouteille. Chez hoona, nous partons d'une évidence un peu moins glamour : le corps possède déjà tout ce dont il a besoin pour éliminer. Foie, reins, intestins, peau, poumons, les émonctoires font ce travail jour et nuit. La question n'est pas de les remplacer, mais d'arrêter de les surcharger, puis de leur donner un coup de main.

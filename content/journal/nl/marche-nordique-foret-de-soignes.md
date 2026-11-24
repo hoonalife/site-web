@@ -8,8 +8,10 @@ image_alt: Een groep nordic walkers onder de bomen van het park van Tervuren
 image_caption: Nordic walking · park van Tervuren
 author: Het hoona-team
 cta_label: Meewandelen
-cta_url: sessions.html
-cta_text: Dinsdag om 9.30 u en donderdag om 12.30 u, vertrek aan het centrum, stokken inbegrepen. 15 € per sessie, de eerste gratis met de code ENSEMBLE.
+cta_url: sessions.html#s-nordic-walking
+cta_text: We wandelen samen op dinsdag om 9.30 u en op donderdag om 12.30 u, met vertrek aan het centrum. De stokken zijn inbegrepen en je eerste sessie krijg je cadeau met de code ENSEMBLE. Met een cadeaubon van hoona kun je ook iemand een initiatie schenken.
+cta2_label: Een initiatie schenken
+cta2_url: bon-cadeau.html
 ---
 
 Beweging is een van de 7 vitaliteitsassen van hoona, en de eenvoudigste om in gang te zetten. Geen fitnesszaal, geen abonnement: een paar stokken, goede schoenen en een pad. In Tervuren begint het pad aan de deur van het centrum en loopt het het Zoniënwoud in.

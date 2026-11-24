@@ -7,9 +7,11 @@ image: assets/img/espace-soins.webp
 image_alt: Foot reflexology in the hoona care space
 image_caption: The care space · hoona
 author: The hoona team
-cta_label: Discover the detox care
-cta_url: soins.html
-cta_text: Liver poultice, magnesium salt bath, private sauna, colon hydrotherapy. The care that supports the body's elimination organs, à la carte at the centre, from 30 €.
+cta_label: Book a consultation
+cta_url: consultation.html
+cta_text: To find out what will truly support your elimination organs, we invite you to begin with a naturopathy consultation. It then opens access to the centre’s detox care. The Natural prevention day already brings several of these together, from Papimi therapy to the private sauna.
+cta2_label: See the Natural prevention day
+cta2_url: journees.html#journee-natural-prevention
 ---
 
 The word "detox" is everywhere, often sold in a bottle. At hoona, we start from a slightly less glamorous fact: the body already has everything it needs to eliminate. Liver, kidneys, intestines, skin, lungs, the elimination organs do this work day and night. The question is not how to replace them, but how to stop overloading them, and then how to lend them a hand.

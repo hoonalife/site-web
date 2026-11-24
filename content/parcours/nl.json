@@ -6,7 +6,7 @@
       "num": "01",
       "nom": "Uit de uitputting komen",
       "titre": "Uit de uitputting en je zenuwstelsel tot rust brengen",
-      "chapeau": "Een vermoeidheid die zich nestelt, een slaap die niet herstelt, een hoofd dat niet meer stopt. Je blijft alles draaiende houden en je begint jezelf onderweg kwijt te raken.",
+      "chapeau": "De vermoeidheid nestelt zich, je slaap herstelt niet meer en je hoofd stopt niet meer. Je blijft alles draaiende houden en je begint jezelf onderweg kwijt te raken.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_alt": "Een deelneemster ademt met gesloten ogen onder het houten dak van de dome",
       "image_caption": "De dome · hoona",
@@ -42,7 +42,7 @@
         {
           "phase": "experimenter",
           "titre": "De dag « Diepe ontspanning »",
-          "texte": "Je begint met een naturopathie-consultatie van 1u30, daarna ontvang je een massage van een uur, IHHT met Mitovit, QRS en Airnergy, infraroodlicht en een bad met magnesiumzout, met een lunch in het centrum.",
+          "texte": "Je begint met een naturopathie-consultatie van 1u20, daarna ontvang je een massage van een uur, IHHT met Mitovit, QRS en Airnergy, infraroodlicht en een bad met magnesiumzout, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-diepe-ontspanning",
           "prix": "368 €"
@@ -50,9 +50,9 @@
         {
           "phase": "immerger",
           "titre": "Vijf dagen om alles neer te leggen",
-          "texte": "Wanneer de vermoeidheid zich heeft genesteld, geeft de immersieve retreat je lichaam de tijd die een halve dag niet kan geven, met vier nachten, consultaties, verzorgingen, sessies en ontstekingsremmende keuken.",
-          "label": "De verblijven bekijken",
-          "url": "sejours.html",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "label": "De data bekijken",
+          "url": "sejours.html#dates",
           "prix": "vanaf 2 650 €"
         }
       ],
@@ -80,16 +80,16 @@
       "num": "02",
       "nom": "Een comfortabele spijsvertering terugvinden",
       "titre": "Opnieuw een comfortabele spijsvertering vinden",
-      "chapeau": "Een opgeblazen gevoel, terugkerend ongemak, een grillige spijsvertering. De buik spreekt als eerste, en vaak lang voor de rest. We luisteren er samen met jou naar.",
+      "chapeau": "Wanneer een opgeblazen gevoel, ongemak en een grillige spijsvertering blijven terugkomen, is het vaak de buik die als eerste spreekt. We luisteren er samen met jou naar.",
       "image": "assets/img/chemin-digestif.webp",
-      "image_alt": "Een kom noedels met groenten en verse kruiden, bereid door de chef van hoona",
+      "image_alt": "Een kom noedels met groenten en verse kruiden, geserveerd bij hoona",
       "image_caption": "De keuken van het gastenhuis · hoona",
       "signaux": [
-        "Een opgeblazen gevoel na de maaltijd, ook een lichte.",
-        "Onregelmatige stoelgang, een zwaar gevoel, reflux.",
-        "Een schommelende energie en zin in suiker in de namiddag.",
-        "Normale labouitslagen, en toch.",
-        "Een spijsvertering die ontregeld raakt zodra de stress oploopt."
+        "Je voelt je opgeblazen na de maaltijd, ook al is het maar licht.",
+        "Je stoelgang is onregelmatig, met een zwaar gevoel of reflux.",
+        "Je energie schommelt en je hebt in de namiddag zin in suiker.",
+        "Je labouitslagen zijn normaal en toch blijft het ongemak.",
+        "Je spijsvertering raakt ontregeld zodra de stress oploopt."
       ],
       "axes": [
         "nutrition",
@@ -116,7 +116,7 @@
         {
           "phase": "experimenter",
           "titre": "De dag « Spijsverteringsbalans »",
-          "texte": "Je begint met een naturopathie-consultatie van 1u30, daarna ontvang je Indiba op de buik, Chi Nei Tsang of reflexologie, Papimi, een leverkompres en infraroodlicht, met een lunch in het centrum.",
+          "texte": "Je begint met een naturopathie-consultatie van 1u20, daarna ontvang je Indiba op de buik, Chi Nei Tsang of reflexologie, Papimi, een leverkompres en infraroodlicht, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-spijsverteringsbalans",
           "prix": "431 €"
@@ -124,9 +124,9 @@
         {
           "phase": "immerger",
           "titre": "De immersieve retreat van vijf dagen",
-          "texte": "Je verblijft vier nachten in het gastenhuis, met ontstekingsremmende keuken bij elke maaltijd, consultaties, verzorgingen en sessies. Zo krijg je de tijd om andere gewoonten te installeren, ver van het dagelijks leven.",
-          "label": "De verblijven bekijken",
-          "url": "sejours.html",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "label": "De data bekijken",
+          "url": "sejours.html#dates",
           "prix": "vanaf 2 650 €"
         }
       ],
@@ -196,7 +196,7 @@
         {
           "phase": "immerger",
           "titre": "De immersieve retreat van vijf dagen",
-          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in het gastenhuis, met consultaties, verzorgingen, sessies en volpension. Zo krijg je de tijd om los te laten en met een nieuw ritme naar huis te gaan.",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
           "label": "De data bekijken",
           "url": "sejours.html#dates",
           "prix": "vanaf 2 650 €"
@@ -226,7 +226,7 @@
       "num": "04",
       "nom": "Voorkomen en ontgiften",
       "titre": "Actief voorkomen en ontgiften",
-      "chapeau": "Zorg dragen voor je vitaliteit terwijl het goed met je gaat, zodat dat zo blijft. Er is niets slimmer dan voor je gezondheid te zorgen voordat je lichaam gaat protesteren.",
+      "chapeau": "We nodigen je uit om nu al zorg te dragen voor je vitaliteit, zodat ze blijft. Zoals Olivia zegt: “Er is niets slimmers dan voor je gezondheid te zorgen wanneer het goed met je gaat.”",
       "image": "assets/img/chemin-prevenir.webp",
       "image_alt": "Een groep beoefent Nordic walking onder de bomen van het park van Tervuren",
       "image_caption": "Nordic walking · park van Tervuren",
@@ -262,7 +262,7 @@
         {
           "phase": "experimenter",
           "titre": "De dag « Natuurlijke preventie »",
-          "texte": "Je begint met een naturopathie-consultatie van 1u30, daarna volg je Papimi, QRS en Airnergy, de privésauna, een voetbad met magnesiumzout, infraroodlicht en een massage van een uur, met een lunch in het centrum.",
+          "texte": "Je begint met een naturopathie-consultatie van 1u20, daarna volg je Papimi, QRS en Airnergy, de privésauna, een voetbad met magnesiumzout, infraroodlicht en een massage van een uur, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-natuurlijke-preventie",
           "prix": "422 €"
@@ -270,9 +270,9 @@
         {
           "phase": "immerger",
           "titre": "De immersieve retreat van vijf dagen",
-          "texte": "Vijf dagen om een stap voor te blijven, met vier nachten in het gastenhuis, consultaties, verzorgingen, beweging en ontstekingsremmende keuken. Preventie op groot formaat.",
-          "label": "De verblijven bekijken",
-          "url": "sejours.html",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "label": "De data bekijken",
+          "url": "sejours.html#dates",
           "prix": "vanaf 2 650 €"
         }
       ],

@@ -224,6 +224,123 @@
     if (!m.querySelector("[data-start]:not(.is-past)")) m.hidden = true;
   });
 
+  /* ---------- Lignes de catalogue repliables (soins, sessions, journées, parcours) ----------
+     Sur mobile, chaque ligne .row--fold se replie sur son titre, sa durée (et ses horaires) et son prix ;
+     le toucher sur le titre ou le chevron déplie la description et les boutons. Sur ordinateur, rien ne change. */
+  var foldRows = [].slice.call(document.querySelectorAll(".row--fold, [data-collapsible] .row--soin"));
+  if (foldRows.length) {
+    var foldMq = window.matchMedia("(max-width: 59.99rem)");
+    var foldLabel = { fr: "Détails", nl: "Details", en: "Details" }[doc.lang] || "Détails";
+    var setFold = function (on) {
+      foldRows.forEach(function (it) {
+        var title = it.querySelector(".row__title");
+        if (!title) return;
+        var btn = title.querySelector(".row__toggle"), link = title.querySelector(".row__link");
+        if (on && !btn) {
+          btn = document.createElement("button");
+          btn.type = "button"; btn.className = "row__toggle"; btn.setAttribute("aria-expanded", "false");
+          if (link) {
+            /* Le titre est un lien vers la page dédiée : il reste cliquable, seul le chevron déplie. */
+            btn.className += " row__toggle--icon";
+            btn.setAttribute("aria-label", foldLabel);
+          } else {
+            while (title.firstChild) btn.appendChild(title.firstChild);
+          }
+          title.appendChild(btn);
+          it.classList.add("is-collapsed");
+          btn.addEventListener("click", function () {
+            btn.setAttribute("aria-expanded", String(!it.classList.toggle("is-collapsed")));
+          });
+        } else if (!on && btn) {
+          if (!link) while (btn.firstChild) title.insertBefore(btn.firstChild, btn);
+          btn.parentNode.removeChild(btn);
+          it.classList.remove("is-collapsed");
+        }
+      });
+    };
+    setFold(foldMq.matches);
+    (foldMq.addEventListener ? foldMq.addEventListener("change", function (ev) { setFold(ev.matches); }) : foldMq.addListener(function (ev) { setFold(ev.matches); }));
+    /* Lien vers une ligne repliée hors catalogue filtrable (journées, parcours) : on la déplie avant d'y aller.
+       Dans un catalogue [data-catalogue], c'est sa propre fonction reveal (plus bas) qui s'en charge. */
+    var foldReveal = function () {
+      var id = window.location.hash.slice(1);
+      var el = id && document.getElementById(id);
+      if (!el || foldRows.indexOf(el) === -1 || (el.closest && el.closest("[data-catalogue]"))) return;
+      var box = el.closest && el.closest("details");
+      if (box) box.open = true;
+      var tg = el.querySelector(".row__toggle");
+      if (tg && el.classList.contains("is-collapsed")) tg.click();
+      el.scrollIntoView({ block: "start" });
+    };
+    window.addEventListener("hashchange", foldReveal);
+    if (window.location.hash) foldReveal();
+  }
+
+  /* ---------- Séjours : les dates au-delà de la sixième se déplient d'un bouton [data-dates-more] placé après un élément .dates--fold (ul.dates sur l’accueil, div.cal sur la page séjours) ---------- */
+  [].forEach.call(document.querySelectorAll("[data-dates-more]"), function (more) {
+    var list = more.previousElementSibling;
+    while (list && !(list.matches && list.matches(".dates--fold"))) list = list.previousElementSibling;
+    if (!list) return;
+    /* Les dates au-delà de la sixième, tous mois confondus, reçoivent is-extra ; un mois qui n'a que des dates masquées aussi. */
+    /* Les dates passées (retirées plus bas) ne comptent pas ; sur la page Réserver, les dates sont des .rsv__date et non des li. */
+    var today = new Date().toISOString().slice(0, 10);
+    var items = [].filter.call(list.querySelectorAll("li, .rsv__date"), function (el) {
+      return !(el.parentNode && el.getAttribute("data-start") && el.getAttribute("data-start") < today);
+    });
+    if (items.length <= 6) { more.hidden = true; return; }
+    [].forEach.call(items, function (li, i) { if (i >= 6) li.classList.add("is-extra"); });
+    [].forEach.call(list.querySelectorAll(".cal__month"), function (m) {
+      if (!m.querySelector("li:not(.is-extra)")) m.classList.add("is-extra");
+    });
+    var openLabel = more.innerHTML, lessLabel = { fr: "Voir moins", nl: "Minder tonen", en: "Show less" }[doc.lang] || "Voir moins";
+    if (!list.id) list.id = "dates-fold";
+    more.setAttribute("aria-controls", list.id);
+    more.setAttribute("aria-expanded", "false");
+    more.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var open = !list.classList.contains("is-open");
+      list.classList.toggle("is-open", open);
+      more.setAttribute("aria-expanded", String(open));
+      if (open) more.textContent = lessLabel; else more.innerHTML = openLabel;
+    });
+    /* Une date déjà choisie (lien ?sejour=) parmi les dates repliées : la liste s'ouvre pour la montrer. */
+    if (list.querySelector(".is-extra input:checked")) more.click();
+  });
+
+  /* ---------- Visionneuse : un bouton [data-zoom] qui contient une image l'ouvre en grand dans un <dialog>.
+     Échap ou le bouton Fermer la referment, un clic hors de l'image aussi ; le focus revient au bouton d'origine. ---------- */
+  var zooms = document.querySelectorAll("[data-zoom]");
+  if (zooms.length && typeof HTMLDialogElement === "function") {
+    var closeLabel = { fr: "Fermer", nl: "Sluiten", en: "Close" }[T.lang] || "Fermer";
+    var box = document.createElement("dialog");
+    box.className = "lightbox";
+    box.innerHTML = '<button class="lightbox__close" type="button" aria-label="' + closeLabel + '">&times;</button>' +
+      '<img class="lightbox__img" alt="">';
+    document.body.appendChild(box);
+    var boxImg = box.querySelector(".lightbox__img"), opener = null;
+    box.querySelector(".lightbox__close").addEventListener("click", function () { box.close(); });
+    box.addEventListener("click", function (ev) { if (ev.target === box) box.close(); });
+    box.addEventListener("close", function () {
+      doc.classList.remove("has-lightbox");
+      if (opener) opener.focus();
+    });
+    [].forEach.call(zooms, function (btn) {
+      btn.addEventListener("click", function (ev) {
+        var img = btn.querySelector("img");
+        if (!img) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        opener = btn;
+        boxImg.src = img.currentSrc || img.src;
+        boxImg.alt = img.alt;
+        box.setAttribute("aria-label", img.alt || btn.getAttribute("aria-label") || "");
+        doc.classList.add("has-lightbox");
+        box.showModal();
+        box.querySelector(".lightbox__close").focus();
+      });
+    });
+  }
+
   /* ---------- Catalogues (soins, sessions) : axes, recherche, compteurs ---------- */
   var catalogue = document.querySelector("[data-catalogue]");
   if (catalogue) {
@@ -368,39 +485,7 @@
       tabs.forEach(function (tb) { tb.addEventListener("click", function () { setCurrent(tb); }); });
     }
 
-    /* Sur mobile, chaque soin se replie sur son titre, sa durée et son prix ; le toucher déplie la description et les boutons. */
-    if (catalogue.hasAttribute("data-collapsible")) {
-      var mq = window.matchMedia("(max-width: 59.99rem)");
-      var collapsible = function (on) {
-        items.forEach(function (it) {
-          var title = it.querySelector(".row__title");
-          if (!title) return;
-          var btn = title.querySelector(".row__toggle"), link = title.querySelector(".row__link");
-          if (on && !btn) {
-            btn = document.createElement("button");
-            btn.type = "button"; btn.className = "row__toggle"; btn.setAttribute("aria-expanded", "false");
-            if (link) {
-              /* Le titre est un lien vers la page dédiée : il reste cliquable, seul le chevron déplie. */
-              btn.className += " row__toggle--icon";
-              btn.setAttribute("aria-label", { fr: "Détails", nl: "Details", en: "Details" }[document.documentElement.lang] || "Détails");
-            } else {
-              while (title.firstChild) btn.appendChild(title.firstChild);
-            }
-            title.appendChild(btn);
-            it.classList.add("is-collapsed");
-            btn.addEventListener("click", function () {
-              btn.setAttribute("aria-expanded", String(!it.classList.toggle("is-collapsed")));
-            });
-          } else if (!on && btn) {
-            while (btn.firstChild) title.appendChild(btn.firstChild);
-            btn.parentNode.removeChild(btn);
-            it.classList.remove("is-collapsed");
-          }
-        });
-      };
-      collapsible(mq.matches);
-      (mq.addEventListener ? mq.addEventListener("change", function (ev) { collapsible(ev.matches); }) : mq.addListener(function (ev) { collapsible(ev.matches); }));
-    }
+    /* Le repli mobile des lignes est commun à tous les catalogues : voir « Lignes de catalogue repliables » plus haut. */
 
     /* Un lien vers une ligne (agenda, article) : la ligne est filtrée ou repliée ? On la rend visible avant d'y aller. */
     var reveal = function () {
@@ -441,11 +526,14 @@
     });
   });
 
-  /* ---------- Bande d'avis : flèches précédent / suivant ---------- */
+  /* ---------- Bande d'avis et de témoignages vidéo (.quotes ou .vt-grid dans [data-quotes]) : flèches précédent / suivant ---------- */
   [].forEach.call(document.querySelectorAll("[data-quotes]"), function (wrap) {
-    var strip = wrap.querySelector(".quotes"), prev = wrap.querySelector("[data-prev]"), next = wrap.querySelector("[data-next]");
+    var strip = wrap.querySelector(".quotes, .vt-grid"), prev = wrap.querySelector("[data-prev]"), next = wrap.querySelector("[data-next]");
     if (!strip || !prev || !next) return;
-    function step() { var card = strip.querySelector(".quote"); return card ? card.getBoundingClientRect().width + 16 : strip.clientWidth; }
+    function step() {
+      var card = strip.querySelector(".quote, .vt"), gap = parseFloat(getComputedStyle(strip).columnGap) || 16;
+      return card ? card.getBoundingClientRect().width + gap : strip.clientWidth;
+    }
     function sync() {
       wrap.classList.toggle("has-nav", strip.scrollWidth > strip.clientWidth + 4);
       prev.disabled = strip.scrollLeft <= 2;

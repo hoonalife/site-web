@@ -7,9 +7,11 @@ image: assets/img/espace-soins.webp
 image_alt: Voetreflexologie in de verzorgingsruimte van hoona
 image_caption: De verzorgingsruimte · hoona
 author: Het hoona-team
-cta_label: De detoxverzorgingen ontdekken
-cta_url: soins.html
-cta_text: Leverkompres, magnesiumzoutbad, privésauna, darmspoeling. De verzorgingen die de uitscheidingsorganen van het lichaam steunen, à la carte in het centrum, vanaf 30 €.
+cta_label: Een consultatie boeken
+cta_url: consultation.html
+cta_text: Wil je weten wat je uitscheidingsorganen echt ondersteunt, dan nodigen we je uit om te beginnen met een naturopathie-consultatie. Daarna krijg je toegang tot de detoxverzorgingen van het centrum. De dag Natuurlijke preventie brengt er al meerdere samen, van de Papimi-therapie tot de privésauna.
+cta2_label: De dag Natuurlijke preventie bekijken
+cta2_url: journees.html#journee-natuurlijke-preventie
 ---
 
 Het woord « detox » is overal, vaak verkocht in een flesje. Bij hoona vertrekken we van een iets minder glamoureuze vaststelling: het lichaam heeft al alles wat het nodig heeft om te elimineren. Lever, nieren, darmen, huid, longen, de uitscheidingsorganen doen dat werk dag en nacht. De vraag is niet hoe we ze vervangen, maar hoe we ophouden ze te overbelasten, en hoe we ze daarna een handje helpen.

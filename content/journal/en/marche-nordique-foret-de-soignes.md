@@ -8,8 +8,10 @@ image_alt: A Nordic walking group under the trees of Tervuren park
 image_caption: Nordic walking · Tervuren park
 author: The hoona team
 cta_label: Join a Nordic walk
-cta_url: sessions.html
-cta_text: Tuesdays at 9:30 and Thursdays at 12:30, leaving from the centre, poles provided. 15 € per session, the first one free with the code ENSEMBLE.
+cta_url: sessions.html#s-nordic-walking
+cta_text: We walk together on Tuesdays at 9:30 and Thursdays at 12:30, leaving from the centre. Poles are provided and your first session is free with the code ENSEMBLE. You can also give someone an introduction with a hoona gift voucher.
+cta2_label: Give an introduction
+cta2_url: bon-cadeau.html
 ---
 
 Movement is one of the 7 hoona vitality axes, and the simplest one to set in motion. No gym, no membership: a pair of poles, good shoes and a path. In Tervuren, the path starts at the door of the centre and enters the Sonian Forest.

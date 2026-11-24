@@ -4,12 +4,14 @@ description: Mastiquer, manger assis, choisir des aliments bruts, boire une eau 
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
-image_alt: Un bol de nouilles aux légumes et herbes fraîches, préparé par le chef de hoona
+image_alt: Un bol de nouilles aux légumes et herbes fraîches, servi chez hoona
 image_caption: La cuisine de la maison d'hôtes · hoona
 author: L'équipe hoona
 cta_label: Réserver une consultation
 cta_url: consultation.html
-cta_text: Ballonnements, digestion lourde, énergie en dents de scie ? La consultation « santé du système digestif » fait le point sur votre assiette et vos habitudes, en 1h20.
+cta_text: Votre digestion vous pèse ou votre énergie varie d’un jour à l’autre ? La consultation de naturopathie fait le point avec vous sur votre assiette et vos habitudes. La journée Équilibre digestif prolonge ce travail par des soins qui relancent la dynamique digestive.
+cta2_label: Voir la journée Équilibre digestif
+cta2_url: journees.html#journee-equilibre-digestif
 ---
 
 Des milliards de bactéries vivent dans notre intestin. Elles digèrent ce que nous ne savons pas digérer, fabriquent des vitamines, entraînent nos défenses naturelles et dialoguent en permanence avec le cerveau. Chez hoona, la nutrition est le premier des 7 axes de vitalité, et le microbiote en est le socle : quand il va bien, l'énergie, l'humeur et l'immunité suivent. Quand il souffre, on le sent dans le ventre d'abord, puis partout ailleurs.

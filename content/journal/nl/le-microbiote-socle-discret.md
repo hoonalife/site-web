@@ -4,12 +4,14 @@ description: Kauwen, zittend eten, onbewerkte voeding kiezen, licht water drinke
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
-image_alt: Een kom noedels met groenten en verse kruiden, bereid door de chef van hoona
+image_alt: Een kom noedels met groenten en verse kruiden, geserveerd bij hoona
 image_caption: De keuken van het gastenhuis · hoona
 author: Het hoona-team
 cta_label: Een consultatie boeken
-cta_url: soins.html
-cta_text: Een opgeblazen gevoel, zware spijsvertering, energie die komt en gaat? De consultatie spijsverteringsgezondheid bekijkt je bord en je gewoonten, in 1 u 20.
+cta_url: consultation.html
+cta_text: Weegt je spijsvertering zwaar of schommelt je energie van dag tot dag? De naturopathie-consultatie bekijkt samen met jou je bord en je gewoonten. De dag Spijsverteringsbalans zet dat werk voort met verzorgingen die de spijsvertering opnieuw op gang brengen.
+cta2_label: De dag Spijsverteringsbalans bekijken
+cta2_url: journees.html#journee-spijsverteringsbalans
 ---
 
 Miljarden bacteriën leven in onze darmen. Ze verteren wat wij zelf niet kunnen verteren, maken vitaminen aan, trainen onze natuurlijke afweer en praten de hele dag met de hersenen. Bij hoona is voeding de eerste van de 7 vitaliteitsassen, en het microbioom is er de basis van: als het goed gaat, volgen energie, humeur en immuniteit. Als het lijdt, voel je dat eerst in de buik, en dan overal elders.

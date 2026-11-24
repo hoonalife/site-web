@@ -8,8 +8,10 @@ image_alt: Un groupe en marche nordique sous les arbres du parc de Tervuren
 image_caption: Marche nordique · parc de Tervuren
 author: L'équipe hoona
 cta_label: Rejoindre une marche nordique
-cta_url: sessions.html
-cta_text: Le mardi à 9h30 et le jeudi à 12h30, au départ du centre, bâtons fournis. 15 € la session, la première offerte avec le code ENSEMBLE.
+cta_url: sessions.html#s-marche-nordique
+cta_text: Nous marchons ensemble le mardi à 9h30 et le jeudi à 12h30 au départ du centre. Les bâtons sont fournis et la première session vous est offerte avec le code ENSEMBLE. Vous pouvez aussi offrir une initiation à un proche grâce au bon cadeau hoona.
+cta2_label: Offrir une initiation
+cta2_url: bon-cadeau.html
 ---
 
 Le mouvement est l'un des 7 axes de vitalité hoona, et le plus simple à mettre en route. Pas besoin de salle ni d'abonnement : une paire de bâtons, de bonnes chaussures et un chemin. À Tervuren, le chemin commence à la porte du centre et entre dans la forêt de Soignes.

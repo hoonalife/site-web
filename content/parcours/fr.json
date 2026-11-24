@@ -6,7 +6,7 @@
       "num": "01",
       "nom": "Sortir de l'épuisement",
       "titre": "Sortir de l'épuisement et apaiser son système nerveux",
-      "chapeau": "Fatigue qui s'installe, sommeil peu réparateur, tête qui ne s'arrête plus. Vous continuez à tout faire tourner, et vous commencez à vous perdre en route.",
+      "chapeau": "La fatigue s'installe, le sommeil ne répare plus et la tête ne s'arrête plus. Vous continuez à tout faire tourner et vous commencez à vous perdre en route.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_alt": "Une participante, les yeux fermés, respire sous la charpente du dôme",
       "image_caption": "Le dôme · hoona",
@@ -42,7 +42,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Apaisement profond »",
-          "texte": "Vous commencez par une consultation de naturopathie de 1h30, puis vous recevez un massage d'une heure, l'IHHT Mitovit, QRS et Airnergy, la lumière infrarouge et un bain aux sels de magnésium, avec un lunch au centre.",
+          "texte": "Vous commencez par une consultation de naturopathie de 1h20, puis vous recevez un massage d'une heure, l'IHHT Mitovit, QRS et Airnergy, la lumière infrarouge et un bain aux sels de magnésium, avec un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-apaisement-profond",
           "prix": "368 €"
@@ -50,9 +50,9 @@
         {
           "phase": "immerger",
           "titre": "Cinq jours pour tout poser",
-          "texte": "Quand la fatigue est installée, le séjour immersif donne au corps le temps qu'une demi-journée ne peut pas donner : quatre nuits, consultations, soins, sessions, cuisine anti-inflammatoire.",
-          "label": "Voir les séjours",
-          "url": "sejours.html",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "label": "Voir les dates",
+          "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
         }
       ],
@@ -80,16 +80,16 @@
       "num": "02",
       "nom": "Retrouver un confort digestif",
       "titre": "Retrouver un confort digestif",
-      "chapeau": "Ballonnements, inconforts récurrents, digestion capricieuse. Le ventre parle le premier, et souvent longtemps avant le reste. Nous l'écoutons avec vous.",
+      "chapeau": "Quand les ballonnements, les inconforts et une digestion capricieuse reviennent, c'est souvent le ventre qui parle le premier. Nous l'écoutons avec vous.",
       "image": "assets/img/chemin-digestif.webp",
-      "image_alt": "Un bol de nouilles aux légumes et herbes fraîches, préparé par le chef de hoona",
+      "image_alt": "Un bol de nouilles aux légumes et herbes fraîches, servi chez hoona",
       "image_caption": "La cuisine de la maison d'hôtes · hoona",
       "signaux": [
-        "Ballonnements après les repas, même légers.",
-        "Transit irrégulier, lourdeurs, reflux.",
-        "Énergie en dents de scie, envies de sucre dans l'après-midi.",
-        "Des analyses normales, et pourtant.",
-        "Une digestion qui se dérègle dès que le stress monte."
+        "Vous êtes ballonné·e après les repas, même légèrement.",
+        "Votre transit est irrégulier, avec des lourdeurs ou du reflux.",
+        "Votre énergie est en dents de scie et vous avez envie de sucre l'après-midi.",
+        "Vos analyses sont normales et pourtant l'inconfort reste.",
+        "Votre digestion se dérègle dès que le stress monte."
       ],
       "axes": [
         "nutrition",
@@ -116,7 +116,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Équilibre digestif »",
-          "texte": "Vous commencez par une consultation de naturopathie de 1h30, puis vous recevez de l'Indiba sur le ventre, du Chi Nei Tsang ou de la réflexologie, du Papimi, un cataplasme du foie et de la lumière infrarouge, avec un lunch au centre.",
+          "texte": "Vous commencez par une consultation de naturopathie de 1h20, puis vous recevez de l'Indiba sur le ventre, du Chi Nei Tsang ou de la réflexologie, du Papimi, un cataplasme du foie et de la lumière infrarouge, avec un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-equilibre-digestif",
           "prix": "431 €"
@@ -124,9 +124,9 @@
         {
           "phase": "immerger",
           "titre": "Le séjour immersif de cinq jours",
-          "texte": "Quatre nuits en maison d'hôtes, cuisine anti-inflammatoire à chaque repas, consultations, soins et sessions : le temps d'installer d'autres habitudes, loin du quotidien.",
-          "label": "Voir les séjours",
-          "url": "sejours.html",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "label": "Voir les dates",
+          "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
         }
       ],
@@ -196,7 +196,7 @@
         {
           "phase": "immerger",
           "titre": "Le séjour immersif de cinq jours",
-          "texte": "Du lundi au vendredi, en petit groupe, dans la maison d'hôtes : consultations, soins, sessions, pension complète. Le temps de lâcher prise et de repartir avec un nouveau rythme.",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
           "label": "Voir les dates",
           "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
@@ -226,7 +226,7 @@
       "num": "04",
       "nom": "Prévenir et se détoxifier",
       "titre": "Prévenir activement et se détoxifier",
-      "chapeau": "Prendre soin de sa vitalité quand on va bien, et que ça dure. Il n'y a rien de plus intelligent que de s'occuper de sa santé avant que le corps ne proteste.",
+      "chapeau": "Nous vous invitons à prendre soin de votre vitalité dès maintenant, pour qu'elle dure. Comme le dit Olivia : « Il n'y a rien de plus intelligent que de s'occuper de sa santé quand on va bien. »",
       "image": "assets/img/chemin-prevenir.webp",
       "image_alt": "Un groupe en marche nordique sous les arbres du parc de Tervuren",
       "image_caption": "Marche nordique · parc de Tervuren",
@@ -262,7 +262,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Prévention naturelle »",
-          "texte": "Vous commencez par une consultation de naturopathie de 1h30, puis vous enchaînez le Papimi, QRS et Airnergy, le sauna privé, un bain de pieds aux sels de magnésium, la lumière infrarouge et un massage d'une heure, avec un lunch au centre.",
+          "texte": "Vous commencez par une consultation de naturopathie de 1h20, puis vous enchaînez le Papimi, QRS et Airnergy, le sauna privé, un bain de pieds aux sels de magnésium, la lumière infrarouge et un massage d'une heure, avec un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-prevention-naturelle",
           "prix": "422 €"
@@ -270,9 +270,9 @@
         {
           "phase": "immerger",
           "titre": "Le séjour immersif de cinq jours",
-          "texte": "Cinq jours pour prendre de l'avance : quatre nuits en maison d'hôtes, consultations, soins, mouvement et cuisine anti-inflammatoire. La prévention, en grand format.",
-          "label": "Voir les séjours",
-          "url": "sejours.html",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "label": "Voir les dates",
+          "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
         }
       ],

@@ -7,9 +7,11 @@ image: assets/img/espace-dome.webp
 image_alt: De dome, een kring deelnemers op kussens onder het houten gebinte
 image_caption: De dome · hoona
 author: Het hoona-team
-cta_label: Schrijf ons
-cta_url: contact.html
-cta_text: De TRE-methode ontdek je onder begeleiding, in een individuele sessie of tijdens een workshop in de dome. Schrijf ons voor de volgende data.
+cta_label: De halve dag ontdekken
+cta_url: journees.html#demi-diepe-ontspanning
+cta_text: Wanneer stress zich in het lichaam heeft vastgezet, helpen aanraking en klank het ook om los te laten. De halve dag Diepe ontspanning combineert reflexologie, een klankreis en regeneratietechnologieën. Wil je dieper ontladen, dan geeft de immersieve retreat je vijf dagen op het ritme van je lichaam, aan de rand van het Zoniënwoud.
+cta2_label: De retreats ontdekken
+cta2_url: sejours.html
 ---
 
 Kijk naar een dier na een schrik: het trilt een paar seconden over zijn hele lijf, en gaat dan verder met zijn leven. Dat trillen is geen restje angst. Het is de manier waarop het zenuwstelsel de adrenaline en het cortisol afvoert die werden vrijgemaakt om te vluchten of te vechten. Wij hebben dezelfde reflex. Maar we hebben geleerd hem in te houden: niemand trilt in een vergadering, of voor de kinderen. De spanning blijft dan opgeslagen in de spieren, en nestelt zich daar.

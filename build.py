@@ -28,7 +28,8 @@ Contenus éditables dans Sveltia CMS (admin/) :
                                lien Acuity de la séance, pack 5+1 et son lien)
   content/sessions/<langue>.json  les sessions collectives (horaires, prix, pack, abonnement, liens, axes)
   content/journal/<langue>/<slug>.md  les articles du Journal : en-tête YAML (title, description, date, axes,
-                               image, image_alt, author, cta_label, cta_url) puis le texte en Markdown.
+                               image, image_alt, author, cta_label, cta_url, cta_text, et en option une seconde paire
+                               cta2_label, cta2_url rendue en bouton secondaire) puis le texte en Markdown.
                                Produit <langue>/journal.html (liste), <langue>/journal/<slug>.html (une page par
                                article, données BlogPosting), <langue>/journal.xml (flux RSS). Un article daté dans
                                le futur attend sa date ; `draft: true` le garde hors ligne.
@@ -96,6 +97,27 @@ def span(t, lang, start, end, year=True):
     return "%s %s %s" % (first, t["date_to"], last)
 
 
+MONTHS_SHORT = {
+    "fr": ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+    "nl": ["jan.", "feb.", "mrt.", "apr.", "mei", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."],
+    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sept", "Oct", "Nov", "Dec"],
+}
+
+
+def span_short(t, lang, start, end):
+    """Dates courtes, l'année une seule fois en fin : « 30 nov. au 4 déc. 2026 », « 30 Nov to 4 Dec 2026 »,
+    « 28 déc. 2026 au 1er janv. 2027 » quand l'année change (module de réservation, une date par ligne)."""
+    a, b = d(start), d(end)
+    months = MONTHS_SHORT.get(lang) or MONTHS_SHORT["fr"]
+    day = (lambda n: "1er" if n == 1 else str(n)) if lang == "fr" else str
+    first = day(a.day)
+    if (a.year, a.month) != (b.year, b.month):
+        first += " " + months[a.month - 1]
+    if a.year != b.year:
+        first += " %d" % a.year
+    return "%s %s %s %s %d" % (first, t["date_to"], day(b.day), months[b.month - 1], b.year)
+
+
 def sejours():
     """Les séjours triés par date de début : [{debut, fin, complet}]."""
     rows = load_json(CONTENT / "sejours.json").get("sejours", [])
@@ -158,6 +180,7 @@ def render_calendar(t, lang, today, book_page="contact.html?sejour=%s#reserver")
 
 def render_options(t, lang, today):
     """Les dates à venir du module de réservation : un bouton radio par séjour, « complet » désactivé.
+    Le libellé visible est court et tient sur une ligne (span_short) ; data-label garde la date longue pour le récapitulatif.
     data-start permet au navigateur de retirer lui-même une date passée entre deux builds."""
     out = []
     for s in upcoming(today):
@@ -166,12 +189,12 @@ def render_options(t, lang, today):
             '<label class="rsv__date%s" data-start="%s">'
             '<input type="radio" name="sejour" value="%s" data-label="%s"%s required>'
             '<span class="rsv__date-main"><time datetime="%s">%s</time></span>'
-            '<span class="rsv__date-year">%s</span></label>'
+            '%s</label>'
             % (" is-full" if full else "", s["debut"], s["debut"],
                htmllib.escape(span(t, lang, s["debut"], s["fin"]), quote=True),
                " disabled" if full else "", s["debut"],
-               span(t, lang, s["debut"], s["fin"], year=False),
-               t["cal_full"] if full else d(s["debut"]).year)
+               htmllib.escape(span_short(t, lang, s["debut"], s["fin"]), quote=False),
+               ('<span class="rsv__date-year">%s</span>' % t["cal_full"]) if full else "")
         )
     return "\n".join(out)
 
@@ -366,7 +389,8 @@ def soin_row(i, t, lang):
     lock = locked(i)
     # Les anciens noms et mots-clés (`alias`) restent trouvables par la recherche locale (data-alias, lu par hoona.js).
     alias = ' data-alias="%s"' % htmllib.escape(" ".join(i["alias"]), quote=True) if i.get("alias") else ""
-    return ('        <div class="row row--soin item%s" data-axes="%s"%s><span class="row__title">%s</span>'
+    # row--fold : sur mobile la ligne se replie sur titre, durée et prix (hoona.js, « Lignes de catalogue repliables »)
+    return ('        <div class="row row--soin row--fold item%s" data-axes="%s"%s><span class="row__title">%s</span>'
             '<span class="row__desc">%s%s</span><span class="row__meta">%s</span>%s'
             '<span class="row__act">%s</span></div>'
             % (" row--locked" if lock else "", " ".join(a for a in i.get("axes", []) if a in AXES), alias, row_title(i, e),
@@ -376,10 +400,11 @@ def soin_row(i, t, lang):
 
 
 def session_row(i, t, lang):
+    """Une ligne de session ; repliée sur mobile comme les soins, la durée et les horaires restent visibles."""
     e = lambda x: htmllib.escape(str(x or ""), quote=False)
     when = horaire(i, t, lang)
     pills = pill(duree(i.get("duree", 0), lang), ICON_CLOCK) + "".join(pill(w, ICON_CAL, "row__pill--when") for w in when.split(" · "))
-    return ('        <div class="row row--soin item" id="s-%s" data-axes="%s"><span class="row__title">%s</span>'
+    return ('        <div class="row row--soin row--fold item" id="s-%s" data-axes="%s"><span class="row__title">%s</span>'
             '<span class="row__desc">%s%s</span><span class="row__meta">%s</span>%s'
             '<span class="row__act">%s</span></div>'
             % (slugify(i.get("nom", "")), " ".join(a for a in i.get("axes", []) if a in AXES), row_title(i, e), link_products(e(i.get("description")), lang, i.get("page")),
@@ -414,10 +439,16 @@ def parcours_html(c, parcours, t, lang, arts):
     # Bouton d'en-tête : l'étape marquée "principal", sinon la première.
     first = next((s for s in c["etapes"] if s.get("principal")), c["etapes"][0])
     # Le parcours se lit en trois notions (phase : point / experimenter / immerger), sans numéros.
+    # Les cartes S'immerger et Expérimenter portent déjà un bouton vers la formule (journée, séjour) : leur texte
+    # ne relie pas les prestations citées, pour ne pas mettre deux liens concurrents dans la même carte.
+    # Le champ "liens" (true ou false) d'une étape force le choix.
     def step_card(s):
+        texte = e(s["texte"])
+        if s.get("liens", (s.get("phase") or "experimenter") not in ("experimenter", "immerger")):
+            texte = link_products(texte, lang)
         return ('        <li class="path-step"><h4>%s</h4><p>%s</p>'
                 '<p class="path-step__go"><a class="btn btn--sm" href="%s">%s</a>%s</p></li>'
-                % (e(s["titre"]), link_products(e(s["texte"]), lang), e(s["url"]), e(s["label"]),
+                % (e(s["titre"]), texte, e(s["url"]), e(s["label"]),
                    ('<span class="path-step__price">%s</span>' % e(s["prix"])) if s.get("prix") else ""))
     groups = []
     for s in c["etapes"]:
@@ -509,9 +540,9 @@ def render_journees(t, lang):
     out = {}
     for c in load_json(path).get("categories", []):
         demi = c["slug"] == "demi-journees"
-        # id par ligne (demi-<thème> / journee-<thème>), pour que les pages parcours y renvoient
+        # id par ligne (demi-<thème> / journee-<thème>), pour que les pages parcours y renvoient ; repliée sur mobile (row--fold)
         rows = "\n".join(
-            '        <div class="row row--soin" id="%s-%s"><span class="row__title">%s</span><span class="row__desc">%s%s</span><span class="row__meta">%s</span>'
+            '        <div class="row row--soin row--fold" id="%s-%s"><span class="row__title">%s</span><span class="row__desc">%s%s</span><span class="row__meta">%s</span>'
             '%s<span class="row__act">%s</span></div>'
             % ("demi" if demi else "journee", slugify(i.get("nom", "")), e(i.get("nom")), link_products(e(i.get("description")), lang), inclus(i),
                pill(i["duree_txt"], ICON_CLOCK) if i.get("duree_txt") else "", price_span(i.get("prix"), t, lang), actions(i, t, lang))
@@ -542,28 +573,35 @@ def render_temoignages(t, lang):
         else:
             footer = '<span class="quote__who">%s<span class="quote__name">%s</span></span>' % (pic, who)
         return '      <blockquote class="quote">\n        <p>%s</p>\n        <footer>%s</footer>\n      </blockquote>' % (e(a["texte"]), footer)
+    def bar(kicker, prev, nxt):
+        """Intitulé de la bande et flèches précédent / suivant (hoona.js, « Bande d'avis », les affiche quand la bande déborde)."""
+        return ('<div class="quotes__bar"><p class="insert vt-kicker">%s</p><div class="quotes__nav">'
+                '<button type="button" data-prev aria-label="%s"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>'
+                '<button type="button" data-next aria-label="%s"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></div>\n'
+                % (e(kicker), e(prev), e(nxt)))
     def quotes(items):
         if not items:
             return ""
-        nav = ('<div class="quotes__bar"><p class="vt-kicker">%s</p><div class="quotes__nav">'
-               '<button type="button" data-prev aria-label="%s"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>'
-               '<button type="button" data-next aria-label="%s"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></div>\n'
-               % (e(t["temoin_google_kicker"]), e(t["quotes_prev"]), e(t["quotes_next"])))
+        nav = bar(t["temoin_google_kicker"], t["quotes_prev"], t["quotes_next"])
         return '<div class="quotes-wrap" data-quotes>\n    ' + nav + '    <div class="quotes" data-stagger>\n' + "\n".join(
             quote_card(a) for a in items) + "\n    </div>\n    </div>"
     def video_block(videos):
+        """Témoignages vidéo : même bande que les avis (flèches, carte suivante amorcée sur mobile)."""
         if not videos:
             return ""
-        return ('<p class="vt-kicker">%s</p>\n    <div class="vt-grid" data-stagger>\n' % e(t["temoin_video"]) + "\n".join(
+        return ('<div class="quotes-wrap vt-wrap" data-quotes>\n    ' + bar(t["temoin_video"], t["vt_prev"], t["vt_next"])
+                + '    <div class="vt-grid" data-stagger>\n' + "\n".join(
             '      <figure class="vt"><button class="vt__play" type="button" data-video="%s" aria-label="%s %s">'
             '<img src="%s" alt="" width="540" height="960" loading="lazy" decoding="async"><span class="vt__icon" aria-hidden="true"></span>%s</button>'
             '<figcaption>%s%s</figcaption></figure>'
             % (e(x["fichier"].lstrip("/")), e(t["temoin_play"]), e(x["auteur"]), e(x["affiche"].lstrip("/")),
                ('<span class="vt__dur">%s</span>' % e(x["duree"])) if x.get("duree") else "",
-               e(x["auteur"]), (", " + e(x["format"])) if x.get("format") else "") for x in videos) + "\n    </div>")
+               e(x["auteur"]), (", " + e(x["format"])) if x.get("format") else "") for x in videos) + "\n    </div>\n    </div>")
     videos = d.get("videos", [])
+    # Pastille Google : la même partout (accueil, séjours), note, nombre d'avis et lien vers tous les avis.
     link = ('<a class="avis__google" href="%s" target="_blank" rel="noopener"><span class="avis__stars" aria-hidden="true">★★★★★</span>'
-            '<strong>%s</strong><span>%s %s</span></a>' % (e(d.get("google_url", "")), e(d.get("google_note", "")), e(d.get("google_nombre", "")), e(t["temoin_reviews"])))
+            '<strong>%s %s</strong><span>%s %s <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>'
+            % (e(d.get("google_url", "")), e(d.get("google_note", "")), e(t["temoin_on_google"]), e(d.get("google_nombre", "")), e(t["temoin_reviews"])))
     return {"{{AVIS_GOOGLE}}": quotes(d.get("google", [])), "{{AVIS_SEJOUR}}": quotes([a for a in d.get("google", []) if a.get("sejour")]),
             "{{TEMOIGNAGES_VIDEO}}": video_block([x for x in videos if x.get("accueil")]),
             "{{TEMOIGNAGES_VIDEO_SEJOUR}}": video_block([x for x in videos if x.get("sejour")]), "{{AVIS_GOOGLE_LINK}}": link}
@@ -848,7 +886,7 @@ def load_articles(lang, today):
             "date": day, "axes": [a for a in ([axes] if isinstance(axes, str) else axes) if a in AXES],
             "image": (meta.get("image", "") or "").lstrip("/"), "image_alt": meta.get("image_alt", ""), "image_caption": meta.get("image_caption", ""),
             "author": meta.get("author", "hoona"), "cta_label": meta.get("cta_label", ""), "cta_url": meta.get("cta_url", ""),
-            "cta_text": meta.get("cta_text", ""), "html": html, "minutes": max(1, round(words / 200)),
+            "cta_text": meta.get("cta_text", ""), "cta2_label": meta.get("cta2_label", ""), "cta2_url": meta.get("cta2_url", ""), "html": html, "minutes": max(1, round(words / 200)),
         })
     return sorted(arts, key=lambda a: (a["date"], a["slug"]), reverse=True)
 
@@ -898,6 +936,10 @@ def article_html(a, arts, t, lang):
     cta_label = a["cta_label"] or t["call"]
     cta_text = a["cta_text"] or t["journal_cta_default"]
     ext = ' target="_blank" rel="noopener"' if cta_url.startswith("http") else ""
+    cta2 = ""
+    if a["cta2_label"] and a["cta2_url"]:
+        cta2 = '<a class="btn btn--line" href="%s"%s>%s</a>' % (
+            e(a["cta2_url"]), ' target="_blank" rel="noopener"' if a["cta2_url"].startswith("http") else "", e(a["cta2_label"]))
     return (
         '<header class="wrap page-head page-head--compact post__head">\n'
         '  <ol class="crumbs" aria-label="%(crumbs)s"><li><a href="index.html">%(home)s</a></li><li><a href="journal.html">%(journal)s</a></li><li><span aria-current="page">%(title)s</span></li></ol>\n'
@@ -919,7 +961,7 @@ def article_html(a, arts, t, lang):
         '  <div class="wrap"><aside class="post__cta">\n'
         '    <p class="insert" id="post-cta-title">%(ctakick)s</p>\n'
         '    <p>%(ctatext)s</p>\n'
-        '    <p class="actions"><a class="btn" href="%(ctaurl)s"%(ext)s>%(ctalabel)s</a><a class="link" href="journal.html">%(back)s</a></p>\n'
+        '    <p class="actions"><a class="btn" href="%(ctaurl)s"%(ext)s>%(ctalabel)s</a>%(cta2)s<a class="link" href="journal.html">%(back)s</a></p>\n'
         '  </aside></div>\n'
         '</section>\n'
         '%(related)s'
@@ -931,7 +973,7 @@ def article_html(a, arts, t, lang):
             "bylbl": e(t["journal_by"]), "author": e(a["author"]), "axeslbl": e(t["journal_axes"]),
             "axes": ", ".join(e(t["axes"][x]) for x in a["axes"]) or e(t["axes_all_tag"]), "back": e(t["journal_back"]),
             "body": a["html"], "sign": e(t["journal_sign"]),
-            "ctakick": e(t["journal_cta_kicker"]), "ctatext": e(cta_text), "ctaurl": e(cta_url), "ext": ext, "ctalabel": e(cta_label),
+            "ctakick": e(t["journal_cta_kicker"]), "ctatext": e(cta_text), "ctaurl": e(cta_url), "ext": ext, "ctalabel": e(cta_label), "cta2": cta2,
             "related": ('<section class="section section--deep" aria-labelledby="related-title">\n  <div class="wrap">\n'
                         '    <h2 id="related-title" style="font-size:var(--text-xl);margin-bottom:var(--space-lg)">%s</h2>\n'
                         '    <div class="posts posts--3">\n%s\n    </div>\n  </div>\n</section>\n'
@@ -945,7 +987,13 @@ def render_journal(arts, t, lang):
     """Jetons de la page journal.html : filtres par axe, cartes, compteur, données structurées."""
     e = lambda x: htmllib.escape(str(x or ""), quote=True)
     if not arts:
-        return {"{{JOURNAL_FILTERS}}": "", "{{JOURNAL_CARDS}}": "", "{{JOURNAL_COUNT}}": "", "{{JOURNAL_JSONLD}}": ""}
+        return {"{{JOURNAL_FILTERS}}": "", "{{JOURNAL_CARDS}}": "", "{{JOURNAL_COUNT}}": "", "{{JOURNAL_JSONLD}}": "", "{{JOURNAL_CTA}}": ""}
+    # Bandeau « Vous hésitez ? » avant la lettre, sur le modèle des parcours.
+    cta_text = t["journal_list_cta_text"]
+    cta = ('<section class="section section--tight" aria-labelledby="jc-title">\n  <div class="wrap"><aside class="post__cta">\n'
+           '    <p class="insert" id="jc-title">%s</p>\n    <p>%s</p>\n'
+           '    <p class="actions"><a class="btn" href="echange-decouverte.html">%s</a></p>\n'
+           '  </aside></div>\n</section>' % (e(t["parcours_cta_kicker"]), e(cta_text), e(t["m_call"])))
     counts = {a: sum(1 for x in arts if a in x["axes"]) for a in AXES}
     chips = ['<button class="chip" type="button" data-axis="" aria-pressed="true">%s<span class="count">%d</span></button>' % (e(t["journal_all"]), len(arts))]
     chips += ['<button class="chip" type="button" data-axis="%s" aria-pressed="false">%s<span class="count">%d</span></button>' % (a, e(t["axes"][a]), counts[a])
@@ -959,6 +1007,7 @@ def render_journal(arts, t, lang):
         "{{JOURNAL_CARDS}}": "\n".join(post_card(a, t, lang) for a in arts),
         "{{JOURNAL_COUNT}}": "%d %s" % (len(arts), t["journal_one"] if len(arts) == 1 else t["journal_many"]),
         "{{JOURNAL_JSONLD}}": jsonld(blog),
+        "{{JOURNAL_CTA}}": cta,
     }
 
 

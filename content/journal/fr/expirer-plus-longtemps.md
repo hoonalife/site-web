@@ -8,8 +8,10 @@ image_alt: Une participante, les yeux fermés, respire sous la charpente du dôm
 image_caption: Le dôme · hoona
 author: L'équipe hoona
 cta_label: Voir les sessions de yoga
-cta_url: sessions.html
-cta_text: Louise et l'équipe partagent ce type de respiration lors des sessions de yoga au dôme, du Yin au Kundalini. 25 € la session, la première offerte avec le code ENSEMBLE.
+cta_url: sessions.html#yoga
+cta_text: Ce souffle long se pratique aussi en groupe, lors des sessions de yoga au dôme. La première session vous est offerte avec le code ENSEMBLE. Pour aller plus loin, la demi-journée Apaisement profond offre au système nerveux un vrai temps de régénération.
+cta2_label: Découvrir la demi-journée
+cta2_url: journees.html#demi-apaisement-profond
 ---
 
 Une expiration plus longue, c'est l'une des façons les plus simples de dire à son corps qu'il est en sécurité. Lorsque le souffle qui sort dure plus longtemps que celui qui entre, le système nerveux reçoit un signal d'apaisement. Pas de matériel, pas de lieu particulier : une chaise, un banc ou votre lit font l'affaire.

@@ -7,9 +7,11 @@ image: assets/img/sejour-chambre.webp
 image_alt: A room in the hoona guesthouse, oak bed and garden light
 image_caption: The guesthouse · Tervuren
 author: The hoona team
-cta_label: Book a sleep consultation
-cta_url: soins.html
-cta_text: The foundations have been in place for three weeks and your nights are still short? The sleep consultation looks at all your axes together, in 1h20, at the centre or online.
+cta_label: Book a consultation
+cta_url: consultation.html
+cta_text: The foundations have been in place for three weeks and your nights are still short? The naturopathy consultation looks at your sleep in the light of the seven axes, at the centre or online. As a group session, Yoga Nidra also helps the body find its way back to rest.
+cta2_label: See Yoga Nidra
+cta2_url: sessions.html#s-yoga-nidra
 ---
 
 Feeling slightly out of sync since the clocks went back? That is normal, and it is temporary. Your body runs on a 24-hour rhythm, and it has one favourite cue to set the time: morning light. As soon as daylight reaches your eyes, your body knows the day has begun. It switches on its daytime rhythm and, quietly, starts preparing the coming night. The sleep cycle starts... in the morning.

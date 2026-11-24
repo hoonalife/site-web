@@ -6,7 +6,7 @@
       "num": "01",
       "nom": "Coming out of exhaustion",
       "titre": "Coming out of exhaustion and calming your nervous system",
-      "chapeau": "Fatigue is settling in, your sleep does not restore you, and your mind will not stop. You keep everything running, and you are starting to lose yourself along the way.",
+      "chapeau": "Fatigue settles in, your sleep no longer restores you and your mind will not stop. You keep everything running, and you are starting to lose yourself along the way.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_alt": "A participant, eyes closed, breathes beneath the timber frame of the dome",
       "image_caption": "The dome, hoona",
@@ -42,7 +42,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Deep calm” full day",
-          "texte": "You begin with a 90-minute naturopathy consultation, then receive a one-hour massage, IHHT Mitovit, QRS and Airnergy, infrared light and a magnesium salt bath, with a lunch at the centre.",
+          "texte": "You begin with a 80-minute naturopathy consultation, then receive a one-hour massage, IHHT Mitovit, QRS and Airnergy, infrared light and a magnesium salt bath, with a lunch at the centre.",
           "label": "See the full day",
           "url": "journees.html#journee-deep-calm",
           "prix": "€368"
@@ -50,9 +50,9 @@
         {
           "phase": "immerger",
           "titre": "Five days to put it all down",
-          "texte": "When fatigue has set in, the immersive retreat gives your body the time that a half-day cannot give: four nights, consultations, care, sessions and anti-inflammatory cooking.",
-          "label": "See the retreats",
-          "url": "sejours.html",
+          "texte": "From Monday to Friday, in a small group, you stay at our guesthouse on full board and move through consultations, care, regeneration technologies and sessions. You take the time to let go and leave with a new rhythm.",
+          "label": "See the dates",
+          "url": "sejours.html#dates",
           "prix": "from €2,650"
         }
       ],
@@ -80,15 +80,15 @@
       "num": "02",
       "nom": "Finding digestive comfort again",
       "titre": "Finding digestive comfort again",
-      "chapeau": "Bloating, recurring discomfort, a temperamental digestion. Your belly speaks first, and often long before the rest of you. We listen to it with you.",
+      "chapeau": "When bloating, discomfort and a temperamental digestion keep coming back, it is often your belly that speaks first. We listen to it with you.",
       "image": "assets/img/chemin-digestif.webp",
-      "image_alt": "A bowl of noodles with vegetables and fresh herbs, prepared by the hoona chef",
+      "image_alt": "A bowl of noodles with vegetables and fresh herbs, served at hoona",
       "image_caption": "The guesthouse kitchen, hoona",
       "signaux": [
         "You feel bloated after meals, even mildly.",
-        "Your transit is irregular, and you feel heaviness and reflux.",
-        "Your energy rises and falls, and you crave sugar in the afternoon.",
-        "Your test results are normal, and yet something is off.",
+        "Your transit is irregular, with heaviness or reflux.",
+        "Your energy rises and falls and you crave sugar in the afternoon.",
+        "Your test results are normal and yet the discomfort remains.",
         "Your digestion goes off track as soon as stress rises."
       ],
       "axes": [
@@ -116,7 +116,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Digestive balance” full day",
-          "texte": "You begin with a 90-minute naturopathy consultation, then receive Indiba on the abdomen, Chi Nei Tsang or reflexology, Papimi, a liver compress and infrared light, with a lunch at the centre.",
+          "texte": "You begin with a 80-minute naturopathy consultation, then receive Indiba on the abdomen, Chi Nei Tsang or reflexology, Papimi, a liver compress and infrared light, with a lunch at the centre.",
           "label": "See the full day",
           "url": "journees.html#journee-digestive-balance",
           "prix": "€431"
@@ -124,9 +124,9 @@
         {
           "phase": "immerger",
           "titre": "The five-day immersive retreat",
-          "texte": "Four nights in the guesthouse, anti-inflammatory cooking at every meal, consultations, care and sessions: you have the time to build new habits, away from daily life.",
-          "label": "See the retreats",
-          "url": "sejours.html",
+          "texte": "From Monday to Friday, in a small group, you stay at our guesthouse on full board and move through consultations, care, regeneration technologies and sessions. You take the time to let go and leave with a new rhythm.",
+          "label": "See the dates",
+          "url": "sejours.html#dates",
           "prix": "from €2,650"
         }
       ],
@@ -196,7 +196,7 @@
         {
           "phase": "immerger",
           "titre": "The five-day immersive retreat",
-          "texte": "From Monday to Friday, in a small group, in the guesthouse: consultations, care, sessions and full board. You have the time to let go and leave with a new rhythm.",
+          "texte": "From Monday to Friday, in a small group, you stay at our guesthouse on full board and move through consultations, care, regeneration technologies and sessions. You take the time to let go and leave with a new rhythm.",
           "label": "See the dates",
           "url": "sejours.html#dates",
           "prix": "from €2,650"
@@ -226,7 +226,7 @@
       "num": "04",
       "nom": "Active prevention and detox",
       "titre": "Active prevention and detox",
-      "chapeau": "Look after your vitality while you are well, and make it last. There is nothing smarter than taking care of your health before your body protests.",
+      "chapeau": "We invite you to look after your vitality right now, so that it lasts. As Olivia says: “There is nothing more intelligent than looking after your health when you are well.”",
       "image": "assets/img/chemin-prevenir.webp",
       "image_alt": "A group doing Nordic walking under the trees of Tervuren park",
       "image_caption": "Nordic walking, Tervuren park",
@@ -262,7 +262,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Natural prevention” full day",
-          "texte": "You begin with a 90-minute naturopathy consultation, then move through Papimi, QRS and Airnergy, the private sauna, a magnesium salt foot bath, infrared light and a one-hour massage, with a lunch at the centre.",
+          "texte": "You begin with a 80-minute naturopathy consultation, then move through Papimi, QRS and Airnergy, the private sauna, a magnesium salt foot bath, infrared light and a one-hour massage, with a lunch at the centre.",
           "label": "See the full day",
           "url": "journees.html#journee-natural-prevention",
           "prix": "€422"
@@ -270,9 +270,9 @@
         {
           "phase": "immerger",
           "titre": "The five-day immersive retreat",
-          "texte": "Five days to get ahead: four nights in the guesthouse, consultations, care, movement and anti-inflammatory cooking. Prevention on a grand scale.",
-          "label": "See the retreats",
-          "url": "sejours.html",
+          "texte": "From Monday to Friday, in a small group, you stay at our guesthouse on full board and move through consultations, care, regeneration technologies and sessions. You take the time to let go and leave with a new rhythm.",
+          "label": "See the dates",
+          "url": "sejours.html#dates",
           "prix": "from €2,650"
         }
       ],

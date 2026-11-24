@@ -7,9 +7,11 @@ image: assets/img/sejour-chambre.webp
 image_alt: Une chambre de la maison d'hôtes hoona, lit en chêne et lumière du jardin
 image_caption: La maison d'hôtes · Tervuren
 author: L'équipe hoona
-cta_label: Réserver une consultation sommeil
+cta_label: Réserver une consultation
 cta_url: consultation.html
-cta_text: Les bases sont posées depuis trois semaines et vos nuits restent courtes ? La consultation sommeil fait le point sur l'ensemble de vos axes, en 1h20, au centre ou à distance.
+cta_text: Les bases sont posées depuis trois semaines et vos nuits restent courtes ? La consultation de naturopathie regarde votre sommeil à la lumière des sept axes, au centre ou à distance. En session collective, le Yoga Nidra aide aussi le corps à retrouver le chemin du repos.
+cta2_label: Voir le Yoga Nidra
+cta2_url: sessions.html#s-yoga-nidra
 ---
 
 Un peu décalé depuis le passage à l'heure d'hiver ? C'est normal, et c'est passager. Notre corps fonctionne sur un rythme de 24 heures, et il a un repère favori pour se mettre à l'heure : la lumière du matin. Dès qu'elle atteint nos yeux, l'organisme sait que la journée commence. Il enclenche son rythme de jour et, discrètement, prépare déjà la nuit suivante. Le cycle du sommeil commence donc... le matin.

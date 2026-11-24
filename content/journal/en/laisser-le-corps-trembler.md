@@ -7,9 +7,11 @@ image: assets/img/espace-dome.webp
 image_alt: The dome, a circle of participants sitting on cushions under the timber frame
 image_caption: The dome · hoona
 author: The hoona team
-cta_label: Write to us
-cta_url: contact.html
-cta_text: The TRE method is discovered with guidance, in an individual session or during a workshop at the dome. Write to us for the next dates.
+cta_label: Discover the half day
+cta_url: journees.html#demi-deep-calm
+cta_text: When stress has settled in the body, touch and sound also help it let go. The Deep calm half day combines reflexology, a sound journey and regeneration technologies. To release more deeply, the immersive retreat gives you five days at your body’s own pace, on the edge of the Sonian Forest.
+cta2_label: Discover the retreats
+cta2_url: sejours.html
 ---
 
 Watch an animal after a fright: it shakes from head to tail for a few seconds, then gets on with its life. That shaking is not leftover fear. It is how the nervous system discharges the adrenaline and cortisol mobilised to flee or fight. We have the same reflex. But we have learnt to hold it in: nobody shakes in a meeting, or in front of their children. The tension then stays stored in the muscles, and settles there.

@@ -7,9 +7,11 @@ image: assets/img/espace-dome.webp
 image_alt: Le dôme : un cercle de participants assis sur des coussins sous la charpente en bois
 image_caption: Le dôme · hoona
 author: L'équipe hoona
-cta_label: Nous écrire
-cta_url: contact.html
-cta_text: La méthode TRE se découvre accompagné, en séance individuelle ou lors d'un atelier au dôme. Écrivez-nous pour connaître les prochaines dates.
+cta_label: Découvrir la demi-journée
+cta_url: journees.html#demi-apaisement-profond
+cta_text: Quand le stress s’est logé dans le corps, le toucher et le son l’aident aussi à se relâcher. La demi-journée Apaisement profond enchaîne réflexologie, voyage sonore et technologies de régénération. Pour décharger en profondeur, le séjour immersif vous offre cinq jours au rythme de votre corps, aux portes de la forêt de Soignes.
+cta2_label: Découvrir les séjours
+cta2_url: sejours.html
 ---
 
 Observez un animal après une frayeur : il tremble de tout son corps pendant quelques secondes, puis il reprend sa vie. Ce tremblement n'est pas un reste de peur. C'est la façon dont le système nerveux évacue l'adrénaline et le cortisol mobilisés pour fuir ou combattre. Nous avons le même réflexe. Mais nous avons appris à le retenir : on ne tremble pas en réunion, ni devant ses enfants. La tension reste alors stockée dans les muscles, et s'y installe.

@@ -17,7 +17,8 @@ nav:
       <form class="form" data-demo novalidate data-success="Merci, votre demande est bien partie. Nous revenons vers vous très vite.">
         <div>
           <label for="c-sujet">Votre demande concerne</label>
-          <select class="field" id="c-sujet" name="sujet">
+          <select class="field" id="c-sujet" name="sujet" required aria-describedby="c-sujet-err">
+            <option value="" selected disabled hidden>Choisissez un sujet</option>
             <option value="sejour">Un séjour immersif</option>
             <option value="bilan">Un bilan holistique</option>
             <option value="experience">Une expérience d'une demi-journée</option>
@@ -27,6 +28,7 @@ nav:
             <option value="entreprise">Un projet pour une entreprise ou une équipe</option>
             <option value="autre">Autre chose</option>
           </select>
+          <p class="error" id="c-sujet-err"></p>
         </div>
         <div class="form__row">
           <div>
@@ -65,6 +67,7 @@ nav:
         <p class="insert">Nous joindre</p>
         <div class="contact-lines" style="font-size:var(--text-lg)">
           <a href="tel:+32471250922"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>+32 471 25 09 22</a>
+          <p class="muted" data-todo="horaires">Horaires à confirmer par l'équipe.</p>
           <a href="mailto:hello@hoona.life"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>hello@hoona.life</a>
         </div>
       </div>
@@ -73,6 +76,9 @@ nav:
         <address style="font-style:normal">hoona<br>Elisabethlaan 6 (avenue Élisabeth)<br>3080 Tervuren, Belgique</address>
         <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=hoona%20Elisabethlaan%206%203080%20Tervuren" rel="noopener">Ouvrir dans Google Maps</a></p>
       </div>
+      <figure class="team__figure" style="margin:0">
+        <img src="assets/img/lieu-centre.webp" alt="La façade du centre hoona" width="1800" height="771" loading="lazy" decoding="async">
+      </figure>
       <p class="muted" style="font-size:var(--text-sm)">Nos soins se déroulent en français, en néerlandais ou en anglais ; nos sessions collectives en français ou en anglais.</p>
     </aside>
   </div>

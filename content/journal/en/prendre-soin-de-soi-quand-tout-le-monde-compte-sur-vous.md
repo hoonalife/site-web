@@ -7,9 +7,11 @@ image: assets/img/olivia.webp
 image_alt: Olivia De Stoop, founder of hoona, sitting on a trunk in the Sonian Forest
 image_caption: The Sonian Forest · hoona
 author: The hoona team
-cta_label: Book a free conversation
-cta_url: contact.html
-cta_text: Twenty minutes with a naturopath, without commitment, to set down what you carry and see where to start.
+cta_label: Discover the retreats
+cta_url: sejours.html
+cta_text: Do you often put yourself after everyone else? The immersive retreat gives you five days just for you, to find your vital energy again, away from everything that pulls at you. If you would rather go step by step, the holistic assessment first takes stock of your seven axes of vitality.
+cta2_label: Book my assessment
+cta2_url: bilan.html
 ---
 
 There is a question we hear almost every week at the centre, phrased a thousand ways: "How do I take care of myself when everyone counts on me?" It comes from people who hold a lot. A family, a team, ageing parents, friends who call when things go wrong. Reliable, active people, the ones you can count on. And who, over time, forget themselves.

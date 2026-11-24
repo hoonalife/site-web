@@ -553,7 +553,7 @@ main > .strata:last-of-type { margin-bottom: var(--space-xl); }
   .post-card__axes .axes-tag { margin-right: 0; }
 }
 .post__meta { font-size: var(--text-sm); margin-bottom: var(--space-md); }
-.post__head h1 { max-width: 22ch; font-size: var(--text-3xl); }
+.post__head h1 { max-width: 30ch; font-size: var(--text-3xl); } /* Lot 7 : 30ch au lieu de 22ch, les titres d'articles ne se cassent plus en lignes très courtes */
 .post__aside { display: grid; gap: var(--space-sm); align-content: start; font-size: var(--text-sm); color: var(--color-ink-2); }
 .post__aside p { margin: 0; }
 .post__label { display: block; margin-bottom: var(--space-3xs); font-size: var(--text-xs); letter-spacing: var(--tracking-insert); text-transform: uppercase; }
@@ -689,7 +689,7 @@ html { scroll-behavior: smooth; }
 .split .prose { max-width: none; }
 .split .duo { margin: 0; }
 @media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); } .split .duo { position: sticky; top: calc(var(--bar-h) + var(--space-lg)); } }
-.vt-kicker { font-size: var(--text-xs); letter-spacing: var(--tracking-insert); text-transform: uppercase; color: var(--color-ink-3); margin: 0 0 var(--space-sm); }
+.vt-kicker { margin: 0 0 var(--space-sm); } /* Lot 7 : les petits intitulés des témoignages prennent le style .insert (trait), comme toutes les sections */
 .vt-grid { display: grid; grid-auto-flow: column; grid-auto-columns: min(13rem, 58vw); gap: var(--space-md); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-sm); scrollbar-width: thin; margin-bottom: var(--space-xl); }
 .vt { margin: 0; scroll-snap-align: start; }
 .vt__play { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--color-navy); border-radius: var(--radius-card, 1.25rem); overflow: hidden; cursor: pointer; aspect-ratio: 9 / 16; }
@@ -952,3 +952,294 @@ a.quote__who:focus-visible { outline: 2px solid var(--color-focus); outline-offs
 .path-step__price::before { content: ""; flex: 0 0 100%; border-top: 1px solid var(--color-rule-strong); }
 .path-step__go .btn--sm { margin-top: 0; }
 #sub-experimenter > li:not(.submenu__lead):not(.submenu__side) a { white-space: nowrap; }
+
+/* ---------- Lot 6 : catalogues mobile ----------
+   Toutes les lignes .row--fold (soins, sessions, journées, parcours) se replient sur mobile comme les soins :
+   titre et chevron, puis durée (et horaires) à gauche et prix à droite ; description et boutons au toucher (hoona.js). */
+@media (max-width: 59.99rem) {
+  .row--fold { grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xs) var(--space-md); }
+  .row--fold > .row__title, .row--fold > .row__desc, .row--fold > .row__act { grid-column: 1 / -1; }
+  .row--fold > .row__meta { grid-column: 1; }
+  .row--fold > .row__price { grid-column: 2; text-align: right; }
+  .js .row--fold.is-collapsed > .row__desc, .js .row--fold.is-collapsed > .row__act { display: none; }
+}
+/* ---------- fin Lot 6 ---------- */
+
+/* ---------- Lot 6 : check global (20 nov. 2026) ---------- */
+/* 1-2. Parcours : une seule taille de titre de section, bloc « Vous hésitez ? » arrondi */
+.reco__title { font-size: var(--text-2xl); }
+.reco summary { padding-block: 0; }
+[data-page^="parcours-"] h2[style*="text-xl"] { font-size: var(--text-2xl) !important; }
+.post__cta { border-radius: var(--radius-card); }
+/* 4. Bloc d'appel final : colonnes alignées en haut, boutons côte à côte, fond beige partout */
+.section:not(.strata) > .wrap.closing { align-items: start; }
+@media (min-width: 56rem) { .section:not(.strata) > .wrap.closing { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.closing .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+[data-page="hoona-soutien"] .section:has(> .wrap.closing) { background: var(--color-paper-2); }
+/* 5. En-tête des pages soin et session */
+.page-head .row__meta { margin-top: 1.25rem; }
+/* 8. Page Soins : marge basse de la bande, un seul filet après la liste */
+.soins-band { margin-bottom: var(--space-2xl); }
+.soins-next { margin-top: 0; border-top: 0; }
+/* 9. Page Sessions : le planning occupe toute la largeur, quel que soit le nombre de jours */
+@media (min-width: 56rem) {
+  #planning .week { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
+}
+/* 11. Séjours : dates repliées au-delà de six, bouton discret pour les déplier */
+ul.dates--fold:not(.is-open) > li:nth-child(n+7),
+.dates--fold:not(.is-open) .is-extra { display: none; }
+[data-dates-more] { display: inline-flex; align-items: center; gap: 0.35em; margin-top: var(--space-sm); padding: 0; border: 0; background: none; font: inherit; font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: underline; text-decoration-color: var(--color-rule-strong); text-underline-offset: 0.2em; cursor: pointer; }
+[data-dates-more]:hover, [data-dates-more]:focus-visible { color: var(--color-ink); text-decoration-color: currentColor; }
+/* 12. Séjours : la colonne de gauche de « Une journée type » reste visible pendant le défilement */
+@media (min-width: 56rem) {
+  .doc--daytype > :first-child { position: sticky; top: 6rem; align-self: start; }
+}
+/* 15. Cartes tarifaires sur le modèle des parcours : filet pleine largeur, puis prix et bouton alignés à droite */
+.offer > .offer__price,
+.offer > :not(.offer__price) + .offer__meta,
+.offer > :not(.offer__price):not(.offer__meta) + .actions { margin-top: auto; padding-top: var(--space-sm); border-top: 1px solid var(--color-rule-strong); }
+.offer__price { font-size: var(--text-md); font-weight: 500; text-align: right; }
+.offer__meta { text-align: right; }
+.offer__price + .offer__meta { margin-top: calc(-1 * var(--space-sm) + 0.15rem); }
+.offer > .actions { display: flex; justify-content: flex-end; margin: 0; }
+.offer > .actions .btn--sm { margin-top: 0; }
+/* 16. Réservation du séjour */
+.rsv__recap { border-radius: var(--radius-card); }
+.rsv__room-img { grid-column: 1 / -1; display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-media); margin-bottom: var(--space-xs); }
+.rsv__room:has(.rsv__room-img) { grid-template-areas: "img img" "name price" "desc price"; }
+.rsv__room > .rsv__room-img { grid-area: img; }
+/* 17. Papimi : vidéo témoignage et avis côte à côte */
+.proof-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-lg); align-items: start; }
+@media (max-width: 55.99rem) {
+  /* 3. Pied de page : listes de liens sur deux colonnes, mentions en ligne */
+  .foot-meta nav:not(.social) > ul { grid-template-columns: 1fr 1fr; gap: 0.35rem 0.75rem; }
+  .foot-meta nav:not(.social) > ul a { white-space: normal; line-height: 1.3; }
+  .foot-legal { display: flex; flex-wrap: wrap; align-items: baseline; }
+  /* 5. Pastilles de l'en-tête sur une ligne qui défile */
+  .page-head .row__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 0.5rem; }
+  .page-head .row__pill { flex: none; }
+  /* 6. Bandeaux de tête : 4/3, cadrage haut pour ne pas couper les têtes */
+  .plate img, .plate--short img { height: auto; aspect-ratio: 4 / 3; object-position: center 25%; }
+  /* 7. Consultation : le sujet est à droite de la photo */
+  .plate img[src*="consultation.webp"] { object-position: 78% center; }
+  /* 10. Séjours : les deux photos verticales côte à côte */
+  .duo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* 13. Onglets des catalogues : fondu sur le bord droit */
+  nav.tabs { -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
+  /* 14. Carrousels : chaque diapositive laisse voir une amorce de la suivante (portraits à la même hauteur que les paysages) */
+  .carousel__slide { flex-basis: 82%; }
+  .carousel__slide--portrait { flex-basis: 43.5%; }
+  /* 17. Papimi : une colonne */
+  .proof-duo { grid-template-columns: minmax(0, 1fr); }
+  /* 18. Contact : les coordonnées avant le formulaire */
+  #reserver .retreat { display: flex; flex-direction: column-reverse; }
+}
+/* ---------- fin Lot 6 : check global ---------- */
+
+/* Lot 6 : quatre cartes « idées de cadeau » sur une seule rangée (bon cadeau). */
+@media (min-width: 60rem) { .offers:has(> .offer:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Lot 6 bis : corrections après le second check (20 nov. 2026). */
+/* Cartes des associations : chaque carte garde sa hauteur de contenu, « Ce qui nous relie » suit le texte. */
+.assocs { align-items: start; }
+/* Titre « Vous vous reconnaissez ? » : jamais coupé dans un mot. */
+.doc h2 { overflow-wrap: normal; hyphens: manual; }
+@media (min-width: 56rem) { .doc h2 { font-size: var(--text-xl); } }
+/* Cartes d'offres : la zone prix + mention + bouton est calée en bas, les filets s'alignent entre cartes. */
+.offer > .offer__price, .offer > :not(.offer__price) + .offer__meta, .offer > :not(.offer__price):not(.offer__meta) + .actions { margin-top: auto; }
+.offer__meta { min-height: 2.6em; }
+
+/* ==================== Lot 7 (20 nov. 2026) ====================
+   Fusion des quatre fichiers temporaires de la phase 1 (b1, b2, b3, b4), dans cet ordre. */
+
+/* ---------- Lot 7, b1 ---------- */
+/* Réserver un séjour : compteur de participants à sa largeur naturelle (il s'étirait dans la grille .rsv__people) */
+.rsv__people .stepper { justify-self: start; width: 10rem; max-width: 100%; }
+.rsv__people .stepper__value { flex: 1 1 auto; min-width: 0; }
+
+/* Réserver un séjour : une date tient sur une ligne (libellé court écrit par build.py, span_short) */
+.rsv__dates, .rsv__dates[data-dates] { grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); }
+.rsv__date { padding-inline: var(--space-sm); }
+.rsv__date-main { font-size: var(--text-sm); text-wrap: balance; }
+@media (max-width: 29.99rem) {
+  /* Téléphone : deux colonnes, comme avant, avec un libellé un peu plus petit pour tenir sur une ligne */
+  .rsv__dates, .rsv__dates[data-dates] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rsv__date { padding-inline: 0.6rem; }
+  .rsv__date-main { font-size: 0.8125rem; letter-spacing: -0.005em; }
+}
+.rsv__dates.dates--fold + [data-dates-more] { margin-top: var(--space-sm); }
+
+/* Réserver un séjour : photos des chambres en vignettes, cliquables pour agrandir */
+.rsv__zoom {
+  grid-area: img; position: relative; z-index: 1; display: block; width: 100%; padding: 0; margin: 0 0 var(--space-xs);
+  border: 0; background: none; cursor: zoom-in; overflow: hidden; border-radius: var(--radius-media);
+}
+.rsv__zoom .rsv__room-img { width: 100%; height: 7.5rem; aspect-ratio: auto; object-fit: cover; margin: 0; transition: transform var(--dur-short) var(--ease-out); }
+.rsv__zoom:hover .rsv__room-img { transform: scale(1.03); }
+.rsv__zoom:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.rsv__zoom::after {
+  content: "+"; position: absolute; right: 0.4rem; bottom: 0.4rem; display: grid; place-items: center;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: rgba(255, 255, 255, 0.9); color: var(--color-navy);
+  font-size: 1.15rem; line-height: 1; pointer-events: none;
+}
+.rsv__rooms { container-type: inline-size; }
+@container (min-width: 34rem) {
+  .rsv__room:has(.rsv__zoom) {
+    grid-template-columns: 12.5rem minmax(0, 1fr) auto;
+    grid-template-areas: "img name price" "img desc price";
+    align-items: center;
+  }
+  .rsv__zoom { margin: 0; align-self: center; }
+  .rsv__zoom .rsv__room-img { height: 8.5rem; }
+}
+@container (min-width: 42rem) {
+  .rsv__room:has(.rsv__zoom) { grid-template-columns: 14rem minmax(0, 1fr) auto; }
+  .rsv__zoom .rsv__room-img { height: 9.5rem; }
+}
+
+/* Visionneuse (hoona.js, [data-zoom]) */
+.lightbox {
+  width: min(92vw, 75rem); max-width: none; max-height: 92vh; padding: 0; border: 0; background: transparent; overflow: visible;
+}
+.lightbox::backdrop { background: rgba(10, 14, 24, 0.82); }
+.lightbox__img { display: block; width: 100%; height: auto; max-height: 88vh; object-fit: contain; }
+.lightbox__close {
+  position: absolute; top: -0.6rem; right: -0.6rem; z-index: 1; width: 2.75rem; height: 2.75rem; display: grid; place-items: center;
+  border: 0; border-radius: 50%; background: #fff; color: #1d2a44; font-size: 1.6rem; line-height: 1; cursor: pointer;
+}
+.lightbox__close:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+@media (max-width: 39.99rem) {
+  .lightbox__close { top: auto; bottom: calc(100% + 0.5rem); right: 0; }
+}
+html.has-lightbox { overflow: hidden; }
+
+/* ---------- Lot 7, b2 ---------- */
+/* Étapes « Le déroulé » des fiches (consultation, bilan, échange découverte, papimi, bain de gongs).
+   Dans une colonne étroite, trois colonnes coupaient le titre et serraient la description :
+   le titre prend toute la ligne avec la durée à sa droite, la description passe dessous.
+   Seules les vraies durées s'affichent en pastille, sinon la cellule reste vide. */
+.retreat .rows--steps .row--3 { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-md); row-gap: var(--space-3xs); }
+.retreat .rows--steps .row--3 .row__title { grid-column: 1; grid-row: 1; }
+.retreat .rows--steps .row--3 .row__meta { grid-column: 2; grid-row: 1; justify-content: flex-end; }
+.retreat .rows--steps .row--3 .row__desc { grid-column: 1 / -1; grid-row: 2; }
+
+/* Consultation : les deux formats complémentaires (suivi, bilan) en petites cartes tarifaires, sur deux colonnes. */
+.offers.offers--more { margin-top: 0; }
+@media (min-width: 40rem) {
+  .offers.offers--more { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 46rem; }
+}
+
+/* Bain de gongs : les avis et la FAQ partagent le même fond. Sans changement de fond, la marge
+   basse d'une section pleine plus celle de l'avis créaient un grand vide avant la FAQ :
+   la section des avis s'arrête plus tôt pour que l'écart ressemble à celui d'un changement de section. */
+.section--joined { padding-bottom: 0; }
+.section--joined .quotes-wrap { margin-bottom: 0; }
+
+/* ---------- Lot 7, b3 ---------- */
+/* Point 5. Accueil : la photo de la chambre (entre « S'immerger » et le séjour) moins haute sur ordinateur ; mobile inchangé. */
+@media (min-width: 56rem) {
+  [data-page="index"] #sejour.plate img { height: 26.25rem; object-fit: cover; }
+}
+
+/* Point 14. L'approche : le bloc citation aligné sur la grille (bords de .wrap), un tiers moins haut, citation sur deux lignes. */
+@media (min-width: 56rem) {
+  [data-page="approche"] .strata:has(blockquote) {
+    width: calc(min(100%, var(--wide)) - 2 * var(--gutter));
+    margin-inline: auto;
+    padding-block: var(--space-3xl);
+  }
+  [data-page="approche"] .strata:has(blockquote) > .wrap { padding-block: 0 !important; }
+  [data-page="approche"] .strata blockquote p { max-width: 46ch; font-size: var(--text-2xl); line-height: 1.18; text-wrap: balance; }
+  [data-page="approche"] .strata blockquote footer { margin-top: var(--space-md); }
+}
+
+/* Point 28. hoona soutient : logo du partenaire en tête de carte. */
+.assoc__logo { display: grid; place-items: center; height: 8rem; padding: var(--space-md); margin: 0 0 var(--space-xs); border-radius: var(--radius-card, 1.25rem); background: var(--color-paper-2); }
+.assoc__logo img { width: auto; height: 4.75rem; max-width: 100%; object-fit: contain; }
+
+/* Point 27. hoona soutient : « Pourquoi » en surtitre (même rendu que « Nos partenaires »), y compris sur ordinateur où .doc h2 l'agrandissait. */
+.doc h2.insert { font-size: var(--text-xs); line-height: var(--leading-body); }
+
+/* ---------- Lot 7, b4 ---------- */
+/* ---------- Journal : filtres par axe sur une seule ligne défilante sous 60rem ---------- */
+@media (max-width: 59.99rem) {
+  .journal__filters {
+    flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter);
+    padding-bottom: 2px;
+    /* Fondu sur le bord droit : on devine qu'il reste des filtres à faire défiler. */
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+  }
+  .journal__filters::-webkit-scrollbar { display: none; }
+  .journal__filters .chip { flex: none; }
+  .journal__filters::after { content: ""; flex: none; width: 2rem; }
+}
+
+/* ---------- Bon cadeau : bloc final « Commander un bon cadeau » ---------- */
+.gift-buy { display: grid; gap: var(--space-xs); }
+.gift-buy__label {
+  margin: var(--space-xs) 0 0; font-size: var(--text-xs); font-weight: var(--weight-light);
+  letter-spacing: var(--tracking-insert); text-transform: uppercase; color: var(--color-ink-2);
+}
+.gift-buy__label:first-child { margin-top: 0; }
+.gift-buy__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: var(--space-2xs); }
+.gift-buy__grid--amounts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 48rem) { .gift-buy__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 22.5rem) { .gift-buy__grid--amounts { grid-template-columns: minmax(0, 1fr); } }
+.gift-buy__grid .btn { width: 100%; padding-inline: 0.8em; text-align: center; white-space: nowrap; }
+.section--deep .gift-buy__grid .btn--line { background: var(--color-paper); }
+.section--deep .gift-buy__grid .btn--line:hover { background: var(--color-ink); }
+
+/* Bon cadeau : la photo de la FAQ occupe toute la largeur sur mobile (le style en ligne la limite à 16rem). */
+@media (max-width: 55.99rem) {
+  .gift-faq__img { max-width: none !important; aspect-ratio: 4 / 3 !important; object-position: 50% 60%; }
+}
+
+/* ---------- Contact : horaires sous le numéro (texte d'attente) ---------- */
+.contact-lines [data-todo="horaires"] {
+  margin-top: calc(-0.5 * var(--space-xs)); font-size: var(--text-sm);
+  padding-left: calc(1.25 * var(--text-lg) + var(--space-xs));
+}
+
+/* ---------- Lot 7, phase 2 : composants transversaux ---------- */
+
+/* B3. Parcours : le bandeau replié « À la carte » tient sur une ligne, ses marges verticales sont divisées par deux.
+   Le titre se répartit sur deux lignes équilibrées sur mobile (« carte » ne reste plus seul). */
+.section:has(> .wrap > details.reco) { padding-block: calc(var(--space-3xl) / 2); }
+@media (max-width: 39.99rem) { .section:has(> .wrap > details.reco) { padding-block: calc(var(--space-2xl) / 2); } }
+.reco__title { text-wrap: balance; }
+
+/* B4. FAQ : un seul style sur toutes les pages (modèle journees.html, .faq-wrap). Le titre de section reste en grand,
+   les questions passent à la taille de lecture (--text-lg) et ne dépassent plus le titre. */
+.faq summary { font-size: var(--text-lg); }
+
+/* B6. Photos pleine largeur (.plate) : environ 55 à 60 % de la hauteur d'écran sur ordinateur, 520 px au plus.
+   Mobile inchangé (4/3, plus haut dans ce fichier). La photo de la chambre de l'accueil garde ses 420 px (b3, sélecteur plus précis). */
+@media (min-width: 56rem) {
+  .plate img, .plate--short img { height: min(58vh, 32.5rem); object-fit: cover; }
+}
+
+/* B7. Le centre (a-propos) : les photos des quatre espaces en 4/3 sous 60rem, au lieu de 4/5 (570 px de haut sur mobile). */
+@media (max-width: 59.99rem) {
+  .space img { aspect-ratio: 4 / 3; object-fit: cover; }
+}
+/* B7. « Le lieu » sur l'accueil : photos en 4/3 sur mobile (une colonne). Un voile en bas de chaque photo rend l'étiquette
+   lisible partout, notamment « Le centre », dont la façade claire effaçait l'étiquette. */
+@media (max-width: 39.99rem) {
+  .place img { aspect-ratio: 4 / 3; }
+}
+.place::after { content: ""; position: absolute; inset: auto 0 0 0; height: 45%; background: linear-gradient(to top, var(--color-veil-2), transparent); pointer-events: none; }
+.place figcaption { z-index: 1; }
+
+/* B8. Témoignages vidéo : même bande que les avis Google (intitulé, flèches). Sur mobile la bande va jusqu'au bord de l'écran
+   et la carte suivante dépasse, pour montrer qu'on peut faire défiler. */
+.vt-wrap .vt-grid { margin-bottom: 0; }
+@media (max-width: 59.99rem) {
+  .vt-wrap .vt-grid {
+    margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter);
+    gap: var(--space-sm);
+  }
+}
+/* ==================== fin Lot 7 ==================== */
