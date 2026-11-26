@@ -245,11 +245,11 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Le bilan holistique",
-          "texte": "1h20 avec Olivia et une thérapeute pour évaluer vos 7 axes et savoir lequel soutenir en priorité. Au centre ou à distance.",
-          "label": "Réserver le bilan",
-          "url": "bilan.html",
-          "prix": "140 €"
+          "titre": "Une consultation de naturopathie",
+          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes et savoir lequel soutenir en priorité. La consultation a lieu au centre ou à distance.",
+          "label": "Réserver la consultation",
+          "url": "consultation.html",
+          "prix": "120 €"
         },
         {
           "phase": "experimenter",
@@ -277,7 +277,6 @@
         }
       ],
       "soins": [
-        "Bilan holistique individuel, au centre",
         "Consultation de naturopathie holistique",
         "Hydrothérapie du côlon",
         "Massage circulatoire des jambes",

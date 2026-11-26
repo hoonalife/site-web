@@ -1,62 +1,6 @@
 {
   "categories": [
     {
-      "slug": "bilans",
-      "nom": "Holistic assessments",
-      "intro": "The recommended starting point: take stock of your 7 axes to know which one to support first.",
-      "image": "assets/img/bilan.webp",
-      "image_caption": "The consultation space",
-      "prestations": [
-        {
-          "nom": "One-to-one holistic assessment, at the centre",
-          "description": "With Olivia and a therapist, for a personalised analysis.",
-          "duree": 80,
-          "prix": 140,
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/84348096"
-        },
-        {
-          "nom": "One-to-one holistic assessment, remote",
-          "description": "The same assessment, via Zoom, from home.",
-          "duree": 80,
-          "prix": 140,
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/91421098"
-        },
-        {
-          "nom": "Small-group holistic assessment",
-          "description": "A guided half-day, in a group.",
-          "duree": 180,
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "url": "mailto:hello@hoona.life?subject=je%20souhaite%20participer%20%C3%A0%20un%20bilan%20holistique%20en%20groupe&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A"
-        }
-      ]
-    },
-    {
       "slug": "consultations",
       "nom": "Consultations",
       "intro": "Personalised support from our experts to sustain or restore your vitality, and keep it up on your own.",
@@ -291,7 +235,7 @@
         },
         {
           "nom": "Colon hydrotherapy",
-          "description": "A gentle cleanse of the colon to support elimination and digestive comfort.",
+          "description": "A gentle cleanse of the colon to support elimination and digestive comfort.<br><br>This treatment is carried out only on medical prescription. Contact us by phone or email to schedule your session (please bring your prescription on the day of your visit).",
           "duree": 90,
           "prix": 120,
           "axes": [
@@ -299,7 +243,7 @@
             "systeme-nerveux",
             "psycho-emotionnel"
           ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76346936"
+          "url": "mailto:hello@hoona.life?subject=Colon%20hydrotherapy%20%E2%80%93%20appointment%20request&body=First%20name%3A%0D%0ALast%20name%3A%0D%0APhone%20number%3A%0D%0A%0D%0AYour%20message%3A%0D%0A%0D%0A"
         }
       ]
     },

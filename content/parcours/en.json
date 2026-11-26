@@ -245,11 +245,11 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "The holistic assessment",
-          "texte": "80 minutes with Olivia and a therapist to assess your 7 axes and know which one to support first. At the centre or remotely.",
-          "label": "Book the assessment",
-          "url": "bilan.html",
-          "prix": "€140"
+          "titre": "A naturopathy consultation",
+          "texte": "80 minutes with a naturopath to take stock of your 7 axes and know which one to support first. The consultation takes place at the centre or remotely.",
+          "label": "Book the consultation",
+          "url": "consultation.html",
+          "prix": "€120"
         },
         {
           "phase": "experimenter",
@@ -277,7 +277,6 @@
         }
       ],
       "soins": [
-        "One-to-one holistic assessment, at the centre",
         "Holistic naturopathy consultation",
         "Colon hydrotherapy",
         "Circulatory leg massage",

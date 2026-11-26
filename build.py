@@ -69,9 +69,9 @@ def flower(lang):
 SITE_URL = "https://www.hoona.life"   # pour les balises hreflang absolues
 LANGS = ["fr", "nl", "en"]             # ordre du sélecteur
 DEFAULT_LANG = "fr"
-NAV_KEYS = ["APPROCHE", "SEJOURS", "SOINS", "SESSIONS", "BILAN", "APROPOS", "CONSULTATION", "JOURNEES"]
+NAV_KEYS = ["APPROCHE", "SEJOURS", "SOINS", "SESSIONS", "APROPOS", "CONSULTATION", "JOURNEES"]
 # Les entrées à sous-menu de la barre sont marquées « page courante » pour toutes les pages qu'elles regroupent.
-NAV_GROUPS = {"COMPRENDRE": {"CONSULTATION", "BILAN", "PARCOURS", "CALL"}, "EXPERIMENTER": {"SOINS", "SESSIONS", "JOURNEES", "CADEAU"},
+NAV_GROUPS = {"COMPRENDRE": {"CONSULTATION", "PARCOURS", "CALL"}, "EXPERIMENTER": {"SOINS", "SESSIONS", "JOURNEES", "CADEAU"},
               "IMMERGER": {"SEJOURS"}, "APROPOS": {"APPROCHE", "APROPOS", "JOURNAL", "SOUTIEN", "CONTACT"}}
 
 CONTENT = ROOT / "content"
@@ -260,6 +260,16 @@ def axes_tags(item, t, label=False):
     return '<span class="axes-tags">%s%s</span>' % (lab, "".join('<span class="axes-tag">%s</span>' % e(t["axes"][a]) for a in axes))
 
 
+def desc_html(text, lang, page=None):
+    """Description d'une prestation : texte échappé, sauf <br> qui reste un retour à la ligne (hydrothérapie du côlon, 26 nov. 2026)."""
+    return link_products(htmllib.escape(str(text or ""), quote=True), lang, page).replace("&lt;br&gt;", "<br>")
+
+
+def desc_plain(text):
+    """La même description sans balise, pour les données structurées."""
+    return re.sub(r"(<br\s*/?>)+", " ", str(text or ""))
+
+
 def actions(item, t, lang):
     """Réserver (agenda Acuity, nouvel onglet) ou Nous contacter, puis Pack 5+1 et Abonnement s'ils existent."""
     e = lambda x: htmllib.escape(str(x), quote=True)
@@ -394,7 +404,7 @@ def soin_row(i, t, lang):
             '<span class="row__desc">%s%s</span><span class="row__meta">%s</span>%s'
             '<span class="row__act">%s</span></div>'
             % (" row--locked" if lock else "", " ".join(a for a in i.get("axes", []) if a in AXES), alias, row_title(i, e),
-               link_products(e(i.get("description")), lang, i.get("page")), axes_tags(i, t, label=True),
+               desc_html(i.get("description"), lang, i.get("page")), axes_tags(i, t, label=True),
                pill(duree(i.get("duree", 0), lang), ICON_CLOCK) + (lock_badge(t) if lock else ""), price_span(i.get("prix"), t, lang),
                actions(i, t, lang)))
 
@@ -407,7 +417,7 @@ def session_row(i, t, lang):
     return ('        <div class="row row--soin row--fold item" id="s-%s" data-axes="%s"><span class="row__title">%s</span>'
             '<span class="row__desc">%s%s</span><span class="row__meta">%s</span>%s'
             '<span class="row__act">%s</span></div>'
-            % (slugify(i.get("nom", "")), " ".join(a for a in i.get("axes", []) if a in AXES), row_title(i, e), link_products(e(i.get("description")), lang, i.get("page")),
+            % (slugify(i.get("nom", "")), " ".join(a for a in i.get("axes", []) if a in AXES), row_title(i, e), desc_html(i.get("description"), lang, i.get("page")),
                axes_tags(i, t, label=True), pills, price_span(i.get("prix"), t, lang), actions(i, t, lang)))
 
 
@@ -738,7 +748,7 @@ def soins_jsonld(cats, t, lang):
         for i in c.get("prestations", []):
             if i.get("prix") in (None, ""):
                 continue
-            svc = {"@type": "Service", "name": i.get("nom"), "description": i.get("description") or "", "provider": ORG,
+            svc = {"@type": "Service", "name": i.get("nom"), "description": desc_plain(i.get("description")), "provider": ORG,
                    "serviceType": c.get("nom"), "offers": [offer(i["prix"], i.get("url"), lang, "soins")]}
             if i.get("pack"):
                 svc["offers"].append(dict(offer(i["pack"], i.get("url_pack"), lang, "soins"), name=t["pack_label"]))
@@ -1282,7 +1292,7 @@ def write_search_index(langs):
     puis une entrée par soin et par session qui pointe vers sa ligne du catalogue ou sa page dédiée."""
     section_of = {"SOINS": "m_soins", "SESSIONS": "m_sessions", "SEJOURS": "m_sejours", "JOURNAL": "m_journal",
                   "JOURNEES": "nav_experimenter", "CADEAU": "nav_experimenter",
-                  "CONSULTATION": "nav_comprendre", "BILAN": "nav_comprendre", "PARCOURS": "nav_comprendre", "CALL": "nav_comprendre",
+                  "CONSULTATION": "nav_comprendre", "PARCOURS": "nav_comprendre", "CALL": "nav_comprendre",
                   "APPROCHE": "nav_apropos", "APROPOS": "nav_apropos", "SOUTIEN": "nav_apropos", "CONTACT": "nav_apropos"}
     section_page = {"index": "m_home", "contact": "m_contact", "bon-cadeau": "nav_experimenter", "entreprises": "m_entreprises",
                     "echange-decouverte": "nav_comprendre", "journal": "m_journal", "reserver-sejour": "m_sejours"}

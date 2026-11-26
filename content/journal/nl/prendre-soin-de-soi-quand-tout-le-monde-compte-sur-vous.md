@@ -9,9 +9,9 @@ image_caption: Het Zoniënwoud · hoona
 author: Het hoona-team
 cta_label: De retreats ontdekken
 cta_url: sejours.html
-cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de holistische vitaliteitscheck eerst je zeven vitaliteitsassen in kaart.
-cta2_label: Mijn vitaliteitscheck boeken
-cta2_url: bilan.html
+cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de consultatie naturopathie eerst je zeven vitaliteitsassen in kaart.
+cta2_label: Mijn consultatie boeken
+cta2_url: consultation.html
 ---
 
 Er is een vraag die we bijna elke week in het centrum horen, op duizend manieren geformuleerd: « Hoe zorg ik voor mezelf, terwijl iedereen op mij rekent? » Ze komt van mensen die veel dragen. Een gezin, een team, ouders die ouder worden, vrienden die bellen als het niet gaat. Betrouwbare, actieve mensen, op wie je kunt rekenen. En die zichzelf, op den duur, vergeten.

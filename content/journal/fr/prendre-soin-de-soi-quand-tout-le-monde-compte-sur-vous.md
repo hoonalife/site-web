@@ -9,9 +9,9 @@ image_caption: La forêt de Soignes · hoona
 author: L'équipe hoona
 cta_label: Découvrir les séjours
 cta_url: sejours.html
-cta_text: Vous passez souvent après les autres ? Le séjour immersif vous offre cinq jours rien que pour vous, pour retrouver votre élan vital loin de ce qui vous sollicite. Si vous préférez avancer pas à pas, le bilan holistique fait d’abord le point sur vos sept axes de vitalité.
-cta2_label: Réserver mon bilan
-cta2_url: bilan.html
+cta_text: Vous passez souvent après les autres ? Le séjour immersif vous offre cinq jours rien que pour vous, pour retrouver votre élan vital loin de ce qui vous sollicite. Si vous préférez avancer pas à pas, la consultation de naturopathie fait d’abord le point sur vos sept axes de vitalité.
+cta2_label: Réserver ma consultation
+cta2_url: consultation.html
 ---
 
 Il y a une question que nous entendons presque chaque semaine au centre, formulée de mille façons : « Comment prendre soin de moi, alors que tout le monde compte sur moi ? » Elle vient de personnes qui tiennent beaucoup de choses. Une famille, une équipe, des parents qui vieillissent, des amis qui appellent quand ça ne va pas. Des personnes fiables, actives, sur qui l'on peut compter. Et qui, à force, s'oublient.

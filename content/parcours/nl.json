@@ -245,11 +245,11 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "De holistische vitaliteitscheck",
-          "texte": "1u20 met Olivia en een therapeute om je 7 assen te evalueren en te weten welke je het eerst ondersteunt. In het centrum of op afstand.",
-          "label": "De check boeken",
-          "url": "bilan.html",
-          "prix": "140 €"
+          "titre": "Een naturopathie-consultatie",
+          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en te weten welke je het eerst ondersteunt. De consultatie vindt plaats in het centrum of op afstand.",
+          "label": "De consultatie boeken",
+          "url": "consultation.html",
+          "prix": "120 €"
         },
         {
           "phase": "experimenter",
@@ -277,7 +277,6 @@
         }
       ],
       "soins": [
-        "Individuele holistische vitaliteitscheck, in het centrum",
         "Holistische naturopathie-consultatie",
         "Colonhydrotherapie",
         "Circulatiemassage van de benen",

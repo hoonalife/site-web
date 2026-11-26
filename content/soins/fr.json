@@ -1,62 +1,6 @@
 {
   "categories": [
     {
-      "slug": "bilans",
-      "nom": "Bilans holistiques",
-      "intro": "Le point de départ conseillé : faire le point sur vos 7 axes pour savoir lequel soutenir en priorité.",
-      "image": "assets/img/bilan.webp",
-      "image_caption": "L'espace Consultations",
-      "prestations": [
-        {
-          "nom": "Bilan holistique individuel, au centre",
-          "description": "Avec Olivia et une thérapeute, pour une analyse personnalisée.",
-          "duree": 80,
-          "prix": 140,
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/84348096"
-        },
-        {
-          "nom": "Bilan holistique individuel, à distance",
-          "description": "Le même bilan, via Zoom, depuis chez vous.",
-          "duree": 80,
-          "prix": 140,
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/91421098"
-        },
-        {
-          "nom": "Bilan holistique en petit groupe",
-          "description": "Une demi-journée accompagnée, en groupe.",
-          "duree": 180,
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "url": "mailto:hello@hoona.life?subject=je%20souhaite%20participer%20%C3%A0%20un%20bilan%20holistique%20en%20groupe&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A"
-        }
-      ]
-    },
-    {
       "slug": "consultations",
       "nom": "Consultations",
       "intro": "Un accompagnement personnalisé avec nos experts pour soutenir ou restaurer votre vitalité, de façon autonome.",
@@ -160,7 +104,11 @@
         },
         {
           "nom": "Régénération cellulaire par radiofréquence - Indiba",
-          "alias": ["Indiba, radiofréquence", "Indiba", "radiofréquence"],
+          "alias": [
+            "Indiba, radiofréquence",
+            "Indiba",
+            "radiofréquence"
+          ],
           "description": "Une radiofréquence de 448 kHz pour soutenir la régénération naturelle et l'énergie cellulaire.",
           "duree": 45,
           "prix": 100,
@@ -175,7 +123,13 @@
         },
         {
           "nom": "Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit",
-          "alias": ["IHHT, Mitovit", "IHHT Mitovit", "IHHT", "Mitovit", "hypoxie"],
+          "alias": [
+            "IHHT, Mitovit",
+            "IHHT Mitovit",
+            "IHHT",
+            "Mitovit",
+            "hypoxie"
+          ],
           "description": "Une alternance d'air pauvre puis riche en oxygène, comme un entraînement en altitude.",
           "duree": 50,
           "prix": 60,
@@ -191,7 +145,11 @@
         },
         {
           "nom": "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
-          "alias": ["QRS et Airnergy", "QRS", "Airnergy"],
+          "alias": [
+            "QRS et Airnergy",
+            "QRS",
+            "Airnergy"
+          ],
           "description": "Un champ magnétique doux relance la circulation, puis vous respirez un air enrichi en oxygène actif.",
           "duree": 25,
           "prix": 30,
@@ -206,7 +164,10 @@
         },
         {
           "nom": "Exposition à la lumière infrarouge",
-          "alias": ["Lumière infrarouge", "infrarouge"],
+          "alias": [
+            "Lumière infrarouge",
+            "infrarouge"
+          ],
           "description": "Une chaleur douce pour soutenir la régénération et recharger l'énergie.",
           "duree": 25,
           "prix": 30,
@@ -276,7 +237,7 @@
         },
         {
           "nom": "Hydrothérapie du côlon",
-          "description": "Un nettoyage doux du côlon pour soutenir l'élimination et le confort digestif.",
+          "description": "Un nettoyage doux du côlon pour soutenir l'élimination et le confort digestif.<br><br>Ce soin est réalisé uniquement sur prescription médicale. Contactez-nous par téléphone ou par e-mail pour planifier votre séance (merci de vous munir de votre ordonnance le jour de votre venue).",
           "duree": 90,
           "prix": 120,
           "axes": [
@@ -284,7 +245,7 @@
             "systeme-nerveux",
             "psycho-emotionnel"
           ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76346936"
+          "url": "mailto:hello@hoona.life?subject=Hydroth%C3%A9rapie%20du%20c%C3%B4lon%20%E2%80%93%20prise%20de%20rendez-vous&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A"
         }
       ]
     },
@@ -311,7 +272,10 @@
         },
         {
           "nom": "Massage du corps pour 2 personnes - sur demande",
-          "alias": ["Massage du corps à deux", "massage en duo"],
+          "alias": [
+            "Massage du corps à deux",
+            "massage en duo"
+          ],
           "description": "Le même massage, partagé à deux. Sur demande.",
           "duree": 90,
           "prix": 250,
@@ -337,7 +301,10 @@
         },
         {
           "nom": "Massage circulatoire des jambes",
-          "alias": ["Drainage lymphatique des jambes", "drainage lymphatique"],
+          "alias": [
+            "Drainage lymphatique des jambes",
+            "drainage lymphatique"
+          ],
           "description": "Pour alléger les jambes lourdes et relancer la circulation.",
           "duree": 60,
           "prix": 100,
@@ -364,7 +331,10 @@
         },
         {
           "nom": "Massage visage, pieds & voyage sonore",
-          "alias": ["Visage, pieds et voyage sonore", "réflexologie"],
+          "alias": [
+            "Visage, pieds et voyage sonore",
+            "réflexologie"
+          ],
           "description": "Un soin en trois temps pour apaiser le mental et harmoniser le système nerveux.",
           "duree": 90,
           "prix": 150,
@@ -393,7 +363,10 @@
         },
         {
           "nom": "Massage du ventre Chi Nei Tsang",
-          "alias": ["Chi Nei Tsang, massage du ventre", "Chi Nei Tsang"],
+          "alias": [
+            "Chi Nei Tsang, massage du ventre",
+            "Chi Nei Tsang"
+          ],
           "description": "Un massage abdominal pour la digestion et les tensions physiques et émotionnelles.",
           "duree": 60,
           "prix": 100,
@@ -408,7 +381,10 @@
         },
         {
           "nom": "Massage vietnamien Dien Chan",
-          "alias": ["Dien Chan, massage vietnamien", "Dien Chan"],
+          "alias": [
+            "Dien Chan, massage vietnamien",
+            "Dien Chan"
+          ],
           "description": "Une multi-réflexologie du visage et du corps pour la détente et la circulation.",
           "duree": 60,
           "prix": 100,
