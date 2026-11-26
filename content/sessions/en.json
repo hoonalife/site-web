@@ -66,7 +66,7 @@
     {
       "slug": "voyagesonore",
       "nom": "Sound journey",
-      "intro": "The vibration of the gongs, an immersive and regenerating experience led by Coralie.",
+      "intro": "The vibration of the gongs, as a gong bath or after a Kundalini yoga kriya, for an immersive and regenerating experience.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_caption": "The dome",
       "sessions": [
@@ -92,6 +92,31 @@
             "psycho-emotionnel",
             "sens"
           ]
+        },
+        {
+          "nom": "Body & Sound Experience",
+          "description": "An invitation to come back to your body, release what is ready to be released, and make more room for calm. For two hours, let yourself be guided through a Kundalini yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open integration time, where you are welcome to stay, share, and draw a card.",
+          "horaire": [
+            {
+              "jour": "jeu",
+              "heure": "19:00"
+            }
+          ],
+          "duree": 120,
+          "prix": 30,
+          "pack": null,
+          "abo": null,
+          "url": "https://hoonalife.as.me/?appointmentType=98393658",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "sommeil",
+            "mouvement",
+            "systeme-nerveux",
+            "psycho-emotionnel",
+            "sens"
+          ],
+          "note": "monthly"
         }
       ]
     },
@@ -261,41 +286,6 @@
             "mouvement",
             "systeme-nerveux"
           ]
-        }
-      ]
-    },
-    {
-      "slug": "yogaetson",
-      "nom": "Yoga and sound journey",
-      "intro": "A yoga session followed by a gong bath, for a complete body and mind reconnection.",
-      "image": "assets/img/lieu-dome.webp",
-      "image_position": "center 62%",
-      "image_caption": "The dome at dusk",
-      "sessions": [
-        {
-          "nom": "Body & Sound Experience",
-          "description": "An invitation to come back to your body, release what is ready to be released, and make more room for calm. For two hours, let yourself be guided through a Kundalini yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open integration time, where you are welcome to stay, share, and draw a card.",
-          "horaire": [
-            {
-              "jour": "jeu",
-              "heure": "19:00"
-            }
-          ],
-          "duree": 120,
-          "prix": 30,
-          "pack": null,
-          "abo": null,
-          "url": "https://hoonalife.as.me/?appointmentType=98393658",
-          "url_pack": "",
-          "url_abo": "",
-          "axes": [
-            "sommeil",
-            "mouvement",
-            "systeme-nerveux",
-            "psycho-emotionnel",
-            "sens"
-          ],
-          "note": "monthly"
         }
       ]
     }
