@@ -20,7 +20,7 @@ Bonne nouvelle : il se nourrit de gestes simples, bien avant les compléments.
 
 ## Ça commence dans la bouche
 
-La bouche est la première étape du système digestif, et elle abrite déjà plus de 700 espèces de bactéries. Mastiquer lentement, poser ses couverts entre deux bouchées, c'est donner à l'estomac un travail déjà à moitié fait. Manger debout, pressé, en dix minutes, c'est l'inverse. Un espace calme au moment du repas, même court, change la digestion. Et une bouche en bon état, c'est aussi un intestin moins exposé aux bactéries indésirables.
+La bouche est la première étape du système digestif et elle abrite déjà plus de 700 espèces de bactéries. Mastiquer lentement, poser ses couverts entre deux bouchées, c'est donner à l'estomac un travail déjà à moitié fait. Manger debout, pressé, en dix minutes, c'est l'inverse. Un espace calme au moment du repas, même court, change la digestion. Et une bouche en bon état, c'est aussi un intestin moins exposé aux bactéries indésirables.
 
 ## Douze habitudes qui protègent le microbiote
 
@@ -41,7 +41,7 @@ Rien d'extrême. Chacune de ces habitudes se prend une à la fois, et chacune co
 
 ## Ce qui l'abîme sans bruit
 
-Les repas avalés en vitesse, les produits ultra-transformés, le sucre et les farines raffinées, l'alcool quotidien, et un stress qui ne redescend jamais : le ventre est le premier à en faire les frais. Le microbiote et le système nerveux se parlent dans les deux sens. Une digestion sensible en période de tension n'a rien d'étonnant, et c'est souvent par la respiration et le sommeil que l'on aide le ventre.
+Les repas avalés en vitesse, les produits ultra-transformés, le sucre et les farines raffinées, l'alcool quotidien et un stress qui ne redescend jamais : le ventre est le premier à en faire les frais. Le microbiote et le système nerveux se parlent dans les deux sens. Une digestion sensible en période de tension n'a rien d'étonnant, et c'est souvent par la respiration et le sommeil que l'on aide le ventre.
 
 ## Et le frigo ?
 
@@ -49,4 +49,4 @@ Un détail que l'on oublie : le froid ralentit les bactéries, il ne les arrête
 
 ## Le vase et le débordement
 
-Les 7 axes fonctionnent comme des vases communicants. Un microbiote fatigué pèse sur le sommeil, l'humeur et l'énergie ; un sommeil réparé, un stress apaisé et une assiette plus vivante le rechargent. Nous vous invitons à commencer par un geste de la liste, celui qui vous paraît le plus facile, et à observer pendant deux semaines. Le ventre répond vite quand on l'écoute.
+Les 7 axes fonctionnent comme des vases communicants. Un microbiote fatigué pèse sur le sommeil, l'humeur et l'énergie ; un sommeil réparé, un stress apaisé et une assiette plus vivante le rechargent. Nous vous invitons à commencer par le geste de la liste qui vous paraît le plus facile et à observer pendant deux semaines. Le ventre répond vite quand on l'écoute.

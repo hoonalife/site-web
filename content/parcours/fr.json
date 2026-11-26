@@ -15,7 +15,7 @@
         "Les pensées tournent le soir et ne s'arrêtent plus.",
         "La patience s'use, les réactions montent plus vite qu'avant.",
         "Écouter les autres, même ceux que vous aimez, vous demande un effort.",
-        "Vous tenez la maison, le travail, la famille, et vous vous demandez combien de temps encore."
+        "Vous tenez la maison, le travail, la famille et vous vous demandez combien de temps encore."
       ],
       "axes": [
         "systeme-nerveux",
@@ -188,7 +188,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Sérénité absolue »",
-          "texte": "Vous recevez deux massages spécifiques d'une heure, avec le sauna privé, un bain aux sels de magnésium, la lumière infrarouge, QRS et Airnergy, et un lunch au centre.",
+          "texte": "Vous recevez deux massages spécifiques d'une heure, avec le sauna privé, un bain aux sels de magnésium, la lumière infrarouge, QRS, Airnergy et un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-serenite-absolue",
           "prix": "332 €"
@@ -235,7 +235,7 @@
         "Vous sentez que le quotidien encrasse : écrans, alcool, sucre, informations.",
         "Vous cherchez des repères fiables dans un monde de remèdes miracles.",
         "Vous voulez comprendre votre corps avant qu'il ne tire la sonnette.",
-        "Vous aimez bouger, dehors, et vous voudriez plus de régularité."
+        "Vous aimez bouger dehors et vous voudriez plus de régularité."
       ],
       "axes": [
         "detox",

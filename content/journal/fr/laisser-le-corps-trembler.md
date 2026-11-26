@@ -14,7 +14,7 @@ cta2_label: Découvrir les séjours
 cta2_url: sejours.html
 ---
 
-Observez un animal après une frayeur : il tremble de tout son corps pendant quelques secondes, puis il reprend sa vie. Ce tremblement n'est pas un reste de peur. C'est la façon dont le système nerveux évacue l'adrénaline et le cortisol mobilisés pour fuir ou combattre. Nous avons le même réflexe. Mais nous avons appris à le retenir : on ne tremble pas en réunion, ni devant ses enfants. La tension reste alors stockée dans les muscles, et s'y installe.
+Observez un animal après une frayeur : il tremble de tout son corps pendant quelques secondes, puis il reprend sa vie. Ce tremblement n'est pas un reste de peur. C'est la façon dont le système nerveux évacue l'adrénaline et le cortisol mobilisés pour fuir ou combattre. Nous avons le même réflexe. Mais nous avons appris à le retenir : on ne tremble pas en réunion, ni devant ses enfants. La tension reste alors stockée dans les muscles et s'y installe.
 
 ## Le psoas, muscle de l'alerte
 
@@ -33,7 +33,7 @@ Ce tremblement envoie au cerveau le message que le danger est passé. Le systèm
 
 Les premières séances se font accompagné, avec un facilitateur formé, pour apprendre à doser. C'est le point important : l'autorégulation est la clé, on ne force jamais le processus. Si l'intensité monte trop, on pose les jambes à plat ou on se tourne sur le côté, et les tremblements s'arrêtent. Dix à quinze minutes de tremblement suffisent largement, deux à trois fois par semaine. Ensuite, la pratique s'emporte à la maison.
 
-Après une séance : boire de l'eau, se reposer, marcher doucement, éviter les stimulations fortes, écrans compris, et dormir assez. Le corps intègre pendant les heures qui suivent.
+Après une séance : boire de l'eau, se reposer, marcher doucement, dormir assez et éviter les stimulations fortes, écrans compris. Le corps intègre pendant les heures qui suivent.
 
 ## À qui cela ne s'adresse pas
 
@@ -41,4 +41,4 @@ La méthode demande un avis avant de commencer en cas de grossesse, après une o
 
 ## Un axe parmi sept
 
-Chez hoona, le psycho-émotionnel est un axe de vitalité à part entière : apprendre à reconnaître, accueillir et apaiser ce qui nous traverse, et comprendre son impact sur notre biologie. TRE en est une porte d'entrée corporelle, sans avoir à raconter quoi que ce soit. Le yoga, les [bains de gongs](bain-de-gongs.html), le coaching de vie ou une consultation en sont d'autres. L'important est de ne pas laisser le corps seul avec ce qu'il retient.
+Chez hoona, le psycho-émotionnel est un axe de vitalité à part entière : apprendre à reconnaître, accueillir et apaiser ce qui nous traverse et à comprendre son impact sur notre biologie. TRE en est une porte d'entrée corporelle, sans avoir à raconter quoi que ce soit. Le yoga, les [bains de gongs](bain-de-gongs.html), le coaching de vie ou une consultation en sont d'autres. L'important est de ne pas laisser le corps seul avec ce qu'il retient.

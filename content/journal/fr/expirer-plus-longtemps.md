@@ -42,6 +42,6 @@ Avant une réunion, dans la voiture à l'arrêt, dans la file du supermarché. A
 
 ## Le stress ne vit pas que dans la tête
 
-Il se montre souvent ailleurs d'abord : des nuits plus courtes, une digestion plus sensible, une énergie qui chute l'après-midi. Ce sont des signaux à écouter, pas des raisons de s'inquiéter. Chez hoona, le système nerveux est l'un des 7 axes de vitalité, et l'un des plus transversaux : quand il s'apaise, le sommeil, la digestion et l'humeur suivent.
+Il se montre souvent ailleurs d'abord : des nuits plus courtes, une digestion plus sensible, une énergie qui chute l'après-midi. Ce sont des signaux à écouter, pas des raisons de s'inquiéter. Chez hoona, le système nerveux est l'un des 7 axes de vitalité et l'un des plus transversaux : quand il s'apaise, le sommeil, la digestion et l'humeur suivent.
 
 Le souffle est la porte d'entrée la moins chère. Les sessions de yoga au dôme, les [bains de gongs](bain-de-gongs.html) ou une séance de QRS en sont d'autres, quand on a envie d'être accompagné.

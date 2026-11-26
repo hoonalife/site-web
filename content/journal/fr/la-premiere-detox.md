@@ -33,7 +33,7 @@ Il filtre, transforme, fabrique la bile qui digère les graisses, stocke et dist
 
 ## Un geste à la maison : la bouillotte sur le foie
 
-Au centre, le cataplasme du foie associe des lingettes de plantes fraîches, dont l'achillée millefeuille, et une bouillotte chaude. La chaleur stimule la circulation locale, soutient la production de bile et détend le ventre. Les plantes décongestionnent en douceur.
+Au centre, le cataplasme du foie associe une bouillotte chaude et des lingettes de plantes fraîches, dont l'achillée millefeuille. La chaleur stimule la circulation locale, soutient la production de bile et détend le ventre. Les plantes décongestionnent en douceur.
 
 À la maison, la version simple se résume à la chaleur :
 
@@ -46,8 +46,8 @@ C'est particulièrement bienvenu en hiver, quand le froid s'installe. En cas de 
 
 ## Le bain qui aide à éliminer
 
-Autre allié des émonctoires : le bain aux sels de magnésium. La chaleur ouvre les vaisseaux, fait transpirer, et le magnésium passe par la peau. Pour une version maison, une tasse de sel d'Epsom ou de chlorure de magnésium dans une eau à 37 ou 38 °C, vingt minutes, puis un rinçage. Pas trop chaud, et pas dans les deux heures qui précèdent le coucher, pour laisser au corps le temps de redescendre en température.
+Autre allié des émonctoires : le bain aux sels de magnésium. La chaleur ouvre les vaisseaux, fait transpirer, et le magnésium passe par la peau. Pour une version maison, une tasse de sel d'Epsom ou de chlorure de magnésium dans une eau à 37 ou 38 °C, vingt minutes, puis un rinçage. Pas trop chaud et pas dans les deux heures qui précèdent le coucher, pour laisser au corps le temps de redescendre en température.
 
 ## Et la vraie cure ?
 
-Elle existe, et elle se prépare. Une détox qui mobilise les toxines sans que les émonctoires puissent suivre fatigue plus qu'elle n'allège. C'est pourquoi la consultation détox holistique regarde d'abord le terrain : digestion, sommeil, stress, hydratation. Puis seulement, les soins qui accélèrent : sauna privé, hydrothérapie du côlon, séances de QRS. L'ordre compte autant que les outils.
+Elle existe et elle se prépare. Une détox qui mobilise les toxines sans que les émonctoires puissent suivre fatigue plus qu'elle n'allège. C'est pourquoi la consultation détox holistique regarde d'abord le terrain : digestion, sommeil, stress, hydratation. Puis seulement, les soins qui accélèrent : sauna privé, hydrothérapie du côlon, séances de QRS. L'ordre compte autant que les outils.

@@ -14,7 +14,7 @@ cta2_label: Offrir une initiation
 cta2_url: bon-cadeau.html
 ---
 
-Le mouvement est l'un des 7 axes de vitalité hoona, et le plus simple à mettre en route. Pas besoin de salle ni d'abonnement : une paire de bâtons, de bonnes chaussures et un chemin. À Tervuren, le chemin commence à la porte du centre et entre dans la forêt de Soignes.
+Le mouvement est l'un des 7 axes de vitalité hoona et le plus simple à mettre en route. Pas besoin de salle ni d'abonnement : une paire de bâtons, de bonnes chaussures et un chemin. À Tervuren, le chemin commence à la porte du centre et entre dans la forêt de Soignes.
 
 ## Ce que la marche nordique fait au corps
 

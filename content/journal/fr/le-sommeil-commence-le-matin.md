@@ -14,11 +14,11 @@ cta2_label: Voir le Yoga Nidra
 cta2_url: sessions.html#s-yoga-nidra
 ---
 
-Un peu décalé depuis le passage à l'heure d'hiver ? C'est normal, et c'est passager. Notre corps fonctionne sur un rythme de 24 heures, et il a un repère favori pour se mettre à l'heure : la lumière du matin. Dès qu'elle atteint nos yeux, l'organisme sait que la journée commence. Il enclenche son rythme de jour et, discrètement, prépare déjà la nuit suivante. Le cycle du sommeil commence donc... le matin.
+Un peu décalé depuis le passage à l'heure d'hiver ? C'est normal et c'est passager. Notre corps fonctionne sur un rythme de 24 heures et il a un repère favori pour se mettre à l'heure : la lumière du matin. Dès qu'elle atteint nos yeux, l'organisme sait que la journée commence. Il enclenche son rythme de jour et, discrètement, prépare déjà la nuit suivante. Le cycle du sommeil commence donc... le matin.
 
 ## Avant tout remède, les bases
 
-Avant de considérer qu'il y a un problème de sommeil, nous vous invitons à vérifier que les conditions de base sont réunies. C'est moins spectaculaire qu'un complément ou qu'un gadget, et c'est ce qui change le plus de choses.
+Avant de considérer qu'il y a un problème de sommeil, nous vous invitons à vérifier que les conditions de base sont réunies. C'est moins spectaculaire qu'un complément ou qu'un gadget et c'est ce qui change le plus de choses.
 
 **La chambre.** Fraîche, entre 17 et 19 °C. Sombre, le plus proche possible du noir complet : un store occultant règle souvent la question. Silencieuse, en traquant les bruits parasites que l'on peut supprimer. Et sans téléphone allumé.
 
@@ -38,7 +38,7 @@ Quelques rituels que nous aimons : une heure fixe à laquelle le téléphone « 
 
 Quand le rythme s'est déréglé, la lumière reste le levier le plus simple. Voici la méthode que nous partageons en séjour, à tenir trois semaines :
 
-- Se lever à heure fixe, et prendre un maximum de lumière par les yeux dans l'heure qui suit : dehors, vingt minutes au moins, même sous un ciel belge. En hiver, toutes les lampes allumées en attendant le jour.
+- Se lever à heure fixe et prendre un maximum de lumière par les yeux dans l'heure qui suit : dehors, vingt minutes au moins, même sous un ciel belge. En hiver, toutes les lampes allumées en attendant le jour.
 - Prendre son petit-déjeuner dans les vingt minutes après le réveil, sans courir et sans exercice avant d'avoir mangé.
 - Éviter les siestes pendant cette période de réadaptation.
 - Le soir, imiter le coucher du soleil : baisser l'intensité et la couleur des lumières vers des tons chauds, variateur, bougies.
