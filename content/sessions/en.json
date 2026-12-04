@@ -4,7 +4,8 @@
       "slug": "mouvement",
       "nom": "Movement",
       "intro": "Strengthen the body, improve mobility and build vitality in the energy of a group.",
-      "image": "assets/img/chemin-prevenir.webp",
+      "image": "assets/img/sessions-mouvement.webp",
+      "image_position": "center 30%",
       "image_caption": "Tervuren park",
       "sessions": [
         {
@@ -124,7 +125,8 @@
       "slug": "yoga",
       "nom": "Yoga",
       "intro": "Several approaches for flexibility, strength, relaxation or inner awakening. Every yoga also exists as an individual session.",
-      "image": "assets/img/yoga.webp",
+      "image": "assets/img/dome-repos.webp",
+      "image_position": "center 85%",
       "image_caption": "The dome",
       "sessions": [
         {

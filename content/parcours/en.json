@@ -71,8 +71,7 @@
       ],
       "journal": [
         "expirer-plus-longtemps",
-        "le-sommeil-commence-le-matin",
-        "laisser-le-corps-trembler"
+        "le-sommeil-commence-le-matin"
       ]
     },
     {
@@ -216,7 +215,6 @@
         "Kundalini Yoga"
       ],
       "journal": [
-        "laisser-le-corps-trembler",
         "expirer-plus-longtemps",
         "marche-nordique-foret-de-soignes"
       ]
@@ -228,6 +226,7 @@
       "titre": "Active prevention and detox",
       "chapeau": "We invite you to look after your vitality right now, so that it lasts. As Olivia says: “There is nothing more intelligent than looking after your health when you are well.”",
       "image": "assets/img/chemin-prevenir.webp",
+      "image_position": "center 72%",
       "image_alt": "A group doing Nordic walking under the trees of Tervuren park",
       "image_caption": "Nordic walking, Tervuren park",
       "signaux": [

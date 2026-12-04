@@ -63,7 +63,8 @@
       "slug": "technologies",
       "nom": "Regeneratietechnologieën",
       "intro": "Innovatieve hulpmiddelen om het natuurlijke metabolisme van het lichaam, de regeneratie en de afvoer van afvalstoffen te ondersteunen.",
-      "image": "assets/img/soin-indiba.jpg",
+      "image": "assets/img/soin-indiba.webp",
+      "image_position": "center 70%",
       "image_caption": "De ruimte verzorgingen & technologieën",
       "prestations": [
         {
@@ -251,7 +252,8 @@
       "slug": "massages",
       "nom": "Massages en energetische verzorgingen",
       "intro": "Manuele therapieën om spanningen los te maken, de doorbloeding op gang te brengen en het zenuwstelsel tot rust te brengen.",
-      "image": "assets/img/cadeau-massage.webp",
+      "image": "assets/img/soin-massage.webp",
+      "image_position": "center 50%",
       "image_caption": "De verzorgingsruimte",
       "prestations": [
         {

@@ -493,7 +493,7 @@ def parcours_html(c, parcours, t, lang, arts):
         '  <p class="chapeau">%(chapeau)s</p>\n'
         '  <div class="actions"><a class="btn" href="%(first_url)s">%(first_label)s</a></div>\n'
         '</header>\n'
-        '<figure class="plate plate--short reveal reveal--scale"><img src="%(image)s" alt="%(image_alt)s" width="1600" height="1000" loading="eager" decoding="async"></figure>\n'
+        '<figure class="plate plate--short reveal reveal--scale"><img src="%(image)s" alt="%(image_alt)s" width="1600" height="1000" loading="eager" decoding="async"%(image_pos)s></figure>\n'
         '<section class="section section--tight" aria-labelledby="cs-title">\n  <div class="wrap doc">\n'
         '    <div><h2 id="cs-title" style="font-size:var(--text-xl)">%(signals_title)s</h2></div>\n'
         '    <ul class="signals">\n%(signals)s\n    </ul>\n  </div>\n</section>\n'
@@ -524,6 +524,7 @@ def parcours_html(c, parcours, t, lang, arts):
             "kicker": e(t["parcours_kicker"]), "num": e(c["num"]), "titre": e(c["titre"]), "chapeau": e(c["chapeau"]),
             "first_url": e(first["url"]), "first_label": e(first["label"]), "call": e(t["m_call"]),
             "image": e(c["image"].lstrip("/")), "image_alt": e(c.get("image_alt")), "image_caption": e(c.get("image_caption")),
+            "image_pos": (' style="object-position:%s"' % e(c["image_position"])) if c.get("image_position") else "",
             "signals_title": e(t["parcours_signals"]), "signals": signals,
             "path_kicker": e(t["parcours_path_kicker"]), "path_title": e(t["parcours_path_title"]), "path_intro": e(t["parcours_path_intro"]), "steps": steps, "path_cols": path_cols,
             "reco_kicker": e(t["parcours_reco_kicker"]), "reco_title": e(t["parcours_reco_title"]), "reco_intro": e(t["parcours_reco_intro"]), "rows_soins": rows_soins, "reco_fold": e(t["parcours_reco_fold"]),

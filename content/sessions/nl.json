@@ -4,7 +4,8 @@
       "slug": "mouvement",
       "nom": "Beweging",
       "intro": "Het lichaam versterken, de mobiliteit verbeteren en vitaliteit opbouwen in de energie van een groep.",
-      "image": "assets/img/chemin-prevenir.webp",
+      "image": "assets/img/sessions-mouvement.webp",
+      "image_position": "center 30%",
       "image_caption": "Het park van Tervuren",
       "sessions": [
         {
@@ -124,7 +125,8 @@
       "slug": "yoga",
       "nom": "Yoga",
       "intro": "Verschillende benaderingen voor soepelheid, kracht, ontspanning of innerlijk ontwaken. Elke yoga bestaat ook als individuele sessie.",
-      "image": "assets/img/yoga.webp",
+      "image": "assets/img/dome-repos.webp",
+      "image_position": "center 85%",
       "image_caption": "De dome",
       "sessions": [
         {

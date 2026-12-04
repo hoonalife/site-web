@@ -71,8 +71,7 @@
       ],
       "journal": [
         "expirer-plus-longtemps",
-        "le-sommeil-commence-le-matin",
-        "laisser-le-corps-trembler"
+        "le-sommeil-commence-le-matin"
       ]
     },
     {
@@ -216,7 +215,6 @@
         "Kundalini yoga"
       ],
       "journal": [
-        "laisser-le-corps-trembler",
         "expirer-plus-longtemps",
         "marche-nordique-foret-de-soignes"
       ]
@@ -228,6 +226,7 @@
       "titre": "Actief voorkomen en ontgiften",
       "chapeau": "We nodigen je uit om nu al zorg te dragen voor je vitaliteit, zodat ze blijft. Zoals Olivia zegt: “Er is niets slimmers dan voor je gezondheid te zorgen wanneer het goed met je gaat.”",
       "image": "assets/img/chemin-prevenir.webp",
+      "image_position": "center 72%",
       "image_alt": "Een groep beoefent Nordic walking onder de bomen van het park van Tervuren",
       "image_caption": "Nordic walking · park van Tervuren",
       "signaux": [

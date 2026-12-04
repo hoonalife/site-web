@@ -4,7 +4,8 @@
       "slug": "mouvement",
       "nom": "Mouvement",
       "intro": "Renforcer le corps, améliorer la mobilité et cultiver la vitalité dans une énergie de groupe.",
-      "image": "assets/img/chemin-prevenir.webp",
+      "image": "assets/img/sessions-mouvement.webp",
+      "image_position": "center 30%",
       "image_caption": "Le parc de Tervuren",
       "sessions": [
         {
@@ -130,7 +131,8 @@
       "slug": "yoga",
       "nom": "Yoga",
       "intro": "Plusieurs approches pour répondre à vos besoins de souplesse, de force, de détente ou d'éveil intérieur. Chaque yoga existe aussi en session individuelle.",
-      "image": "assets/img/yoga.webp",
+      "image": "assets/img/dome-repos.webp",
+      "image_position": "center 85%",
       "image_caption": "Le dôme",
       "sessions": [
         {

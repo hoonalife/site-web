@@ -71,8 +71,7 @@
       ],
       "journal": [
         "expirer-plus-longtemps",
-        "le-sommeil-commence-le-matin",
-        "laisser-le-corps-trembler"
+        "le-sommeil-commence-le-matin"
       ]
     },
     {
@@ -216,7 +215,6 @@
         "Kundalini Yoga"
       ],
       "journal": [
-        "laisser-le-corps-trembler",
         "expirer-plus-longtemps",
         "marche-nordique-foret-de-soignes"
       ]
@@ -228,6 +226,7 @@
       "titre": "Prévenir activement et se détoxifier",
       "chapeau": "Nous vous invitons à prendre soin de votre vitalité dès maintenant, pour qu'elle dure. Comme le dit Olivia : « Il n'y a rien de plus intelligent que de s'occuper de sa santé quand on va bien. »",
       "image": "assets/img/chemin-prevenir.webp",
+      "image_position": "center 72%",
       "image_alt": "Un groupe en marche nordique sous les arbres du parc de Tervuren",
       "image_caption": "Marche nordique · parc de Tervuren",
       "signaux": [

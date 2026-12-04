@@ -63,7 +63,8 @@
       "slug": "technologies",
       "nom": "Regeneration technologies",
       "intro": "Innovative tools to support the body's natural metabolism, regeneration and elimination.",
-      "image": "assets/img/soin-indiba.jpg",
+      "image": "assets/img/soin-indiba.webp",
+      "image_position": "center 70%",
       "image_caption": "The care & technology space",
       "prestations": [
         {
@@ -251,7 +252,8 @@
       "slug": "massages",
       "nom": "Massages and energy work",
       "intro": "Manual therapies to release tension, boost circulation and soothe the nervous system.",
-      "image": "assets/img/cadeau-massage.webp",
+      "image": "assets/img/soin-massage.webp",
+      "image_position": "center 50%",
       "image_caption": "The care space",
       "prestations": [
         {

@@ -63,7 +63,8 @@
       "slug": "technologies",
       "nom": "Technologies de régénération",
       "intro": "Des outils innovants pour soutenir le métabolisme naturel du corps, la régénération et l'élimination.",
-      "image": "assets/img/soin-indiba.jpg",
+      "image": "assets/img/soin-indiba.webp",
+      "image_position": "center 70%",
       "image_caption": "L'espace Soins & technologies",
       "prestations": [
         {
@@ -253,7 +254,8 @@
       "slug": "massages",
       "nom": "Massages et soins énergétiques",
       "intro": "Des thérapies manuelles pour libérer les tensions, relancer la circulation et apaiser le système nerveux.",
-      "image": "assets/img/cadeau-massage.webp",
+      "image": "assets/img/soin-massage.webp",
+      "image_position": "center 50%",
       "image_caption": "L'espace Soins",
       "prestations": [
         {
