@@ -1275,3 +1275,28 @@ html.has-lightbox { overflow: hidden; }
 .offer > .offer__buy--amounts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; }
 .offer__buy .btn { width: 100%; margin-top: 0; padding-inline: 0.8em; justify-content: center; text-align: center; white-space: normal; }
 .offer__buy--amounts .btn { padding-inline: 0.3em; white-space: nowrap; font-size: 0.8rem; }
+
+/* Revue PC et mobile, 4 déc. 2026 au soir : textes coupés ou qui débordent. */
+/* 1. Chiffres clés du séjour (accueil) : « 3 accompagnements » passe à la ligne au lieu d'être coupé par la vignette voisine. */
+.retreat__facts dd.dd--long { white-space: normal; hyphens: auto; overflow-wrap: anywhere; }
+@media (max-width: 56rem) { .retreat__facts dd.dd--long { font-size: var(--text-lg); } }
+/* 2. Encart « Aller plus loin » du Journal : un bouton long passe à la ligne au lieu de sortir de l'encart. */
+.post__cta .actions .btn { white-space: normal; text-align: center; max-width: 100%; }
+/* 3. Titres des parcours (accueil) : les mots composés néerlandais se coupent au lieu de sortir de la carte. */
+.path h3:lang(nl) { hyphens: auto; overflow-wrap: anywhere; }
+/* 4. Mention « Disponible après un premier accompagnement » : la ligne .row__meta est en nowrap, le badge peut se replier. */
+.row__meta > .badge { white-space: normal; }
+/* 5. Pied de page : les intitulés longs (« Journées, demi-journées & séances ») se replient dans leur colonne au lieu de mordre sur la suivante. */
+.foot-meta nav a { white-space: normal; }
+/* 6. Bloc « Je ne sais pas encore » : le bouton se replie sur les petits écrans. */
+@media (max-width: 30rem) { .ask .actions .btn { white-space: normal; text-align: center; } }
+/* 7. Petits écrans (360 px) : les boutons longs des héros, du bloc « Je ne sais pas encore » et des en-têtes se replient
+   (« Een kennismakingsgesprek reserveren » sortait de l'écran), les pastilles d'en-tête aussi (« 25 € la session · première offerte… »). */
+@media (max-width: 30rem) {
+  .actions .btn, .fold__foot .btn, .ask .btn { white-space: normal; text-align: center; max-width: 100%; }
+  .page-head .row__pill { white-space: normal; max-width: 100%; }
+  .page-head .actions .link { white-space: normal; }
+}
+/* 8. Réservation du séjour : la colonne du récapitulatif ne peut plus dépasser son cadre. */
+.rsv__recap { grid-template-columns: minmax(0, 1fr); }
+/* 9. (retiré : l'intitulé « Persoonlijke opvolging » déborde de quelques pixels dans la marge de la vignette, sans coupure visible ; une césure le rendait moins lisible.) */
