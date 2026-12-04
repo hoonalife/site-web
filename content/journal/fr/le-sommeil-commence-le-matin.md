@@ -14,7 +14,7 @@ cta2_label: Voir le Yoga Nidra
 cta2_url: sessions.html#s-yoga-nidra
 ---
 
-Un peu décalé depuis le passage à l'heure d'hiver ? C'est fréquent et cela passe souvent. Notre corps fonctionne sur un rythme de 24 heures et il a un repère favori pour se mettre à l'heure : la lumière du matin. Dès qu'elle atteint nos yeux, l'organisme sait que la journée commence. Il enclenche son rythme de jour et, discrètement, prépare déjà la nuit suivante. Le cycle du sommeil commence donc... le matin.
+Un peu décalé depuis le passage à l'heure d'hiver ? C'est fréquent et cela passe souvent. Notre corps fonctionne sur un rythme de 24 heures et il a un repère favori pour se mettre à l'heure : la lumière du matin. Dès qu'elle atteint nos yeux, l'organisme sait que la journée commence. Il enclenche son rythme de jour et, discrètement, prépare déjà la nuit suivante. Le cycle du sommeil commence donc… le matin.
 
 ## Avant tout remède, les bases
 

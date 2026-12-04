@@ -1,13 +1,13 @@
 ---
 title: Het microbioom, de stille basis van vitaliteit
-description: Kauwen, zittend eten, onbewerkte voeding kiezen, licht water drinken. Voor elk supplement voedt het microbioom zich met eenvoudige gebaren. Twaalf gewoonten die het beschermen.
+description: Kauwen, zittend eten, onbewerkte voeding kiezen, licht gemineraliseerd water drinken. Nog vóór elk supplement voedt het microbioom zich met eenvoudige gewoonten. Twaalf gewoonten die het beschermen.
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
 image_alt: Een kom noedels met groenten en verse kruiden, geserveerd bij hoona
 image_caption: De keuken van het gastenhuis · hoona
 author: Het hoona-team
-cta_label: Een sessie boeken
+cta_label: Mijn sessie reserveren
 cta_url: consultation.html
 cta_text: Om verder te gaan, verkent de dag Voeding en spijsverteringscomfort die gewoonten samen met jou.
 cta2_label: De dag Voeding en spijsverteringscomfort bekijken
@@ -16,7 +16,7 @@ cta2_url: journees.html#journee-voeding-en-spijsverteringscomfort
 
 Miljarden bacteriën leven in onze darmen. Ze verteren wat wij zelf niet kunnen verteren, maken vitaminen aan en praten de hele dag met de hersenen. Bij hoona is voeding de eerste van de 7 vitaliteitsassen, en het microbioom is er de basis van: als het goed gaat, volgen energie en humeur. Als het lijdt, voel je dat eerst in de buik, en dan overal elders.
 
-Goed nieuws: het voedt zich met eenvoudige gebaren, lang voor de supplementen.
+Goed nieuws: het voedt zich met eenvoudige gewoonten, lang voor de supplementen.
 
 ## Het begint in de mond
 
@@ -45,8 +45,8 @@ Maaltijden die in haast naar binnen gaan, ultrabewerkte producten, suiker en ger
 
 ## En de koelkast?
 
-Een detail dat we vergeten: kou vertraagt bacteriën, maar stopt ze niet. De bovenste rekken waar vloeistoffen lekken, de groentelade en de handgrepen zijn de drukst bezette zones. Regelmatig schoonmaken, restjes afdekken en snel opeten, rauwe groenten weg van rauw vlees: ook dat is spijsverteringsgezondheid.
+Een detail dat we vergeten: kou vertraagt bacteriën, maar stopt ze niet. De bovenste rekken waar vloeistoffen lekken, de groentelade en de handgrepen zijn de zones met de meeste bacteriën. Regelmatig schoonmaken, restjes afdekken en snel opeten, rauwe groenten weg van rauw vlees: ook dat is spijsverteringsgezondheid.
 
 ## De vaas en de overloop
 
-De 7 assen werken als communicerende vaten. Een vermoeid microbioom weegt op slaap, humeur en energie; herstelde slaap, bedaarde stress en een levendiger bord laden het weer op. We nodigen je uit om met één gebaar uit de lijst te beginnen, het gebaar dat je het makkelijkst lijkt, en twee weken te observeren. De buik antwoordt snel wanneer je naar hem luistert.
+De 7 assen werken als communicerende vaten. Een vermoeid microbioom weegt op slaap, humeur en energie; herstelde slaap, bedaarde stress en een levendiger bord laden het weer op. We nodigen je uit om met één gewoonte uit de lijst te beginnen, de gewoonte die je het makkelijkst lijkt, en twee weken te observeren. De buik antwoordt snel wanneer je naar hem luistert.

@@ -20,7 +20,7 @@ Beweging is een van de 7 vitaliteitsassen van hoona, en de eenvoudigste om in ga
 
 Goed uitgevoerd laat het de spieren van het boven- en onderlichaam samenwerken. De stokken vragen extra inspanning ten opzichte van gewoon wandelen en verdelen het lichaamsgewicht over vier steunpunten in plaats van twee, wat de enkels en knieën wat kan ontlasten.
 
-Met de techniek kan nordic walking helpen om de rug te versterken en de schouders te mobiliseren. De ruime armbeweging opent de borstkas en kan helpen om dieper te ademen.
+Met de juiste techniek kan nordic walking helpen om de rug te versterken en de schouders te mobiliseren. De ruime armbeweging opent de borstkas en kan helpen om dieper te ademen.
 
 ## Wat het bos kan opleveren
 

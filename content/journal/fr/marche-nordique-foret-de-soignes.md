@@ -39,7 +39,7 @@ Le geste s'apprend vite. Dès quelques séances accompagnées, on devient autono
 
 - Débutant : 20 à 30 minutes.
 - Intermédiaire : 30 à 60 minutes.
-- Pour aller plus loin : 1 h à 1 h 30, selon l'énergie et l'habitude.
+- Pour aller plus loin : 1h à 1h30, selon l'énergie et l'habitude.
 
 La récupération compte autant que la séance. Après la marche : boire, s'étirer en douceur, marcher tranquillement pour faire redescendre, manger léger et nourrissant, écouter ce que le corps raconte. Et ne pas se donner à fond tous les jours.
 

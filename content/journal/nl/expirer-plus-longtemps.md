@@ -18,7 +18,7 @@ Langer uitademen kan een van de eenvoudigste manieren zijn om je lichaam te vert
 
 ## Waarom het kan helpen
 
-Ons autonome zenuwstelsel heeft twee grote standen. De actiestand, die het hart versnelt en energie vrijmaakt om het hoofd te bieden. En de herstelstand, die verteert, herstelt en de druk laat zakken. Beide zijn nuttig. Wat uitput, is vastzitten in de eerste: volle dagen, meldingen, lijstjes die aan het einde van het jaar alsmaar langer worden.
+Ons autonome zenuwstelsel heeft twee grote standen. De actiestand, die het hart versnelt en energie vrijmaakt om uitdagingen het hoofd te bieden. En de herstelstand, die verteert, herstelt en de druk laat zakken. Beide zijn nuttig. Wat uitput, is vastzitten in de eerste: volle dagen, meldingen, lijstjes die aan het einde van het jaar alsmaar langer worden.
 
 De ademhaling is de enige automatische functie waarop we rechtstreeks vat hebben. Bij het inademen versnelt het hart een beetje. Bij het uitademen vertraagt het, onder invloed van de nervus vagus, de lange zenuw die de hersenen verbindt met het hart, de longen en de buik. De uitademing verlengen geeft die natuurlijke rem meer tijd. Het lichaam begrijpt de boodschap voor het hoofd dat doet.
 

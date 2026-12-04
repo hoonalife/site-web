@@ -1,5 +1,5 @@
 {
-  "intro": "Four paths to cultivate your vitality. Each one starts with a simple first step, then is shaped with you.",
+  "intro": "Four pathways to cultivate your vitality. Each one starts with a simple first step, then is shaped with you.",
   "parcours": [
     {
       "slug": "epuisement",
@@ -7,6 +7,7 @@
       "nom": "Energy and recovery",
       "titre": "Slowing down and regaining your energy",
       "chapeau": "An intense daily life, many demands on your time: what if you took the time to slow down? You keep everything running, and you feel like finding your momentum again.",
+      "meta": "An intense daily life, many demands on your attention: what if you slowed down? You keep everything running and feel like finding your momentum again.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_position": "center 55%",
       "image_alt": "A participant, eyes closed, breathes beneath the timber frame of the dome",
@@ -35,7 +36,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Deep calm” half-day",
-          "texte": "In 2 hr 50, you move through a face and foot reflexology with sound journey, an IHHT Mitovit session, then a QRS and Airnergy slot, at a gentle pace.",
+          "texte": "In 2 hr 50, you move through face and foot reflexology with sound journey, an IHHT Mitovit session, then a QRS and Airnergy slot, at a gentle pace.",
           "label": "See the half-day",
           "url": "journees.html#demi-deep-calm",
           "prix": "€228"

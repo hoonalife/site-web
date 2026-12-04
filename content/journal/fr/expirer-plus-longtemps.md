@@ -1,6 +1,7 @@
 ---
 title: Expirer plus longtemps, un chemin simple vers le calme
 description: Une expiration plus longue que l'inspiration peut envoyer au système nerveux un signal de sécurité. Sans matériel, sans lieu particulier : vous pouvez essayer cinq cycles dès maintenant.
+meta: Une expiration plus longue que l'inspiration peut envoyer au système nerveux un signal de sécurité. Vous pouvez essayer cinq cycles dès maintenant.
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp

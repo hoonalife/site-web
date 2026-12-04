@@ -202,7 +202,7 @@ def render_options(t, lang, today):
 # ---------- Catalogue des soins ----------
 
 def duree(minutes, lang):
-    """fr : « 50 min », « 1h20 », « 3h » · en : « 80 min », « 3 hours » · nl : « 80 min », « 3 uur »."""
+    """fr : « 50 min », « 1h20 », « 3h » · en : « 80 min », « 2 hr 50 » · nl : « 80 min », « 2 u 50 »."""
     m = int(minutes)
     if lang == "fr":
         if m < 60:
@@ -210,7 +210,9 @@ def duree(minutes, lang):
         return "%dh" % (m // 60) + ("%02d" % (m % 60) if m % 60 else "")
     if m < 120:
         return "%d min" % m
-    return "%g %s" % (m / 60, {"en": "hours", "nl": "uur"}[lang])
+    # 4 déc. 2026 : « 2 hr », « 2 hr 50 » en anglais ; « 2 u », « 2 u 30 » en néerlandais (convention du site).
+    unit = {"en": "hr", "nl": "u"}[lang]
+    return "%d %s" % (m // 60, unit) + (" %02d" % (m % 60) if m % 60 else "")
 
 
 def prix(value, t, lang):
@@ -893,7 +895,7 @@ def load_articles(lang, today):
         words = len(re.sub(r"<[^>]+>", " ", html).split())
         axes = meta.get("axes") or []
         arts.append({
-            "slug": p.stem, "title": meta.get("title", p.stem), "description": meta.get("description", ""),
+            "slug": p.stem, "title": meta.get("title", p.stem), "description": meta.get("description", ""), "meta": meta.get("meta", ""),
             "date": day, "axes": [a for a in ([axes] if isinstance(axes, str) else axes) if a in AXES],
             "image": (meta.get("image", "") or "").lstrip("/"), "image_alt": meta.get("image_alt", ""), "image_caption": meta.get("image_caption", ""),
             "author": meta.get("author", "hoona"), "cta_label": meta.get("cta_label", ""), "cta_url": meta.get("cta_url", ""),
@@ -1045,8 +1047,15 @@ def typographie(html, lang):
     """Apostrophes typographiques partout ; espaces insécables à la française en fr.
     Ne touche qu'au texte visible (hors balises, scripts et styles)."""
     parts = re.split(r"(<script.*?</script>|<style.*?</style>|<[^>]+>)", html, flags=re.S)
+    # 4 déc. 2026 : les apostrophes venant des JSON arrivent échappées (&#x27;) ; elles deviennent aussi typographiques,
+    # et les attributs lus ou affichés (alt, aria-label, title, placeholder, content des meta) sont traités comme le texte.
+    attr_re = re.compile(r'((?:alt|aria-label|title|placeholder|content)=")([^"]*)(")')
+    for i in range(1, len(parts), 2):
+        if parts[i].startswith("<script") or parts[i].startswith("<style"):
+            continue
+        parts[i] = attr_re.sub(lambda m: m.group(1) + m.group(2).replace("&#x27;", "’").replace("&#39;", "’").replace("'", "’") + m.group(3), parts[i])
     for i in range(0, len(parts), 2):
-        s = parts[i].replace("'", "’")
+        s = parts[i].replace("&#x27;", "’").replace("&#39;", "’").replace("'", "’")
         if lang == "fr":
             s = s.replace("« ", "« ")
             s = re.sub(r" (»)", " \\1", s)
@@ -1151,8 +1160,15 @@ def meta_desc(text, limit=160):
     text = " ".join(str(text or "").split())
     if len(text) <= limit:
         return text
-    cut = max(text.rfind(". ", 0, limit), text.rfind(" : ", 0, limit), text.rfind(", ", 0, limit))
-    return (text[:cut + 1] if cut > 60 else text[:limit - 1]).rstrip(" ,:") + ("" if text[:cut + 1].endswith(".") and cut > 60 else "…")
+    # 4 déc. 2026 : une phrase se termine aussi par « ? » ou « ! » ; on ne coupe jamais au milieu d'un mot.
+    cut = max(text.rfind(". ", 0, limit), text.rfind("? ", 0, limit), text.rfind("! ", 0, limit),
+              text.rfind(" : ", 0, limit), text.rfind(", ", 0, limit))
+    if cut > 60:
+        piece = text[:cut + 1]
+        return piece if piece.endswith((".", "?", "!")) else piece.rstrip(" ,:") + "…"
+    piece = text[:limit - 1]
+    piece = piece[:piece.rfind(" ")] if " " in piece else piece
+    return piece.rstrip(" ,:;") + "…"
 
 
 def render_page(lang, t, page_id, meta, content, tokens, available, outpath, warnings, depth=0):
@@ -1417,7 +1433,7 @@ def build():
                 sitemap.append(("%s/%s/%s.html" % (SITE_URL, lang, page.stem), today.isoformat(), page.stem, lang))
 
         for a in arts:
-            meta = {"title": "%s | hoona" % a["title"], "description": meta_desc(a["description"]), "nav": "JOURNAL"}
+            meta = {"title": "%s | hoona" % a["title"], "description": meta_desc(a.get("meta") or a["description"]), "nav": "JOURNAL"}
             built.append(render_page(lang, t, "journal/%s" % a["slug"], meta, article_html(a, arts, t, lang), tokens, available,
                                      outdir / "journal" / ("%s.html" % a["slug"]), warnings, depth=1))
             sitemap.append(("%s/%s/journal/%s.html" % (SITE_URL, lang, a["slug"]), a["date"].isoformat(), "journal/%s" % a["slug"], lang))
@@ -1425,7 +1441,7 @@ def build():
             (outdir / "journal.xml").write_text(rss(arts, t, lang), encoding="utf-8")
 
         for c in parcours[lang]:
-            meta = {"title": "%s | hoona" % c["titre"], "description": meta_desc(c["chapeau"]), "nav": "PARCOURS"}
+            meta = {"title": "%s | hoona" % c["titre"], "description": meta_desc(c.get("meta") or c["chapeau"]), "nav": "PARCOURS"}
             built.append(render_page(lang, t, "parcours-%s" % c["slug"], meta, parcours_html(c, parcours[lang], t, lang, arts), tokens, available,
                                      outdir / ("parcours-%s.html" % c["slug"]), warnings))
             sitemap.append(("%s/%s/parcours-%s.html" % (SITE_URL, lang, c["slug"]), today.isoformat(), "parcours-%s" % c["slug"], lang))

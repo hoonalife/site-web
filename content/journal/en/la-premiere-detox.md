@@ -14,7 +14,7 @@ cta2_label: See the Everyday vitality day
 cta2_url: journees.html#journee-everyday-vitality
 ---
 
-The word "detox" is everywhere, often sold in a bottle. At hoona, we start from a slightly less glamorous fact: before adding anything, we can look at what we put ourselves through every day. Between food, cosmetics and supplements, many small choices pile up. The question is not which cleanse to buy but how to cut back on what weighs us down for no reason.
+The word “detox” is everywhere, often sold in a bottle. At hoona, we start from a slightly less glamorous fact: before adding anything, we can look at what we put ourselves through every day. Between food, cosmetics and supplements, many small choices pile up. The question is not which cleanse to buy but how to cut back on what weighs us down for no reason.
 
 > The first detox is to stop intoxicating yourself.
 > -- Olivia De Stoop, founder of hoona
@@ -44,7 +44,7 @@ This moment is particularly welcome in winter, when the cold sets in. The gestur
 
 ## The bath, another moment for yourself
 
-The magnesium salt bath is another relaxation ritual. For a home version, you can dissolve one cup of Epsom salt or magnesium chloride in water at 37 or 38 °C and stay in for twenty minutes before rinsing. Avoid water that is too hot and a bath within the two hours before bed, to give your body time to cool down again. If you have any doubt about your health, ask your doctor for advice.
+The magnesium salt bath is another relaxation ritual. For a home version, you can dissolve one cup of Epsom salt or magnesium chloride in water at 37 or 38 °C and stay in for twenty minutes before rinsing. Avoid water that is too hot, and avoid taking a bath within the two hours before bed, to give your body time to cool down again. If you have any doubt about your health, ask your doctor for advice.
 
 ## And to go further?
 

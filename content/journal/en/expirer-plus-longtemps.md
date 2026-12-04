@@ -9,8 +9,8 @@ image_caption: The dome · hoona
 author: The hoona team
 cta_label: See the yoga sessions
 cta_url: sessions.html#yoga
-cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. Your first session is free with the code ENSEMBLE. To go further, the Deep calm half day gives you real time to recharge.
-cta2_label: Discover the half day
+cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. Your first session is free with the code ENSEMBLE. To go further, the Deep calm half-day gives you real time to recharge.
+cta2_label: Discover the half-day
 cta2_url: journees.html#demi-deep-calm
 ---
 
@@ -20,7 +20,7 @@ A longer exhale can be one of the simplest ways to tell your body it is safe. Wh
 
 Our autonomic nervous system has two main modes. The action mode, which speeds up the heart and mobilises energy to cope. And the recovery mode, which digests, repairs and lets the pressure drop. Both are useful. What wears us down is staying stuck in the first one: full days, notifications, lists that grow longer at the end of the year.
 
-Breathing is the only automatic function we have a direct hold on. On the in-breath, the heart speeds up a little. On the out-breath, it slows down, under the influence of the vagus nerve, the long nerve that links the brain to the heart, the lungs and the belly. Lengthening the exhale gives this natural brake more time. The body gets the message before the head does.
+Breathing is the only automatic function we can control directly. On the in-breath, the heart speeds up a little. On the out-breath, it slows down, under the influence of the vagus nerve, the long nerve that links the brain to the heart, the lungs and the belly. Lengthening the exhale gives this natural brake more time. The body gets the message before the head does.
 
 ## The exercise: 4 counts in, 6 counts out
 

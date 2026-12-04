@@ -9,12 +9,12 @@ image_caption: Het Zoniënwoud · hoona
 author: Het hoona-team
 cta_label: De retreats ontdekken
 cta_url: sejours.html
-cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de naturopathische begeleiding eerst je zeven vitaliteitsassen in kaart.
+cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de naturopathie-begeleiding eerst je zeven vitaliteitsassen in kaart.
 cta2_label: Mijn sessie reserveren
 cta2_url: consultation.html
 ---
 
-Er is een vraag die we bijna elke week in het centrum horen, op duizend manieren geformuleerd: « Hoe zorg ik voor mezelf, terwijl iedereen op mij rekent? » Ze komt van mensen die veel dragen. Een gezin, een team, ouders die ouder worden, vrienden die bellen als het niet gaat. Betrouwbare, actieve mensen, op wie je kunt rekenen. En die zichzelf, op den duur, vergeten.
+Er is een vraag die we bijna elke week in het centrum horen, op duizend manieren geformuleerd: “Hoe zorg ik voor mezelf, terwijl iedereen op mij rekent?” Ze komt van mensen die veel dragen. Een gezin, een team, ouders die ouder worden, vrienden die bellen als het niet gaat. Betrouwbare, actieve mensen, op wie je kunt rekenen. En die zichzelf, op den duur, vergeten.
 
 ## De valkuil van wie alles draaiende houdt
 
@@ -29,11 +29,11 @@ De tekenen komen via het lichaam voor ze via het hoofd komen. De nachten worden 
 
 Veel mensen in die situatie hebben een eenvoudige regel verinnerlijkt: de anderen eerst. Tijd voor zichzelf nemen voelt dan als een fout, of als een luxe voor later, als alles rustig is. Alles is nooit rustig.
 
-Wij stellen een andere lezing voor. Voor jezelf zorgen is geen haakje dat je van de anderen steelt: het is wat je toelaat er voor hen te blijven zijn, zonder jezelf onderweg te verliezen. Een lege batterij laadt niemand op. En wat voor iemand die alles draagt de meeste moed vraagt, is niet méér doen. Het is loslaten, een beetje, en je laten helpen.
+Wij stellen een andere lezing voor. Voor jezelf zorgen is geen tijd die je van de anderen steelt: het is wat je toelaat er voor hen te blijven zijn, zonder jezelf onderweg te verliezen. Een lege batterij laadt niemand op. En wat voor iemand die alles draagt de meeste moed vraagt, is niet méér doen. Het is loslaten, een beetje, en je laten helpen.
 
-## Drie gebaren om te beginnen
+## Drie stappen om te beginnen
 
-- **Een afspraak met jezelf, in de agenda.** Niet « als ik tijd heb »: een datum, een uur, zoals voor iedereen. Een wandeling in het bos, een sessie in de dome, een individuele sessie. Wat geschreven staat, bestaat.
+- **Een afspraak met jezelf, in de agenda.** Niet “als ik tijd heb”: een datum, een uur, zoals voor iedereen. Een wandeling in het bos, een sessie in de dome, een individuele sessie. Wat geschreven staat, bestaat.
 - **Eén vraag om jezelf elke avond te stellen.** Wat had mijn lichaam vandaag nodig, en heb ik het dat gegeven? Niet om jezelf te veroordelen. Om naar het gefluister te luisteren voor het geroep wordt.
 - **Eén ding dat iemand anders kan doen.** Eén, deze week. Delegeren is niet opgeven: het is ruimte maken.
 

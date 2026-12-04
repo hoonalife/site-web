@@ -1,6 +1,6 @@
 ---
 title: The microbiome, the quiet foundation of vitality
-description: Chewing, eating sitting down, choosing whole foods, drinking light water. Before any supplement, the microbiome feeds on simple gestures. Twelve habits that protect it.
+description: Chewing, eating sitting down, choosing whole foods, drinking low-mineral water. Before any supplement, the microbiome feeds on simple gestures. Twelve habits that protect it.
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp

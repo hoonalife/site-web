@@ -26,7 +26,7 @@ Before deciding there is a sleep problem, we invite you to check that the basic 
 
 **The plate.** You can try a light evening meal, eaten early, about two hours before bed. Tea and coffee remain stimulants: we keep them for the morning.
 
-**Movement.** You can try moving enough during the day to build real physical tiredness, preferably outdoors. Intense sport in the evening, on the other hand, can keep you awake.
+**Movement.** You can try moving enough during the day to build real physical tiredness, preferably outdoors. Intense exercise in the evening, on the other hand, can keep you awake.
 
 ## The phone goes to bed before you do
 
@@ -44,7 +44,7 @@ When the rhythm has slipped, light is often the simplest lever. Here are the ide
 - In the evening, imitate the sunset: dim the lights and warm their colour, with a dimmer or candles.
 - If you take sleeping pills or supplements, talk to your doctor before changing anything: the aim is to find a rhythm again, not to force it.
 
-> There is nothing more intelligent than taking care of your energy while you are well.
+> There is nothing more intelligent than looking after your energy when you are well.
 > -- Olivia De Stoop, founder of hoona
 
 ## And if nothing moves?

@@ -6,7 +6,7 @@
       "num": "01",
       "nom": "Energie en herstel",
       "titre": "Vertragen en je energie terugvinden",
-      "chapeau": "Een druk dagelijks leven met veel prikkels en verplichtingen: wat als je de tijd nam om te vertragen? Je houdt alles draaiende en je hebt zin om je elan terug te vinden.",
+      "chapeau": "Een druk dagelijks leven met veel prikkels en verplichtingen: wat als je de tijd nam om te vertragen? Je houdt alles draaiende en wilt je elan terugvinden.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_position": "center 55%",
       "image_alt": "Een deelneemster ademt met gesloten ogen onder het houten dak van de dome",
@@ -27,26 +27,26 @@
         {
           "phase": "point",
           "titre": "Een naturopathie-begeleiding",
-          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en je leefgewoonten te verkennen: ritme, mentale belasting, voeding en momenten van rust.",
-          "label": "De begeleiding boeken",
+          "texte": "1 u 20 met een naturopaat om je 7 assen in kaart te brengen en je leefgewoonten te verkennen: ritme, mentale belasting, voeding en momenten van rust.",
+          "label": "De begeleiding reserveren",
           "url": "consultation.html",
-          "prix": "120 €"
+          "prix": "€ 120"
         },
         {
           "phase": "experimenter",
-          "titre": "De halve dag « Diepe ontspanning »",
-          "texte": "In 2u50 volg je een reflexologie van gezicht en voeten met klankreis, een IHHT-sessie met Mitovit en daarna een moment QRS en Airnergy, in een rustig tempo.",
+          "titre": "De halve dag “Diepe ontspanning”",
+          "texte": "In 2 u 50 volg je een reflexologie van gezicht en voeten met klankreis, een IHHT-sessie met Mitovit en daarna een moment met QRS en Airnergy, in een rustig tempo.",
           "label": "De halve dag bekijken",
           "url": "journees.html#demi-diepe-ontspanning",
-          "prix": "228 €"
+          "prix": "€ 228"
         },
         {
           "phase": "experimenter",
-          "titre": "De dag « Diepe ontspanning »",
-          "texte": "Je begint met een naturopathie-begeleiding van 1u20, daarna ontvang je een massage van een uur, een IHHT-sessie met Mitovit, een moment QRS en Airnergy, infraroodlicht en een bad met magnesiumzout, met een lunch in het centrum.",
+          "titre": "De dag “Diepe ontspanning”",
+          "texte": "Je begint met een naturopathie-begeleiding van 1 u 20, daarna ontvang je een massage van een uur, een IHHT-sessie met Mitovit, een moment met QRS en Airnergy, infraroodlicht en een bad met magnesiumzout, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-diepe-ontspanning",
-          "prix": "368 €"
+          "prix": "€ 368"
         },
         {
           "phase": "immerger",
@@ -101,26 +101,26 @@
         {
           "phase": "point",
           "titre": "Een naturopathie-begeleiding",
-          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen. De begeleiding verkent ook je eetgewoonten, met je bord, het ritme van je maaltijden en je stressmomenten, en je krijgt persoonlijke tips.",
-          "label": "De begeleiding boeken",
+          "texte": "1 u 20 met een naturopaat om je 7 assen in kaart te brengen. De begeleiding verkent ook je eetgewoonten, met je bord, het ritme van je maaltijden en je stressmomenten, en je krijgt persoonlijke tips.",
+          "label": "De begeleiding reserveren",
           "url": "consultation.html",
-          "prix": "120 €"
+          "prix": "€ 120"
         },
         {
           "phase": "experimenter",
-          "titre": "De halve dag « Voeding en spijsverteringscomfort »",
-          "texte": "In 2u30 ontvang je Chi Nei Tsang of Indiba, een uur reflexologie en daarna een ontspanningsritueel met planten en warmte, voor een moment van ontspanning.",
+          "titre": "De halve dag “Voeding en spijsverteringscomfort”",
+          "texte": "In 2 u 30 krijg je Chi Nei Tsang of Indiba, een uur reflexologie en daarna een ontspanningsritueel met kruiden en warmte, voor een moment van ontspanning.",
           "label": "De halve dag bekijken",
           "url": "journees.html#demi-voeding-en-spijsverteringscomfort",
-          "prix": "247 €"
+          "prix": "€ 247"
         },
         {
           "phase": "experimenter",
-          "titre": "De dag « Voeding en spijsverteringscomfort »",
-          "texte": "Je begint met een naturopathie-begeleiding van 1u20, daarna ontvang je Indiba op de buik, Chi Nei Tsang of reflexologie, een ontspanningsritueel met planten en warmte en infraroodlicht, met een lunch in het centrum.",
+          "titre": "De dag “Voeding en spijsverteringscomfort”",
+          "texte": "Je begint met een naturopathie-begeleiding van 1 u 20, daarna krijg je Indiba op de buik, Chi Nei Tsang of reflexologie, een ontspanningsritueel met kruiden en warmte en infraroodlicht, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-voeding-en-spijsverteringscomfort",
-          "prix": "431 €"
+          "prix": "€ 431"
         },
         {
           "phase": "immerger",
@@ -152,6 +152,7 @@
       "nom": "Diep herbronnen",
       "titre": "Diep herbronnen",
       "chapeau": "Een echte pauze om te vertragen, neer te leggen wat je draagt en bij jezelf terug te keren. Het kan voor enkele uren zijn, voor een dag of voor vijf dagen weg van het dagelijks leven.",
+      "meta": "Een echte pauze om te vertragen, neer te leggen wat je draagt en bij jezelf terug te keren. Het kan voor enkele uren, een dag of vijf dagen.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_alt": "Een gong en klankschalen in het licht van de dome",
       "image_caption": "De dome · hoona",
@@ -159,7 +160,7 @@
         "Je hebt al maanden geen tijd voor jezelf genomen.",
         "Je functioneert, zonder er echt te zijn.",
         "Je weekends raken vol en laten weinig ruimte voor rust.",
-        "Je hebt behoefte om neer te leggen, niet om te presteren.",
+        "Je hebt behoefte om alles neer te leggen, niet om te presteren.",
         "Je zou willen dat er voor één keer iemand voor jou zorgt."
       ],
       "axes": [
@@ -171,27 +172,27 @@
         {
           "phase": "point",
           "titre": "Een naturopathie-begeleiding",
-          "texte": "1u20 met een naturopaat om neer te leggen wat je draagt, je 7 assen in kaart te brengen en de pauze te kiezen die bij je past.",
-          "label": "De begeleiding boeken",
+          "texte": "1 u 20 met een naturopaat om neer te leggen wat je draagt, je 7 assen in kaart te brengen en de pauze te kiezen die bij je past.",
+          "label": "De begeleiding reserveren",
           "url": "consultation.html",
-          "prix": "120 €"
+          "prix": "€ 120"
         },
         {
           "phase": "experimenter",
           "principal": true,
-          "titre": "De halve dag « Absolute sereniteit »",
-          "texte": "In 2u15 ontvang je een specifieke massage van een uur en geniet je daarna van de privésauna en een bad met magnesiumzout, om los te laten zonder iets te hoeven beslissen.",
+          "titre": "De halve dag “Absolute sereniteit”",
+          "texte": "In 2 u 15 krijg je een specifieke massage van een uur en geniet je daarna van de privésauna en een bad met magnesiumzout, om los te laten zonder iets te hoeven beslissen.",
           "label": "De halve dag bekijken",
           "url": "journees.html#demi-absolute-sereniteit",
-          "prix": "180 €"
+          "prix": "€ 180"
         },
         {
           "phase": "experimenter",
-          "titre": "De dag « Absolute sereniteit »",
-          "texte": "Je ontvangt twee specifieke massages van een uur, met de privésauna, een bad met magnesiumzout, infraroodlicht, QRS en Airnergy, en een lunch in het centrum.",
+          "titre": "De dag “Absolute sereniteit”",
+          "texte": "Je krijgt twee specifieke massages van een uur, met de privésauna, een bad met magnesiumzout, infraroodlicht, QRS en Airnergy, en een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-absolute-sereniteit",
-          "prix": "332 €"
+          "prix": "€ 332"
         },
         {
           "phase": "immerger",
@@ -225,10 +226,10 @@
       "num": "04",
       "nom": "Je vitaliteit dagelijks koesteren",
       "titre": "Je vitaliteit dagelijks koesteren",
-      "chapeau": "We nodigen je uit om je vitaliteit nu al te koesteren, zodat ze blijft duren. Zoals Olivia zegt: “Er is niets slimmers dan zorg te dragen voor je energie wanneer het goed met je gaat.”",
+      "chapeau": "We nodigen je uit om je vitaliteit nu al te koesteren, zodat ze blijft duren. Zoals Olivia zegt: “Er is niets slimmers dan goed voor je energie te zorgen wanneer het goed met je gaat.”",
       "image": "assets/img/chemin-prevenir.webp",
       "image_position": "center 72%",
-      "image_alt": "Een groep beoefent Nordic walking onder de bomen van het park van Tervuren",
+      "image_alt": "Een groep beoefent nordic walking onder de bomen van het park van Tervuren",
       "image_caption": "Nordic walking · park van Tervuren",
       "signaux": [
         "Het gaat goed met je en je wilt dat dat zo blijft.",
@@ -246,26 +247,26 @@
         {
           "phase": "point",
           "titre": "Een naturopathie-begeleiding",
-          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en te kiezen welke leefgewoonten je eerst verkent. De begeleiding vindt plaats in het centrum of op afstand.",
-          "label": "De begeleiding boeken",
+          "texte": "1 u 20 met een naturopaat om je 7 assen in kaart te brengen en te kiezen welke leefgewoonten je eerst verkent. De begeleiding vindt plaats in het centrum of op afstand.",
+          "label": "De begeleiding reserveren",
           "url": "consultation.html",
-          "prix": "120 €"
+          "prix": "€ 120"
         },
         {
           "phase": "experimenter",
-          "titre": "De halve dag « Dagelijkse vitaliteit »",
-          "texte": "In 2u15 volg je QRS en Airnergy, de privésauna en een bad met magnesiumzout, voor een echt moment van ontspanning en welzijn in je dagelijks leven.",
+          "titre": "De halve dag “Dagelijkse vitaliteit”",
+          "texte": "In 2 u 15 volg je QRS en Airnergy, de privésauna en een bad met magnesiumzout, voor een echt moment van ontspanning en welzijn in je dagelijks leven.",
           "label": "De halve dag bekijken",
           "url": "journees.html#demi-dagelijkse-vitaliteit",
-          "prix": "171 €"
+          "prix": "€ 171"
         },
         {
           "phase": "experimenter",
-          "titre": "De dag « Dagelijkse vitaliteit »",
-          "texte": "Je begint met een naturopathie-begeleiding van 1u20, daarna volg je QRS en Airnergy, de privésauna, een voetbad met magnesiumzout, infraroodlicht en een massage van een uur, met een lunch in het centrum.",
+          "titre": "De dag “Dagelijkse vitaliteit”",
+          "texte": "Je begint met een naturopathie-begeleiding van 1 u 20, daarna volg je QRS en Airnergy, de privésauna, een voetbad met magnesiumzout, infraroodlicht en een massage van een uur, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-dagelijkse-vitaliteit",
-          "prix": "422 €"
+          "prix": "€ 422"
         },
         {
           "phase": "immerger",

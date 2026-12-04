@@ -67,7 +67,7 @@
     {
       "slug": "voyagesonore",
       "nom": "Sound journey",
-      "intro": "The vibration of the gongs, as a gong bath or after a Kundalini yoga kriya, for an immersive experience of recharging.",
+      "intro": "The vibration of the gongs, as a gong bath or after a Kundalini Yoga kriya, for an immersive experience of recharging.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_caption": "The dome",
       "sessions": [
@@ -96,7 +96,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "An invitation to come back to your body and make more room for calm. For two hours, let yourself be guided through a Kundalini yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open time where you are welcome to stay, share, and draw a card.",
+          "description": "An invitation to come back to your body and make more room for calm. For two hours, let yourself be guided through a Kundalini Yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open time where you are welcome to stay, share, and draw a card.",
           "horaire": [
             {
               "jour": "jeu",
@@ -124,7 +124,7 @@
     {
       "slug": "yoga",
       "nom": "Yoga",
-      "intro": "Several approaches for flexibility, strength, relaxation or inner awakening. Every yoga also exists as an individual session.",
+      "intro": "Several approaches for flexibility, strength, relaxation or inner awakening. Each yoga style is also available as an individual session.",
       "image": "assets/img/dome-repos.webp",
       "image_position": "center 62%",
       "image_caption": "The dome",

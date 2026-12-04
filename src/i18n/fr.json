@@ -90,7 +90,7 @@
   "book_consult": "Une séance",
   "book_consult_meta": "Naturopathie holistique · 1h20 · 120 €",
   "book_soin": "Une séance de bien-être ou une session",
-  "book_soin_meta": "À la carte · dès 25 €",
+  "book_soin_meta": "À la carte · dès 15 €",
   "book_journee": "Une journée ou demi-journée",
   "book_journee_meta": "Thématiques · dès 171 €",
   "book_sejour": "Un séjour immersif",
@@ -143,7 +143,7 @@
     "dim": "dimanche"
   },
   "sess_title": "Choisir sa session",
-  "sess_intro": "La session à l'unité, le pack 5+1 (la sixième offerte) ou l'abonnement illimité mensuel. Première séance offerte avec le code ENSEMBLE.",
+  "sess_intro": "La session à l'unité, le pack 5+1 (la sixième offerte) ou l'abonnement illimité mensuel. Première session offerte avec le code ENSEMBLE.",
   "sess_search": "Rechercher : yoga, gongs, marche…",
   "sess_search_label": "Rechercher une session",
   "sess_empty": "Aucune session ne correspond à cette recherche.",
@@ -199,7 +199,7 @@
   "temoin_reviews": "avis · lire tous les avis",
   "temoin_on_google": "sur Google",
   "rows_note_sessions": "Tarifs par session",
-  "contact_mail": "Par email",
+  "contact_mail": "Par e-mail",
   "contact_tel": "Par téléphone",
   "tel_link": "+32471250922",
   "tel_label": "+32 471 25 09 22",
@@ -252,5 +252,6 @@
   "locked_text": "Ces séances se réservent après un premier accompagnement, qui permet de les choisir en connaissance de cause.",
   "locked_lead": "Pas encore venu·e ?",
   "locked_cta": "Commencez par un accompagnement",
-  "axes_label": "Axes concernés :"
+  "axes_label": "Axes concernés :",
+  "colon": " : "
 }

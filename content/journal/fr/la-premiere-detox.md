@@ -1,6 +1,7 @@
 ---
 title: La première détox, c'est de ne plus s'intoxiquer
 description: Avant les cures et les jus verts, un tri dans l'assiette, la salle de bain et l'armoire à compléments. Puis un moment de détente tout simple : une bouillotte, trente minutes.
+meta: Avant les cures et les jus verts, il y a le tri de l'assiette, de la salle de bain et de l'armoire à compléments, puis un moment de détente tout simple.
 date: 2026-10-19
 axes: [detox, nutrition]
 image: assets/img/lieu-bain.webp
