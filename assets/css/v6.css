@@ -690,6 +690,7 @@ html { scroll-behavior: smooth; }
 .split .duo { margin: 0; }
 @media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); } .split .duo { position: sticky; top: calc(var(--bar-h) + var(--space-lg)); } }
 /* Texte à gauche, carrousel à droite (intro des séjours) */
+.section--after-head { padding-top: var(--space-md); }
 .split--media .carousel { min-width: 0; }
 @media (min-width: 60rem) {
   .split--media { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
