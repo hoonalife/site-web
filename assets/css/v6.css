@@ -1269,3 +1269,9 @@ html.has-lightbox { overflow: hidden; }
   .space img[src*="dome-yoga"] { object-position: center 65%; }
   .space img[src*="espace-consultation-bureau"] { object-position: center 35%; }
 }
+/* Bons cadeaux, 4 déc. 2026 : chaque carte porte ses actions. La carte « journée » reçoit deux boutons,
+   la carte « montant libre » les trois montants ; le filet vient déjà de .offer__meta. */
+.offer > .offer__buy { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); margin: 0; }
+.offer > .offer__buy--amounts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; }
+.offer__buy .btn { width: 100%; margin-top: 0; padding-inline: 0.8em; justify-content: center; text-align: center; white-space: normal; }
+.offer__buy--amounts .btn { padding-inline: 0.3em; white-space: nowrap; font-size: 0.8rem; }
