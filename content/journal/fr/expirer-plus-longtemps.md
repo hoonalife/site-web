@@ -1,6 +1,6 @@
 ---
-title: Expirer plus longtemps, le plus court chemin vers le calme
-description: Une expiration plus longue que l'inspiration envoie au système nerveux un signal de sécurité. Sans matériel, sans lieu particulier : cinq cycles suffisent pour sentir la différence.
+title: Expirer plus longtemps, un chemin simple vers le calme
+description: Une expiration plus longue que l'inspiration peut envoyer au système nerveux un signal de sécurité. Sans matériel, sans lieu particulier : vous pouvez essayer cinq cycles dès maintenant.
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp
@@ -9,14 +9,14 @@ image_caption: Le dôme · hoona
 author: L'équipe hoona
 cta_label: Voir les sessions de yoga
 cta_url: sessions.html#yoga
-cta_text: Ce souffle long se pratique aussi en groupe, lors des sessions de yoga au dôme. La première session vous est offerte avec le code ENSEMBLE. Pour aller plus loin, la demi-journée Apaisement profond offre au système nerveux un vrai temps de régénération.
+cta_text: Ce souffle long se pratique aussi en groupe, lors des sessions de yoga au dôme. La première session vous est offerte avec le code ENSEMBLE. Pour aller plus loin, la demi-journée Apaisement profond offre un vrai temps de ressourcement.
 cta2_label: Découvrir la demi-journée
 cta2_url: journees.html#demi-apaisement-profond
 ---
 
-Une expiration plus longue, c'est l'une des façons les plus simples de dire à son corps qu'il est en sécurité. Lorsque le souffle qui sort dure plus longtemps que celui qui entre, le système nerveux reçoit un signal d'apaisement. Pas de matériel, pas de lieu particulier : une chaise, un banc ou votre lit font l'affaire.
+Une expiration plus longue peut être l'une des façons les plus simples de dire à son corps qu'il est en sécurité. Lorsque le souffle qui sort dure plus longtemps que celui qui entre, le système nerveux peut recevoir un signal d'apaisement. Pas de matériel, pas de lieu particulier : une chaise, un banc ou votre lit font l'affaire.
 
-## Pourquoi ça marche
+## Pourquoi cela peut aider
 
 Notre système nerveux autonome a deux grands modes. Le mode action, qui accélère le cœur et mobilise l'énergie pour faire face. Et le mode récupération, qui digère, répare et fait baisser la pression. Les deux sont utiles. Ce qui use, c'est de rester bloqué dans le premier : les journées pleines, les notifications, les listes qui s'allongent en fin d'année.
 
@@ -42,6 +42,6 @@ Avant une réunion, dans la voiture à l'arrêt, dans la file du supermarché. A
 
 ## Le stress ne vit pas que dans la tête
 
-Il se montre souvent ailleurs d'abord : des nuits plus courtes, une digestion plus sensible, une énergie qui chute l'après-midi. Ce sont des signaux à écouter, pas des raisons de s'inquiéter. Chez hoona, le système nerveux est l'un des 7 axes de vitalité et l'un des plus transversaux : quand il s'apaise, le sommeil, la digestion et l'humeur suivent.
+Il se montre souvent ailleurs d'abord : des nuits plus courtes, une digestion plus sensible, une énergie qui chute l'après-midi. Ce sont des signaux à écouter, pas des raisons de s'inquiéter. Chez hoona, le système nerveux est l'un des 7 axes de vitalité et l'un des plus transversaux : quand il s'apaise, le sommeil, la digestion et l'humeur peuvent s'en ressentir.
 
-Le souffle est la porte d'entrée la moins chère. Les sessions de yoga au dôme, les [bains de gongs](bain-de-gongs.html) ou une séance de QRS en sont d'autres, quand on a envie d'être accompagné.
+Le souffle est la porte d'entrée la moins chère. Les sessions de yoga au dôme et les [bains de gongs](bain-de-gongs.html) en sont d'autres, quand on a envie d'être accompagné.

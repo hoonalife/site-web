@@ -1,6 +1,6 @@
 ---
-title: A longer exhale, the shortest path to calm
-description: An out-breath longer than the in-breath sends the nervous system a signal of safety. No equipment, no special place. Five rounds are enough to feel the difference.
+title: A longer exhale, a simple path to calm
+description: An out-breath longer than the in-breath can send the nervous system a signal of safety. No equipment, no special place. You can try five rounds right now.
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp
@@ -9,14 +9,14 @@ image_caption: The dome · hoona
 author: The hoona team
 cta_label: See the yoga sessions
 cta_url: sessions.html#yoga
-cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. Your first session is free with the code ENSEMBLE. To go further, the Deep calm half day gives your nervous system real time for regeneration.
+cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. Your first session is free with the code ENSEMBLE. To go further, the Deep calm half day gives you real time to recharge.
 cta2_label: Discover the half day
 cta2_url: journees.html#demi-deep-calm
 ---
 
-A longer exhale is one of the simplest ways to tell your body it is safe. When the breath going out lasts longer than the breath coming in, the nervous system receives a calming signal. No equipment, no special place: a chair, a bench or your bed will do.
+A longer exhale can be one of the simplest ways to tell your body it is safe. When the breath going out lasts longer than the breath coming in, the nervous system can receive a calming signal. No equipment, no special place: a chair, a bench or your bed will do.
 
-## Why it works
+## Why it can help
 
 Our autonomic nervous system has two main modes. The action mode, which speeds up the heart and mobilises energy to cope. And the recovery mode, which digests, repairs and lets the pressure drop. Both are useful. What wears us down is staying stuck in the first one: full days, notifications, lists that grow longer at the end of the year.
 
@@ -42,6 +42,6 @@ At this time of year, the roles we hold at the same time multiply. Part of the t
 
 ## Stress does not only live in your head
 
-It often shows up elsewhere first: shorter nights, a more sensitive digestion, energy that dips in the afternoon. These are signals worth listening to, not reasons to worry. At hoona, the nervous system is one of the 7 vitality axes, and one of the most far-reaching: when it settles, sleep, digestion and mood follow.
+It often shows up elsewhere first: shorter nights, a more sensitive digestion, energy that dips in the afternoon. These are signals worth listening to, not reasons to worry. At hoona, the nervous system is one of the 7 vitality axes, and one of the most far-reaching: when it settles, sleep, digestion and mood may feel the benefit.
 
-The breath is the cheapest way in. The yoga sessions at the dome, the gong baths or a QRS session are others, for the days when you would rather be accompanied.
+The breath is the cheapest way in. The yoga sessions at the dome and the gong baths are others, for the days when you would rather be accompanied.

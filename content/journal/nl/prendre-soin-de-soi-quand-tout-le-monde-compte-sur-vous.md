@@ -9,8 +9,8 @@ image_caption: Het Zoniënwoud · hoona
 author: Het hoona-team
 cta_label: De retreats ontdekken
 cta_url: sejours.html
-cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de consultatie naturopathie eerst je zeven vitaliteitsassen in kaart.
-cta2_label: Mijn consultatie boeken
+cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de naturopathische begeleiding eerst je zeven vitaliteitsassen in kaart.
+cta2_label: Mijn sessie reserveren
 cta2_url: consultation.html
 ---
 
@@ -33,12 +33,12 @@ Wij stellen een andere lezing voor. Voor jezelf zorgen is geen haakje dat je van
 
 ## Drie gebaren om te beginnen
 
-- **Een afspraak met jezelf, in de agenda.** Niet « als ik tijd heb »: een datum, een uur, zoals voor iedereen. Een wandeling in het bos, een sessie in de dome, een consultatie. Wat geschreven staat, bestaat.
+- **Een afspraak met jezelf, in de agenda.** Niet « als ik tijd heb »: een datum, een uur, zoals voor iedereen. Een wandeling in het bos, een sessie in de dome, een individuele sessie. Wat geschreven staat, bestaat.
 - **Eén vraag om jezelf elke avond te stellen.** Wat had mijn lichaam vandaag nodig, en heb ik het dat gegeven? Niet om jezelf te veroordelen. Om naar het gefluister te luisteren voor het geroep wordt.
 - **Eén ding dat iemand anders kan doen.** Eén, deze week. Delegeren is niet opgeven: het is ruimte maken.
 
 ## En als de vermoeidheid zich heeft genesteld
 
-Als de basis niet meer volstaat, kijken we samen met jou naar wat als eerste uitput: slaap, mentale belasting, spijsvertering, tekorten. Dat is het werk van de holistische naturopathische consultatie, en het is ook de zin van het immersieve verblijf: vijf dagen waarin, voor één keer, iemand voor jou zorgt. Je hoeft niets te organiseren. Je vertrekt met nieuwe energie en enkele eenvoudige houvasten, en wij blijven erna in de buurt, omdat verandering ruimte nodig heeft om te blijven.
+Als de basis niet meer volstaat, kun je je leefgewoonten eens op een rij zetten: slaap, mentale belasting, voeding. De immersieve retreat is daar een kans voor: vijf dagen waarin, voor één keer, iemand voor jou zorgt. Je hoeft niets te organiseren. Je vertrekt met enkele eenvoudige houvasten en misschien met een nieuwe impuls. Wij blijven erna in de buurt, omdat verandering ruimte nodig heeft om te blijven.
 
 Voor jezelf zorgen is hoe je voor de anderen blijft zorgen. In die volgorde.

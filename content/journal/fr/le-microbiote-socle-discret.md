@@ -7,14 +7,14 @@ image: assets/img/chemin-digestif.webp
 image_alt: Un bol de nouilles aux légumes et herbes fraîches, servi chez hoona
 image_caption: La cuisine de la maison d'hôtes · hoona
 author: L'équipe hoona
-cta_label: Réserver une consultation
+cta_label: Réserver une séance
 cta_url: consultation.html
-cta_text: Votre digestion vous pèse ou votre énergie varie d’un jour à l’autre ? La consultation de naturopathie fait le point avec vous sur votre assiette et vos habitudes. La journée Équilibre digestif prolonge ce travail par des soins qui relancent la dynamique digestive.
-cta2_label: Voir la journée Équilibre digestif
-cta2_url: journees.html#journee-equilibre-digestif
+cta_text: Pour aller plus loin, la journée Alimentation et confort digestif explore ces habitudes avec vous.
+cta2_label: Voir la journée Alimentation et confort digestif
+cta2_url: journees.html#journee-alimentation-et-confort-digestif
 ---
 
-Des milliards de bactéries vivent dans notre intestin. Elles digèrent ce que nous ne savons pas digérer, fabriquent des vitamines, entraînent nos défenses naturelles et dialoguent en permanence avec le cerveau. Chez hoona, la nutrition est le premier des 7 axes de vitalité, et le microbiote en est le socle : quand il va bien, l'énergie, l'humeur et l'immunité suivent. Quand il souffre, on le sent dans le ventre d'abord, puis partout ailleurs.
+Des milliards de bactéries vivent dans notre intestin. Elles digèrent ce que nous ne savons pas digérer, fabriquent des vitamines et dialoguent en permanence avec le cerveau. Chez hoona, la nutrition est le premier des 7 axes de vitalité, et le microbiote en est le socle : quand il va bien, l'énergie et l'humeur suivent. Quand il souffre, on le sent dans le ventre d'abord, puis partout ailleurs.
 
 Bonne nouvelle : il se nourrit de gestes simples, bien avant les compléments.
 

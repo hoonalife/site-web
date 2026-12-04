@@ -1,21 +1,21 @@
 {
-  "intro": "Quatre parcours pour soutenir sa vitalité. Chacun commence par une première étape simple, puis se compose avec vous.",
+  "intro": "Quatre parcours pour cultiver sa vitalité. Chacun commence par une première étape simple, puis se compose avec vous.",
   "parcours": [
     {
       "slug": "epuisement",
       "num": "01",
-      "nom": "Sortir de l'épuisement",
-      "titre": "Sortir de l'épuisement et apaiser son système nerveux",
-      "chapeau": "La fatigue s'installe, le sommeil ne répare plus et la tête ne s'arrête plus. Vous continuez à tout faire tourner et vous commencez à vous perdre en route.",
+      "nom": "Énergie et récupération",
+      "titre": "Ralentir et retrouver son énergie",
+      "chapeau": "Un quotidien intense, de nombreuses sollicitations : et si vous preniez le temps de ralentir ? Vous continuez à tout faire tourner et vous avez envie de retrouver votre élan.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_alt": "Une participante, les yeux fermés, respire sous la charpente du dôme",
       "image_caption": "Le dôme · hoona",
       "signaux": [
-        "Vous dormez, mais vous vous réveillez déjà fatigué·e.",
-        "Les pensées tournent le soir et ne s'arrêtent plus.",
-        "La patience s'use, les réactions montent plus vite qu'avant.",
-        "Écouter les autres, même ceux que vous aimez, vous demande un effort.",
-        "Vous tenez la maison, le travail, la famille et vous vous demandez combien de temps encore."
+        "Vos journées sont denses et vous avez peu de moments pour vous.",
+        "Le soir, vous avez du mal à décrocher de la journée.",
+        "Vous faites peu de pauses dans la journée et vous mangez souvent sur le pouce.",
+        "Vous aimeriez accorder davantage de place aux moments de calme.",
+        "Vous tenez la maison, le travail, la famille et vous avez envie de ralentir un peu."
       ],
       "axes": [
         "systeme-nerveux",
@@ -25,16 +25,16 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Une consultation de naturopathie",
-          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes et repérer ce qui use en premier : sommeil, charge mentale, digestion, carences.",
-          "label": "Réserver la consultation",
+          "titre": "Un accompagnement en naturopathie",
+          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes et explorer vos habitudes de vie : rythme, charge mentale, alimentation et moments de repos.",
+          "label": "Réserver l'accompagnement",
           "url": "consultation.html",
           "prix": "120 €"
         },
         {
           "phase": "experimenter",
           "titre": "La demi-journée « Apaisement profond »",
-          "texte": "En 2h50, vous enchaînez une réflexologie du visage et des pieds avec voyage sonore, une séance d'IHHT Mitovit, puis QRS et Airnergy, pour faire redescendre le système nerveux.",
+          "texte": "En 2h50, vous enchaînez une réflexologie du visage et des pieds avec voyage sonore, une séance d'IHHT Mitovit, puis un temps de QRS et d'Airnergy, à un rythme tranquille.",
           "label": "Voir la demi-journée",
           "url": "journees.html#demi-apaisement-profond",
           "prix": "228 €"
@@ -42,7 +42,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Apaisement profond »",
-          "texte": "Vous commencez par une consultation de naturopathie de 1h20, puis vous recevez un massage d'une heure, l'IHHT Mitovit, QRS et Airnergy, la lumière infrarouge et un bain aux sels de magnésium, avec un lunch au centre.",
+          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous recevez un massage d'une heure, une séance d'IHHT Mitovit, un temps de QRS et d'Airnergy, la lumière infrarouge et un bain aux sels de magnésium, avec un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-apaisement-profond",
           "prix": "368 €"
@@ -50,14 +50,14 @@
         {
           "phase": "immerger",
           "titre": "Cinq jours pour tout poser",
-          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez séances individuelles, technologies de bien-être et sessions collectives. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
           "label": "Voir les dates",
           "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
         }
       ],
       "soins": [
-        "Consultation de naturopathie holistique",
+        "Accompagnement en naturopathie holistique",
         "Massage du corps",
         "Massage du visage et du crâne",
         "Massage visage, pieds & voyage sonore",
@@ -77,18 +77,18 @@
     {
       "slug": "digestif",
       "num": "02",
-      "nom": "Retrouver un confort digestif",
-      "titre": "Retrouver un confort digestif",
-      "chapeau": "Quand les ballonnements, les inconforts et une digestion capricieuse reviennent, c'est souvent le ventre qui parle le premier. Nous l'écoutons avec vous.",
+      "nom": "Alimentation et confort digestif",
+      "titre": "Alimentation et confort digestif",
+      "chapeau": "Vous aimeriez explorer vos habitudes alimentaires et retrouver le plaisir de manger. Nous prenons le temps d'en parler avec vous, autour de votre assiette et de votre rythme au quotidien.",
       "image": "assets/img/chemin-digestif.webp",
       "image_alt": "Un bol de nouilles aux légumes et herbes fraîches, servi chez hoona",
       "image_caption": "La cuisine de la maison d'hôtes · hoona",
       "signaux": [
-        "Vous êtes ballonné·e après les repas, même légèrement.",
-        "Votre transit est irrégulier, avec des lourdeurs ou du reflux.",
-        "Votre énergie est en dents de scie et vous avez envie de sucre l'après-midi.",
-        "Vos analyses sont normales et pourtant l'inconfort reste.",
-        "Votre digestion se dérègle dès que le stress monte."
+        "Vos repas sont souvent pris vite, devant un écran ou entre deux rendez-vous.",
+        "Vous aimeriez mieux connaître ce qui vous fait du bien dans votre assiette.",
+        "Vous grignotez du sucré l'après-midi et vous aimeriez changer cette habitude.",
+        "Quand la pression monte, vous sautez des repas ou vous mangez sans y penser.",
+        "Vous avez envie de retrouver le plaisir de cuisiner et de manger sans vous poser mille questions."
       ],
       "axes": [
         "nutrition",
@@ -98,41 +98,40 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Une consultation de naturopathie",
-          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes. La consultation explore aussi votre digestion : assiette, rythme des repas, stress, avec des recommandations personnalisées.",
-          "label": "Réserver la consultation",
+          "titre": "Un accompagnement en naturopathie",
+          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes. L'accompagnement explore aussi vos habitudes alimentaires : assiette, rythme des repas et moments de stress, avec des pistes personnalisées.",
+          "label": "Réserver l'accompagnement",
           "url": "consultation.html",
           "prix": "120 €"
         },
         {
           "phase": "experimenter",
-          "titre": "La demi-journée « Équilibre digestif »",
-          "texte": "En 2h30, vous recevez du Chi Nei Tsang ou de l'Indiba, une heure de réflexologie, puis un cataplasme du foie ou une séance de Papimi, pour relancer la digestion.",
+          "titre": "La demi-journée « Alimentation et confort digestif »",
+          "texte": "En 2h30, vous recevez du Chi Nei Tsang ou de l'Indiba, une heure de réflexologie, puis un rituel de détente aux plantes et à la chaleur, pour un temps de calme.",
           "label": "Voir la demi-journée",
-          "url": "journees.html#demi-equilibre-digestif",
+          "url": "journees.html#demi-alimentation-et-confort-digestif",
           "prix": "247 €"
         },
         {
           "phase": "experimenter",
-          "titre": "La journée « Équilibre digestif »",
-          "texte": "Vous commencez par une consultation de naturopathie de 1h20, puis vous recevez de l'Indiba sur le ventre, du Chi Nei Tsang ou de la réflexologie, du Papimi, un cataplasme du foie et de la lumière infrarouge, avec un lunch au centre.",
+          "titre": "La journée « Alimentation et confort digestif »",
+          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous recevez de l'Indiba sur le ventre, du Chi Nei Tsang ou de la réflexologie, un rituel de détente aux plantes et à la chaleur et de la lumière infrarouge, avec un lunch au centre.",
           "label": "Voir la journée",
-          "url": "journees.html#journee-equilibre-digestif",
+          "url": "journees.html#journee-alimentation-et-confort-digestif",
           "prix": "431 €"
         },
         {
           "phase": "immerger",
           "titre": "Le séjour immersif de cinq jours",
-          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez séances individuelles, technologies de bien-être et sessions collectives. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
           "label": "Voir les dates",
           "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
         }
       ],
       "soins": [
-        "Consultation de naturopathie holistique",
+        "Accompagnement en naturopathie holistique",
         "Massage du ventre Chi Nei Tsang",
-        "Hydrothérapie du côlon",
         "Massage vietnamien Dien Chan"
       ],
       "sessions": [
@@ -150,14 +149,14 @@
       "num": "03",
       "nom": "Se ressourcer en profondeur",
       "titre": "Se ressourcer en profondeur",
-      "chapeau": "Une vraie parenthèse pour ralentir, déposer ce que vous portez et revenir à vous. Quelques heures, une journée, ou cinq jours loin du quotidien.",
+      "chapeau": "Une vraie parenthèse pour ralentir, déposer ce que vous portez et revenir à vous. Elle peut durer quelques heures, une journée ou cinq jours loin du quotidien.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_alt": "Un gong et des bols dans la lumière du dôme",
       "image_caption": "Le dôme · hoona",
       "signaux": [
         "Vous n'avez pas pris de temps pour vous depuis des mois.",
         "Vous fonctionnez, sans vraiment être là.",
-        "Le week-end ne suffit plus à récupérer.",
+        "Vos week-ends se remplissent et laissent peu de place au repos.",
         "Vous avez besoin de déposer, pas de performer.",
         "Vous aimeriez que quelqu'un s'occupe de vous, pour une fois."
       ],
@@ -169,9 +168,9 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Une consultation de naturopathie",
+          "titre": "Un accompagnement en naturopathie",
           "texte": "1h20 avec une naturopathe pour déposer ce que vous portez, faire le point sur vos 7 axes et choisir la parenthèse qui vous convient.",
-          "label": "Réserver la consultation",
+          "label": "Réserver l'accompagnement",
           "url": "consultation.html",
           "prix": "120 €"
         },
@@ -195,7 +194,7 @@
         {
           "phase": "immerger",
           "titre": "Le séjour immersif de cinq jours",
-          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez séances individuelles, technologies de bien-être et sessions collectives. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
           "label": "Voir les dates",
           "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
@@ -222,18 +221,18 @@
     {
       "slug": "prevenir",
       "num": "04",
-      "nom": "Prévenir et se détoxifier",
-      "titre": "Prévenir activement et se détoxifier",
-      "chapeau": "Nous vous invitons à prendre soin de votre vitalité dès maintenant, pour qu'elle dure. Comme le dit Olivia : « Il n'y a rien de plus intelligent que de s'occuper de sa santé quand on va bien. »",
+      "nom": "Cultiver sa vitalité au quotidien",
+      "titre": "Cultiver sa vitalité au quotidien",
+      "chapeau": "Nous vous invitons à cultiver votre vitalité dès maintenant, pour qu'elle dure. Comme le dit Olivia : « Il n'y a rien de plus intelligent que de prendre soin de son énergie quand on va bien. »",
       "image": "assets/img/chemin-prevenir.webp",
       "image_position": "center 72%",
       "image_alt": "Un groupe en marche nordique sous les arbres du parc de Tervuren",
       "image_caption": "Marche nordique · parc de Tervuren",
       "signaux": [
         "Vous allez bien et vous voulez que ça dure.",
-        "Vous sentez que le quotidien encrasse : écrans, alcool, sucre, informations.",
+        "Vous aimeriez revoir vos habitudes de vie et votre environnement quotidien : écrans, alcool, sucre, flot d'informations.",
         "Vous cherchez des repères fiables dans un monde de remèdes miracles.",
-        "Vous voulez comprendre votre corps avant qu'il ne tire la sonnette.",
+        "Vous voulez mieux vous connaître et prendre de l'avance.",
         "Vous aimez bouger dehors et vous voudriez plus de régularité."
       ],
       "axes": [
@@ -244,41 +243,40 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Une consultation de naturopathie",
-          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes et savoir lequel soutenir en priorité. La consultation a lieu au centre ou à distance.",
-          "label": "Réserver la consultation",
+          "titre": "Un accompagnement en naturopathie",
+          "texte": "1h20 avec une naturopathe pour faire le point sur vos 7 axes et choisir les habitudes de vie à explorer en priorité. L'accompagnement a lieu au centre ou à distance.",
+          "label": "Réserver l'accompagnement",
           "url": "consultation.html",
           "prix": "120 €"
         },
         {
           "phase": "experimenter",
-          "titre": "La demi-journée « Prévention naturelle »",
-          "texte": "En 2h15, vous enchaînez le Papimi, QRS et Airnergy, le sauna privé et un bain aux sels de magnésium, pour soutenir la détox et prendre de l'avance.",
+          "titre": "La demi-journée « Vitalité au quotidien »",
+          "texte": "En 2h15, vous enchaînez QRS et Airnergy, le sauna privé et un bain aux sels de magnésium, pour prendre un vrai moment de détente et de bien-être au quotidien.",
           "label": "Voir la demi-journée",
-          "url": "journees.html#demi-prevention-naturelle",
+          "url": "journees.html#demi-vitalite-au-quotidien",
           "prix": "171 €"
         },
         {
           "phase": "experimenter",
-          "titre": "La journée « Prévention naturelle »",
-          "texte": "Vous commencez par une consultation de naturopathie de 1h20, puis vous enchaînez le Papimi, QRS et Airnergy, le sauna privé, un bain de pieds aux sels de magnésium, la lumière infrarouge et un massage d'une heure, avec un lunch au centre.",
+          "titre": "La journée « Vitalité au quotidien »",
+          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous enchaînez QRS et Airnergy, le sauna privé, un bain de pieds aux sels de magnésium, la lumière infrarouge et un massage d'une heure, avec un lunch au centre.",
           "label": "Voir la journée",
-          "url": "journees.html#journee-prevention-naturelle",
+          "url": "journees.html#journee-vitalite-au-quotidien",
           "prix": "422 €"
         },
         {
           "phase": "immerger",
           "titre": "Le séjour immersif de cinq jours",
-          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez consultations, soins, technologies de régénération et sessions. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
+          "texte": "Du lundi au vendredi, en petit groupe, vous logez à notre maison d'hôtes en pension complète et vous enchaînez séances individuelles, technologies de bien-être et sessions collectives. Vous prenez le temps de lâcher prise et repartez avec un nouveau rythme.",
           "label": "Voir les dates",
           "url": "sejours.html#dates",
           "prix": "dès 2 650 €"
         }
       ],
       "soins": [
-        "Consultation de naturopathie holistique",
-        "Hydrothérapie du côlon",
-        "Massage circulatoire des jambes",
+        "Accompagnement en naturopathie holistique",
+        "Massage des jambes",
         "Massage Tuina"
       ],
       "sessions": [

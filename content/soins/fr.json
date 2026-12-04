@@ -2,14 +2,14 @@
   "categories": [
     {
       "slug": "consultations",
-      "nom": "Consultations",
-      "intro": "Un accompagnement personnalisé avec nos experts pour soutenir ou restaurer votre vitalité, de façon autonome.",
+      "nom": "Accompagnements individuels",
+      "intro": "Un accompagnement personnalisé avec nos naturopathes pour cultiver votre vitalité au quotidien, de façon autonome.",
       "image": "assets/img/consultation.webp",
-      "image_caption": "Une consultation",
+      "image_caption": "Une séance",
       "prestations": [
         {
-          "nom": "Consultation de naturopathie holistique",
-          "description": "Une vision globale de votre vitalité : l'équilibre corps-âme-esprit et le soutien de votre métabolisme.",
+          "nom": "Accompagnement en naturopathie holistique",
+          "description": "Une vue d'ensemble de vos habitudes de vie : nous explorons ensemble l'équilibre entre le corps, l'âme et l'esprit.",
           "duree": 80,
           "prix": 120,
           "axes": [
@@ -24,8 +24,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/76141800"
         },
         {
-          "nom": "Consultation de suivi",
-          "description": "Avec le même thérapeute, pour ancrer, ajuster et approfondir.",
+          "nom": "Séance de suivi",
+          "description": "Avec le même praticien ou la même praticienne, pour ancrer, ajuster et approfondir ce que vous avez commencé.",
           "duree": 50,
           "prix": 75,
           "apres_consultation": true,
@@ -41,8 +41,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520sp%25C3%25A9cifiques/appointment/79448166"
         },
         {
-          "nom": "Consultation de naturopathie ciblée",
-          "description": "Un temps court avec votre naturopathe pour un point précis, après une première consultation.",
+          "nom": "Accompagnement en naturopathie ciblé",
+          "description": "Un temps court avec votre naturopathe pour faire le point sur un sujet précis, après un premier accompagnement.",
           "duree": 30,
           "prix": 45,
           "apres_consultation": true,
@@ -61,56 +61,20 @@
     },
     {
       "slug": "technologies",
-      "nom": "Technologies de régénération",
-      "intro": "Des outils innovants pour soutenir le métabolisme naturel du corps, la régénération et l'élimination.",
+      "nom": "Technologies de bien-être",
+      "intro": "Des outils innovants pour vivre des moments de détente, de confort et de ressourcement.",
       "image": "assets/img/soin-indiba.webp",
       "image_position": "center 70%",
-      "image_caption": "L'espace Soins & technologies",
+      "image_caption": "L'espace bien-être & technologies",
       "prestations": [
         {
-          "nom": "Thérapie par induction ionique (Papimi) - 1ʳᵉ séance",
-          "description": "Des impulsions électromagnétiques pour soutenir la régénération et revitaliser l'organisme.",
-          "duree": 50,
-          "prix": 60,
-          "apres_consultation": true,
-          "axes": [
-            "detox",
-            "systeme-nerveux"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/79690218",
-          "page": "papimi.html",
-          "alias": [
-            "Papimi",
-            "Papimi, induction ionique · 1re séance"
-          ]
-        },
-        {
-          "nom": "Thérapie par induction ionique (Papimi) - à partir de la 2ème séance",
-          "description": null,
-          "duree": 30,
-          "prix": 60,
-          "apres_consultation": true,
-          "axes": [
-            "detox",
-            "systeme-nerveux"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/86482176",
-          "pack": 300,
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2154526",
-          "page": "papimi.html",
-          "alias": [
-            "Papimi",
-            "Papimi, induction ionique · séances suivantes"
-          ]
-        },
-        {
-          "nom": "Régénération cellulaire par radiofréquence - Indiba",
+          "nom": "Séance de radiofréquence - Indiba",
           "alias": [
             "Indiba, radiofréquence",
             "Indiba",
             "radiofréquence"
           ],
-          "description": "Une radiofréquence de 448 kHz pour soutenir la régénération naturelle et l'énergie cellulaire.",
+          "description": "Vous profitez d'une radiofréquence de 448 kHz pour un moment de détente et de confort.",
           "duree": 45,
           "prix": 100,
           "apres_consultation": true,
@@ -131,7 +95,7 @@
             "Mitovit",
             "hypoxie"
           ],
-          "description": "Une alternance d'air pauvre puis riche en oxygène, comme un entraînement en altitude.",
+          "description": "Vous respirez en alternance un air pauvre puis riche en oxygène, comme lors d'un entraînement en altitude.",
           "duree": 50,
           "prix": 60,
           "apres_consultation": true,
@@ -151,7 +115,7 @@
             "QRS",
             "Airnergy"
           ],
-          "description": "Un champ magnétique doux relance la circulation, puis vous respirez un air enrichi en oxygène actif.",
+          "description": "Vous vous allongez pour une stimulation électromagnétique douce, puis vous poursuivez avec une séance de respiration Airnergy.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -169,7 +133,7 @@
             "Lumière infrarouge",
             "infrarouge"
           ],
-          "description": "Une chaleur douce pour soutenir la régénération et recharger l'énergie.",
+          "description": "Vous profitez d'une chaleur douce pour un moment de ressourcement et de détente.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -184,7 +148,7 @@
         },
         {
           "nom": "Sauna privé",
-          "description": "Un sauna infrarouge pour soutenir la détox, apaiser les tensions et relancer la circulation.",
+          "description": "Vous profitez d'un sauna infrarouge privé pour un moment de chaleur et de détente.",
           "duree": 60,
           "prix": 40,
           "apres_consultation": true,
@@ -198,7 +162,7 @@
         },
         {
           "nom": "Bain aux sels de magnésium",
-          "description": "Pour se détendre, se réhydrater et se reminéraliser.",
+          "description": "Un bain chaud aux sels de magnésium pour prendre le temps de vous détendre.",
           "duree": 30,
           "prix": 30,
           "apres_consultation": true,
@@ -211,7 +175,7 @@
         },
         {
           "nom": "Bain de pieds aux sels de magnésium",
-          "description": "Récupération et relaxation profonde.",
+          "description": "Un bain de pieds chaud aux sels de magnésium pour un moment de détente.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -225,8 +189,8 @@
           "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2075700"
         },
         {
-          "nom": "Cataplasme du foie",
-          "description": "Plantes fraîches et bouillotte chaude pour accompagner la détox et apaiser la fatigue.",
+          "nom": "Rituel de détente aux plantes et à la chaleur",
+          "description": "Allongé·e au calme, vous profitez d'un rituel de détente avec des plantes fraîches et une bouillotte chaude.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -235,32 +199,20 @@
             "detox"
           ],
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76440638"
-        },
-        {
-          "nom": "Hydrothérapie du côlon",
-          "description": "Un nettoyage doux du côlon pour soutenir l'élimination et le confort digestif.<br><br>Ce soin est réalisé uniquement sur prescription médicale. Contactez-nous par téléphone ou par e-mail pour planifier votre séance (merci de vous munir de votre ordonnance le jour de votre venue).",
-          "duree": 90,
-          "prix": 120,
-          "axes": [
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ],
-          "url": "mailto:hello@hoona.life?subject=Hydroth%C3%A9rapie%20du%20c%C3%B4lon%20%E2%80%93%20prise%20de%20rendez-vous&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A"
         }
       ]
     },
     {
       "slug": "massages",
-      "nom": "Massages et soins énergétiques",
-      "intro": "Des thérapies manuelles pour libérer les tensions, relancer la circulation et apaiser le système nerveux.",
+      "nom": "Massages et expériences de relaxation",
+      "intro": "Des massages bien-être et des expériences de relaxation pour prendre un temps pour soi et se détendre.",
       "image": "assets/img/soin-massage.webp",
       "image_position": "center 50%",
-      "image_caption": "L'espace Soins",
+      "image_caption": "L'espace bien-être",
       "prestations": [
         {
           "nom": "Massage du corps",
-          "description": "Profond et enveloppant, il alterne rythmes et intensités pour libérer les tensions musculaires et nerveuses.",
+          "description": "Un massage profond et enveloppant, qui alterne rythmes et intensités pour proposer un moment de relaxation.",
           "duree": 90,
           "prix": 150,
           "axes": [
@@ -278,7 +230,7 @@
             "Massage du corps à deux",
             "massage en duo"
           ],
-          "description": "Le même massage, partagé à deux. Sur demande.",
+          "description": "Le même massage, partagé à deux, sur demande.",
           "duree": 90,
           "prix": 250,
           "axes": [
@@ -291,7 +243,7 @@
         },
         {
           "nom": "Massage du dos",
-          "description": "Un soin ciblé pour dénouer les tensions de tout le dos.",
+          "description": "Un massage bien-être ciblé sur tout le dos, pour un moment de détente.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -302,12 +254,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Massages/appointment/79868394"
         },
         {
-          "nom": "Massage circulatoire des jambes",
-          "alias": [
-            "Drainage lymphatique des jambes",
-            "drainage lymphatique"
-          ],
-          "description": "Pour alléger les jambes lourdes et relancer la circulation.",
+          "nom": "Massage des jambes",
+          "description": "Un massage des jambes qui procure une sensation de légèreté et favorise la détente.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -319,7 +267,7 @@
         },
         {
           "nom": "Massage du visage et du crâne",
-          "description": "Visage, crâne et décolleté : draine, détend et tonifie.",
+          "description": "Un massage du visage, du crâne et du décolleté pour favoriser la détente.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -337,7 +285,7 @@
             "Visage, pieds et voyage sonore",
             "réflexologie"
           ],
-          "description": "Un soin en trois temps pour apaiser le mental et harmoniser le système nerveux.",
+          "description": "Une séance en trois temps pour inviter au calme et à la détente.",
           "duree": 90,
           "prix": 150,
           "axes": [
@@ -351,7 +299,7 @@
         },
         {
           "nom": "Massage Tuina",
-          "description": "Massage chinois : pétrissage, roulement et étirements pour la mobilité et la circulation.",
+          "description": "Un massage chinois qui associe pétrissages, roulements et étirements pour un moment de détente.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -369,7 +317,7 @@
             "Chi Nei Tsang, massage du ventre",
             "Chi Nei Tsang"
           ],
-          "description": "Un massage abdominal pour la digestion et les tensions physiques et émotionnelles.",
+          "description": "Un massage doux du ventre pour prendre un temps pour soi et se détendre.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -387,7 +335,7 @@
             "Dien Chan, massage vietnamien",
             "Dien Chan"
           ],
-          "description": "Une multi-réflexologie du visage et du corps pour la détente et la circulation.",
+          "description": "Une multi-réflexologie du visage et du corps pour un moment de détente.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -400,7 +348,7 @@
         },
         {
           "nom": "Réflexologie visage, pieds et voyage sonore, rituel approfondi",
-          "description": "Un soin profond et enveloppant pour apaiser le mental, fluidifier l'énergie et harmoniser le système nerveux.",
+          "description": "Une séance profonde et enveloppante, qui invite au calme et à la détente.",
           "duree": 120,
           "prix": 180,
           "axes": [

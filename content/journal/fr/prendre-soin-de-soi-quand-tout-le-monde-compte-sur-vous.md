@@ -9,8 +9,8 @@ image_caption: La forêt de Soignes · hoona
 author: L'équipe hoona
 cta_label: Découvrir les séjours
 cta_url: sejours.html
-cta_text: Vous passez souvent après les autres ? Le séjour immersif vous offre cinq jours rien que pour vous, pour retrouver votre élan vital loin de ce qui vous sollicite. Si vous préférez avancer pas à pas, la consultation de naturopathie fait d’abord le point sur vos sept axes de vitalité.
-cta2_label: Réserver ma consultation
+cta_text: Vous passez souvent après les autres ? Le séjour immersif vous offre cinq jours rien que pour vous, pour retrouver votre élan vital loin de ce qui vous sollicite. Si vous préférez avancer pas à pas, l’accompagnement en naturopathie fait d’abord le point sur vos sept axes de vitalité.
+cta2_label: Réserver ma séance
 cta2_url: consultation.html
 ---
 
@@ -33,12 +33,12 @@ Nous proposons une autre lecture. Prendre soin de soi n'est pas une parenthèse 
 
 ## Trois gestes pour commencer
 
-- **Un rendez-vous avec vous, dans l'agenda.** Pas « quand j'aurai le temps » : une date, une heure, comme pour n'importe qui d'autre. Une marche en forêt, une session au dôme, une consultation. Ce qui est écrit existe.
+- **Un rendez-vous avec vous, dans l'agenda.** Pas « quand j'aurai le temps » : une date, une heure, comme pour n'importe qui d'autre. Une marche en forêt, une session au dôme, une séance. Ce qui est écrit existe.
 - **Une question à vous poser chaque soir.** De quoi mon corps a-t-il eu besoin aujourd'hui, et le lui ai-je donné ? Pas pour vous juger. Pour écouter les murmures avant qu'ils ne deviennent des cris.
 - **Une chose que quelqu'un d'autre peut faire.** Une seule, cette semaine. Déléguer n'est pas abandonner : c'est faire de la place.
 
 ## Et quand la fatigue est installée
 
-Quand les bases ne suffisent plus, nous regardons avec vous ce qui use en premier : le sommeil, la charge mentale, la digestion, des carences. C'est le travail de la consultation de naturopathie holistique et c'est aussi le sens du séjour immersif : cinq jours où, pour une fois, quelqu'un s'occupe de vous. Vous n'avez rien à organiser. Vous repartez avec une énergie neuve et quelques repères simples, et nous restons là ensuite, parce que le changement a besoin de place pour durer.
+Quand les bases ne suffisent plus, vous pouvez faire le point sur vos habitudes de vie : le sommeil, la charge mentale, l'alimentation. Le séjour immersif en est une occasion : cinq jours où, pour une fois, quelqu'un s'occupe de vous. Vous n'avez rien à organiser. Vous repartez avec quelques repères simples et peut-être un nouvel élan. Nous restons là ensuite, parce que le changement a besoin de place pour durer.
 
 Prendre soin de vous, c'est continuer à prendre soin des autres. Dans cet ordre.

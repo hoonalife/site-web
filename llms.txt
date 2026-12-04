@@ -1,19 +1,20 @@
 # hoona
 
 > Centre holistique de vitalité à Tervuren (Elisabethlaan 6, 3080 Tervuren, Belgique), en lisière de la forêt de Soignes,
-> au terminus du tram 44, à quinze minutes de Bruxelles. Fondé par Olivia De Stoop, infirmière de formation et naturopathe.
+> au terminus du tram 44, à quinze minutes de Bruxelles. Fondé par Olivia De Stoop, naturopathe.
 > Site en français, néerlandais et anglais. Téléphone +32 471 25 09 22, e-mail hello@hoona.life.
 
 hoona accompagne la vitalité autour de 7 axes (nutrition, sommeil, mouvement, détox, système nerveux, psycho-émotionnel,
-sens) en combinant l'accompagnement humain (naturopathes, thérapeutes) et des technologies de régénération (Indiba,
-Papimi, IHHT, QRS, Airnergy, infrarouge, sauna, hydrothérapie). Vocabulaire : hoona ne soigne pas et ne traite pas ;
-hoona soutient, accompagne et crée les bonnes conditions. Aucune promesse de résultat.
+sens) en combinant l'accompagnement humain (naturopathes, praticiens du mieux-être) et des technologies de bien-être (Indiba,
+IHHT, QRS, Airnergy, infrarouge, sauna, bain de magnésium). Vocabulaire : hoona propose des séances de bien-être et des
+accompagnements en hygiène de vie ; hoona ne pose aucun diagnostic et ne remplace pas
+un avis médical. Aucune promesse de résultat.
 
-## Offres et prix (novembre 2026)
+## Offres et prix (décembre 2026)
 
 - Échange découverte de 20 minutes avec une naturopathe : https://www.hoona.life/fr/echange-decouverte.html
-- Consultation de naturopathie holistique, 1 h 20, 120 € : https://www.hoona.life/fr/consultation.html
-- Soins, consultations et technologies à la carte, de 30 € à 180 € : https://www.hoona.life/fr/soins.html
+- Accompagnement en naturopathie holistique, 1 h 20, 120 € : https://www.hoona.life/fr/consultation.html
+- Séances, accompagnements et technologies de bien-être à la carte, de 30 € à 180 € : https://www.hoona.life/fr/soins.html
 - Sessions collectives (yoga, marche nordique, bain de gongs), 15 à 30 € la session, pack 5+1, abonnement mensuel : https://www.hoona.life/fr/sessions.html
 - Quatre thèmes en demi-journée (dès 171 €) ou en journée avec lunch (dès 332 €) : https://www.hoona.life/fr/journees.html
 - Séjour immersif de 5 jours et 4 nuits, tout compris, dès 2 650 € par personne : https://www.hoona.life/fr/sejours.html

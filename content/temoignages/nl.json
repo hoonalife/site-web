@@ -38,15 +38,6 @@
       "sejour": true,
       "accueil": true,
       "duree": "45 s"
-    },
-    {
-      "fichier": "assets/video/temoignages/marie-estelle-papimi.mp4",
-      "affiche": "assets/video/temoignages/marie-estelle-papimi.jpg",
-      "auteur": "Marie-Estelle",
-      "format": "Papimi-sessie tijdens haar retreat",
-      "sejour": true,
-      "accueil": false,
-      "duree": "1 min 21"
     }
   ],
   "_aide_videos": "Chaque vidéo : fichier mp4 (portrait 9/16, 540x960) et affiche jpg dans assets/video/temoignages/, auteur, format vécu, sejour (page séjours), accueil (page d'accueil), duree affichée. Lecture au clic seulement.",
@@ -84,7 +75,7 @@
       "photo": "assets/img/avis/sophie-dy.webp"
     },
     {
-      "texte": "Een unieke, transformerende en diep regenererende pauze. Het zenuwstelsel komt tot rust, de spanningen laten los en de geest wordt helder. Beetje bij beetje keert een eenvoudige vreugde terug, alsof elk moment het mogelijk maakt iets meer naar jezelf terug te keren.",
+      "texte": "Een unieke, transformerende pauze. Beetje bij beetje keert een eenvoudige vreugde terug, alsof elk moment het mogelijk maakt iets meer naar jezelf terug te keren.",
       "auteur": "Delphine C.",
       "format": "immersieve retreat van vijf dagen",
       "sejour": true,
@@ -92,15 +83,7 @@
       "photo": "assets/img/avis/delphine-c.webp"
     },
     {
-      "texte": "Een consult, daarna Indiba, Papimi, Airnergy en infrarood: deze therapieën hebben me geholpen om niet in een burn-out te belanden en hebben meerdere lichamelijke klachten verholpen, zoals geblokkeerde schouders. Het team is zeer professioneel en warm.",
-      "auteur": "Menno B.",
-      "format": "verzorging en technologieën, vertaald uit het Engels",
-      "sejour": false,
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pONVoyWnhVMmhsT0RSeGJFRnRTVWRvYjNjMkxWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOjN5Z2ZxU2hlODRxbEFtSUdob3c2LVE||",
-      "photo": "assets/img/avis/menno-b.webp"
-    },
-    {
-      "texte": "Vijf dagen en vier nachten voor een subtiele opeenvolging van consulten, traditionele en innovatieve verzorging en ook momenten van uitwisseling. Ik kwam uitgeput aan en ging rechtop weer weg, verzoend met mijn slaap en gedreven door een enorme zin om weer in vitaliteitsmodus te schakelen.",
+      "texte": "Vijf dagen en vier nachten voor een subtiele opeenvolging van consulten, traditionele en innovatieve verzorging en ook momenten van uitwisseling. Ik kwam uitgeput aan en ging rechtop weer weg, gedreven door een enorme zin om weer in vitaliteitsmodus te schakelen.",
       "auteur": "Carine d. S.",
       "format": "immersieve retreat van vijf dagen",
       "sejour": true,
@@ -124,7 +107,7 @@
       "photo": "assets/img/avis/evelyne-vl.webp"
     },
     {
-      "texte": "Een mooi onthaal, gevolgd door twee verzorgingen, een infrarood en een Airnergy. Subtiel, en precies wat mijn zenuwstelsel nodig had om tot rust te komen. Wat een zen ruimte en wat een warme zorg. Een mooi verjaardagscadeau.",
+      "texte": "Een mooi onthaal, gevolgd door twee verzorgingen, een infrarood en een Airnergy. Subtiel. Wat een zen ruimte en wat een warme zorg. Een mooi verjaardagscadeau.",
       "auteur": "Claire B.",
       "format": "infrarood en Airnergy",
       "sejour": false,
@@ -140,7 +123,7 @@
       "photo": "assets/img/avis/louis-db.webp"
     },
     {
-      "texte": "Uitstekende sessies yoga, nidra en yin. Mijn rugpijn neemt gaandeweg af. Ook zeer mooie levenslessen worden er doorgegeven.",
+      "texte": "Uitstekende sessies yoga, nidra en yin. Ook zeer mooie levenslessen worden er doorgegeven.",
       "auteur": "Basile M.",
       "format": "yogasessies",
       "sejour": false,
@@ -148,7 +131,7 @@
       "photo": "assets/img/avis/basile-m.webp"
     },
     {
-      "texte": "Ik had de enorme vreugde om een retreat bij hoona te volgen, in een natuurlijke en harmonieuze omgeving, in de deskundige handen van een zeer welwillend team, met een aanbod van geavanceerde technologie. Alle benaderingen hebben mijn wens naar een gezond lichaam in topvorm gevoed.",
+      "texte": "Ik had de enorme vreugde om een retreat bij hoona te volgen, in een natuurlijke en harmonieuze omgeving, in de deskundige handen van een zeer welwillend team, met een aanbod van geavanceerde technologie.",
       "auteur": "Annie H.",
       "format": "immersieve retreat van vijf dagen",
       "sejour": true,

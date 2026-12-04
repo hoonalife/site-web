@@ -38,15 +38,6 @@
       "sejour": true,
       "accueil": true,
       "duree": "45 s"
-    },
-    {
-      "fichier": "assets/video/temoignages/marie-estelle-papimi.mp4",
-      "affiche": "assets/video/temoignages/marie-estelle-papimi.jpg",
-      "auteur": "Marie-Estelle",
-      "format": "soin Papimi, pendant son séjour",
-      "sejour": true,
-      "accueil": false,
-      "duree": "1 min 21"
     }
   ],
   "_aide_videos": "Chaque vidéo : fichier mp4 (portrait 9/16, 540x960) et affiche jpg dans assets/video/temoignages/, auteur, format vécu, sejour (page séjours), accueil (page d'accueil), duree affichée. Lecture au clic seulement.",
@@ -84,7 +75,7 @@
       "photo": "assets/img/avis/sophie-dy.webp"
     },
     {
-      "texte": "Une parenthèse unique, transformatrice et profondément régénérante. Le système nerveux s'apaise, les tensions se relâchent, l'esprit s'éclaircit. Peu à peu, une joie simple réapparaît, comme si chaque instant permettait de revenir un peu plus vers soi.",
+      "texte": "Une parenthèse unique, transformatrice. Peu à peu, une joie simple réapparaît, comme si chaque instant permettait de revenir un peu plus vers soi.",
       "auteur": "Delphine C.",
       "format": "séjour immersif de cinq jours",
       "sejour": true,
@@ -92,15 +83,7 @@
       "photo": "assets/img/avis/delphine-c.webp"
     },
     {
-      "texte": "Une consultation, puis Indiba, Papimi, Airnergy et infrarouge : ces thérapies m'ont aidé à ne pas glisser vers le burn-out et ont réglé plusieurs problèmes physiques, comme des épaules bloquées. L'équipe est très professionnelle et chaleureuse.",
-      "auteur": "Menno B.",
-      "format": "soins et technologies, traduit de l'anglais",
-      "sejour": false,
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pONVoyWnhVMmhsT0RSeGJFRnRTVWRvYjNjMkxWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOjN5Z2ZxU2hlODRxbEFtSUdob3c2LVE||",
-      "photo": "assets/img/avis/menno-b.webp"
-    },
-    {
-      "texte": "Cinq jours, quatre nuits pour une succession subtile de consultations, de soins traditionnels et innovants, de moments de partage aussi. Arrivée sur les rotules, je suis repartie debout, réconciliée avec mon sommeil, animée par une envie folle de repasser en mode vitalité.",
+      "texte": "Cinq jours, quatre nuits pour une succession subtile de consultations, de soins traditionnels et innovants, de moments de partage aussi. Arrivée sur les rotules, je suis repartie debout, animée par une envie folle de repasser en mode vitalité.",
       "auteur": "Carine d. S.",
       "format": "séjour immersif de cinq jours",
       "sejour": true,
@@ -124,7 +107,7 @@
       "photo": "assets/img/avis/evelyne-vl.webp"
     },
     {
-      "texte": "Un bel accueil suivi par deux soins, un infrarouge et un Airnergy. Subtil, et de quoi apaiser mon système nerveux. Quel espace zen et quelle bienveillance. Un beau cadeau d'anniversaire.",
+      "texte": "Un bel accueil suivi par deux soins, un infrarouge et un Airnergy. Subtil. Quel espace zen et quelle bienveillance. Un beau cadeau d'anniversaire.",
       "auteur": "Claire B.",
       "format": "infrarouge et Airnergy",
       "sejour": false,
@@ -140,7 +123,7 @@
       "photo": "assets/img/avis/louis-db.webp"
     },
     {
-      "texte": "Excellentes sessions de yoga, nidra, yin. Mes maux de dos s'estompent au fur et à mesure. Très belles leçons de vie véhiculées aussi.",
+      "texte": "Excellentes sessions de yoga, nidra, yin. Très belles leçons de vie véhiculées aussi.",
       "auteur": "Basile M.",
       "format": "sessions de yoga",
       "sejour": false,
@@ -148,7 +131,7 @@
       "photo": "assets/img/avis/basile-m.webp"
     },
     {
-      "texte": "J'ai eu l'immense joie de faire une retraite chez hoona, dans un cadre naturel et harmonieux, entre les mains expertes d'une équipe très bienveillante, avec l'offre d'une technologie avancée. Toutes les approches ont nourri mon souhait d'un corps sain et en pleine santé.",
+      "texte": "J'ai eu l'immense joie de faire une retraite chez hoona, dans un cadre naturel et harmonieux, entre les mains expertes d'une équipe très bienveillante, avec l'offre d'une technologie avancée.",
       "auteur": "Annie H.",
       "format": "séjour immersif de cinq jours",
       "sejour": true,

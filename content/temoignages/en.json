@@ -38,15 +38,6 @@
       "sejour": true,
       "accueil": true,
       "duree": "45 s"
-    },
-    {
-      "fichier": "assets/video/temoignages/marie-estelle-papimi.mp4",
-      "affiche": "assets/video/temoignages/marie-estelle-papimi.jpg",
-      "auteur": "Marie-Estelle",
-      "format": "Papimi session, during her stay",
-      "sejour": true,
-      "accueil": false,
-      "duree": "1 min 21"
     }
   ],
   "_aide_videos": "Chaque vidéo : fichier mp4 (portrait 9/16, 540x960) et affiche jpg dans assets/video/temoignages/, auteur, format vécu, sejour (page séjours), accueil (page d'accueil), duree affichée. Lecture au clic seulement.",
@@ -84,7 +75,7 @@
       "photo": "assets/img/avis/sophie-dy.webp"
     },
     {
-      "texte": "A unique, transformative and deeply regenerating pause. The nervous system calms down, tension releases and the mind clears. Little by little, a simple joy returns, as if every moment let you come back a little more to yourself.",
+      "texte": "A unique, transformative pause. Little by little, a simple joy returns, as if every moment let you come back a little more to yourself.",
       "auteur": "Delphine C.",
       "format": "five-day immersive retreat",
       "sejour": true,
@@ -92,15 +83,7 @@
       "photo": "assets/img/avis/delphine-c.webp"
     },
     {
-      "texte": "A consultation, then Indiba, Papimi, Airnergy and infrared: these therapies helped me not to slide into burn-out and resolved several physical problems, such as blocked shoulders. The team is very professional and warm.",
-      "auteur": "Menno B.",
-      "format": "care and technologies",
-      "sejour": false,
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pONVoyWnhVMmhsT0RSeGJFRnRTVWRvYjNjMkxWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOjN5Z2ZxU2hlODRxbEFtSUdob3c2LVE||",
-      "photo": "assets/img/avis/menno-b.webp"
-    },
-    {
-      "texte": "Five days, four nights for a subtle succession of consultations, traditional and innovative care, and moments of sharing too. I arrived exhausted and left standing tall, reconciled with my sleep, driven by a burning wish to switch back to vitality mode.",
+      "texte": "Five days, four nights for a subtle succession of consultations, traditional and innovative care, and moments of sharing too. I arrived exhausted and left standing tall, driven by a burning wish to switch back to vitality mode.",
       "auteur": "Carine d. S.",
       "format": "five-day immersive retreat",
       "sejour": true,
@@ -124,7 +107,7 @@
       "photo": "assets/img/avis/evelyne-vl.webp"
     },
     {
-      "texte": "A lovely welcome followed by two sessions, an infrared and an Airnergy. Subtle, and just what I needed to calm my nervous system. What a Zen space and what kindness. A lovely birthday gift.",
+      "texte": "A lovely welcome followed by two sessions, an infrared and an Airnergy. Subtle. What a Zen space and what kindness. A lovely birthday gift.",
       "auteur": "Claire B.",
       "format": "infrared and Airnergy",
       "sejour": false,
@@ -140,7 +123,7 @@
       "photo": "assets/img/avis/louis-db.webp"
     },
     {
-      "texte": "Excellent yoga, nidra and yin sessions. My back pain is fading little by little. Very beautiful life lessons conveyed as well.",
+      "texte": "Excellent yoga, nidra and yin sessions. Very beautiful life lessons conveyed as well.",
       "auteur": "Basile M.",
       "format": "yoga sessions",
       "sejour": false,
@@ -148,7 +131,7 @@
       "photo": "assets/img/avis/basile-m.webp"
     },
     {
-      "texte": "I had the immense joy of going on a retreat at hoona, in a natural and harmonious setting, in the expert hands of a very kind team, with advanced technology on offer. Every approach nourished my wish for a healthy body in full health.",
+      "texte": "I had the immense joy of going on a retreat at hoona, in a natural and harmonious setting, in the expert hands of a very kind team, with advanced technology on offer.",
       "auteur": "Annie H.",
       "format": "five-day immersive retreat",
       "sejour": true,

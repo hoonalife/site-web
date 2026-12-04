@@ -3,7 +3,7 @@
     {
       "slug": "mouvement",
       "nom": "Beweging",
-      "intro": "Het lichaam versterken, de mobiliteit verbeteren en vitaliteit opbouwen in de energie van een groep.",
+      "intro": "Bewegen, het lichaam versterken en vitaliteit opbouwen in de energie van een groep.",
       "image": "assets/img/sessions-mouvement.webp",
       "image_position": "center 30%",
       "image_caption": "Het park van Tervuren",
@@ -35,7 +35,7 @@
         },
         {
           "nom": "Nordic walking",
-          "description": "Nordic walking versterkt de natuurlijke armzwaai en gebruikt twee stokken om je actief vooruit te stuwen.",
+          "description": "Nordic walking is een fysieke activiteit in de buitenlucht waarbij je de natuurlijke armzwaai versterkt en twee stokken gebruikt om je actief vooruit te stuwen.",
           "horaire": [
             {
               "jour": "mar",
@@ -67,13 +67,13 @@
     {
       "slug": "voyagesonore",
       "nom": "Klankreis",
-      "intro": "De trilling van de gongs, als gongbad of na een Kundalini-kriya, voor een onderdompelende en regenererende ervaring.",
+      "intro": "De trilling van de gongs, als gongbad of na een Kundalini-kriya, voor een onderdompelende ervaring van herbronning.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_caption": "De dome",
       "sessions": [
         {
           "nom": "Gongbad",
-          "description": "Een unieke trillingservaring, gedragen door de magie en de kracht van de gongs. Een klankmassage die je terugbrengt naar het hier en nu, je lichaam en je gewaarwordingen.",
+          "description": "Een klankbad gedragen door de kracht van de gongs. Deze onderdompelende ervaring nodigt je uit om terug te keren naar het hier en nu, je lichaam en je gewaarwordingen.",
           "horaire": [
             {
               "jour": "mar",
@@ -96,7 +96,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "Een uitnodiging om terug te keren naar je lichaam en ruimte te maken voor rust: twee uur Kundalini-kriya, mantra en diepe ontspanning gedragen door de klank van de gong, afgesloten met een vrij moment van integratie.",
+          "description": "Een uitnodiging om terug te keren naar je lichaam en meer ruimte te maken voor rust. Twee uur lang laat je je begeleiden door een Kundalini-kriya, een mantra en een diepe ontspanning gedragen door de klank van de gong. De sessie sluit af met een vrij moment.",
           "horaire": [
             {
               "jour": "jeu",
@@ -152,7 +152,7 @@
         },
         {
           "nom": "Yin yoga",
-          "description": "Een zachte en diepe praktijk: houdingen worden lang aangehouden om fysieke en emotionele spanning los te laten.",
+          "description": "Yin yoga is een zachte praktijk waarbij je elke houding lang aanhoudt, op de grond en met een rustige ademhaling, voor een moment van ontspanning.",
           "horaire": [
             {
               "jour": "mer",
@@ -199,7 +199,7 @@
         },
         {
           "nom": "Yoga nidra",
-          "description": "Een diepe geleide meditatie, liggend beoefend, die een intense ontspanning tussen waken en slapen opwekt. Een verwennerij voor het zenuwstelsel.",
+          "description": "Yoga nidra is een geleide meditatie, liggend beoefend, die uitnodigt tot rust en diepe ontspanning.",
           "horaire": [
             {
               "jour": "ven",
@@ -221,7 +221,7 @@
         },
         {
           "nom": "Hormonale yoga",
-          "description": "Stimuleert op natuurlijke wijze de hormoonproductie met dynamische ademhalingstechnieken, houdingen en energiecirculatie.",
+          "description": "Hormonale yoga is een dynamische praktijk die ademhalingstechnieken, houdingen en energiebewegingen combineert.",
           "horaire": [
             {
               "jour": "mar",

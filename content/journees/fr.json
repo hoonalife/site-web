@@ -6,7 +6,7 @@
       "prestations": [
         {
           "nom": "Apaisement profond",
-          "description": "Un programme pour relâcher les tensions et régénérer le système nerveux.",
+          "description": "Un programme pour vous détendre et vous ressourcer en douceur.",
           "inclus": [
             "Réflexologie visage, pieds et voyage sonore",
             "Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit",
@@ -17,12 +17,12 @@
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Équilibre digestif",
-          "description": "Un programme pour relancer la dynamique digestive et le confort abdominal.",
+          "nom": "Alimentation et confort digestif",
+          "description": "Un programme pour explorer vos habitudes alimentaires et prendre un temps de détente.",
           "inclus": [
             "Chi Nei Tsang ou Indiba",
             "Réflexologie (1h)",
-            "Cataplasme du foie ou Papimi"
+            "Rituel de détente aux plantes et à la chaleur"
           ],
           "duree_txt": "2h30",
           "prix": 247,
@@ -41,10 +41,9 @@
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Prévention naturelle",
-          "description": "Un programme pour soutenir la détox et la vitalité, en prévention.",
+          "nom": "Vitalité au quotidien",
+          "description": "Un programme pour cultiver votre vitalité au quotidien.",
           "inclus": [
-            "Thérapie par induction ionique (Papimi)",
             "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
             "Sauna privé",
             "Bain aux sels de magnésium"
@@ -61,9 +60,9 @@
       "prestations": [
         {
           "nom": "Apaisement profond",
-          "description": "Un programme pour relâcher les tensions et régénérer le système nerveux.",
+          "description": "Un programme pour vous détendre et vous ressourcer en douceur.",
           "inclus": [
-            "Consultation de naturopathie (1h20)",
+            "Accompagnement en naturopathie (1h20)",
             "Massage spécifique (1h)",
             "Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit",
             "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
@@ -71,23 +70,22 @@
             "Bain aux sels de magnésium",
             "Lunch"
           ],
-          "duree_txt": "5h15 de soins + lunch",
+          "duree_txt": "5h15 de séances + lunch",
           "prix": 368,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Équilibre digestif",
-          "description": "Un programme pour relancer la dynamique digestive et le confort abdominal.",
+          "nom": "Alimentation et confort digestif",
+          "description": "Un programme pour explorer vos habitudes alimentaires et prendre un temps de détente.",
           "inclus": [
-            "Consultation de naturopathie (1h20)",
+            "Accompagnement en naturopathie (1h20)",
             "Indiba du ventre",
             "Chi Nei Tsang ou réflexologie",
-            "Thérapie par induction ionique (Papimi)",
-            "Cataplasme du foie",
+            "Rituel de détente aux plantes et à la chaleur",
             "Exposition à la lumière infrarouge",
             "Lunch"
           ],
-          "duree_txt": "5h de soins + lunch",
+          "duree_txt": "5h de séances + lunch",
           "prix": 431,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
@@ -102,16 +100,15 @@
             "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
             "Lunch"
           ],
-          "duree_txt": "4h45 de soins + lunch",
+          "duree_txt": "4h45 de séances + lunch",
           "prix": 332,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Prévention naturelle",
-          "description": "Un programme pour soutenir la détox et la vitalité, en prévention.",
+          "nom": "Vitalité au quotidien",
+          "description": "Un programme pour cultiver votre vitalité au quotidien.",
           "inclus": [
-            "Consultation de naturopathie (1h20)",
-            "Thérapie par induction ionique (Papimi)",
+            "Accompagnement en naturopathie (1h20)",
             "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
             "Sauna privé",
             "Bain de pieds aux sels de magnésium",
@@ -119,7 +116,7 @@
             "Massage (1h)",
             "Lunch"
           ],
-          "duree_txt": "5h de soins + lunch",
+          "duree_txt": "5h de séances + lunch",
           "prix": 422,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         }

@@ -1,6 +1,6 @@
 ---
-title: Langer uitademen, de kortste weg naar rust
-description: Een uitademing die langer duurt dan de inademing stuurt het zenuwstelsel een signaal van veiligheid. Geen materiaal, geen bijzondere plek. Vijf rondes volstaan om het verschil te voelen.
+title: Langer uitademen, een eenvoudige weg naar rust
+description: Een uitademing die langer duurt dan de inademing kan het zenuwstelsel een signaal van veiligheid sturen. Geen materiaal, geen bijzondere plek. Je kunt meteen vijf rondes proberen.
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp
@@ -9,14 +9,14 @@ image_caption: De dome · hoona
 author: Het hoona-team
 cta_label: De yogasessies bekijken
 cta_url: sessions.html#yoga
-cta_text: Deze lange uitademing oefen je ook in groep, tijdens de yogasessies in de dome. Je eerste sessie krijg je cadeau met de code ENSEMBLE. Wil je verder gaan, dan geeft de halve dag Diepe ontspanning je zenuwstelsel echt de tijd om te herstellen.
+cta_text: Deze lange uitademing oefen je ook in groep, tijdens de yogasessies in de dome. Je eerste sessie krijg je cadeau met de code ENSEMBLE. Wil je verder gaan, dan biedt de halve dag Diepe ontspanning je een echt moment van herbronning.
 cta2_label: De halve dag ontdekken
 cta2_url: journees.html#demi-diepe-ontspanning
 ---
 
-Langer uitademen is een van de eenvoudigste manieren om je lichaam te vertellen dat het veilig is. Wanneer de adem die naar buiten gaat langer duurt dan de adem die binnenkomt, krijgt het zenuwstelsel een kalmerend signaal. Geen materiaal, geen bijzondere plek: een stoel, een bank of je bed volstaan.
+Langer uitademen kan een van de eenvoudigste manieren zijn om je lichaam te vertellen dat het veilig is. Wanneer de adem die naar buiten gaat langer duurt dan de adem die binnenkomt, kan het zenuwstelsel een kalmerend signaal krijgen. Geen materiaal, geen bijzondere plek: een stoel, een bank of je bed volstaan.
 
-## Waarom het werkt
+## Waarom het kan helpen
 
 Ons autonome zenuwstelsel heeft twee grote standen. De actiestand, die het hart versnelt en energie vrijmaakt om het hoofd te bieden. En de herstelstand, die verteert, herstelt en de druk laat zakken. Beide zijn nuttig. Wat uitput, is vastzitten in de eerste: volle dagen, meldingen, lijstjes die aan het einde van het jaar alsmaar langer worden.
 
@@ -42,6 +42,6 @@ In deze tijd van het jaar stapelen de rollen die we tegelijk opnemen zich op. Ee
 
 ## Stress leeft niet alleen in het hoofd
 
-Hij toont zich vaak eerst elders: kortere nachten, een gevoeligere spijsvertering, energie die in de namiddag wegzakt. Dat zijn signalen om naar te luisteren, geen redenen tot ongerustheid. Bij hoona is het zenuwstelsel een van de 7 vitaliteitsassen, en een van de meest overkoepelende: wanneer het tot rust komt, volgen slaap, spijsvertering en humeur.
+Hij toont zich vaak eerst elders: kortere nachten, een gevoeligere spijsvertering, energie die in de namiddag wegzakt. Dat zijn signalen om naar te luisteren, geen redenen tot ongerustheid. Bij hoona is het zenuwstelsel een van de 7 vitaliteitsassen, en een van de meest overkoepelende: wanneer het tot rust komt, kunnen slaap, spijsvertering en humeur dat voelen.
 
-De adem is de goedkoopste ingang. De yogasessies in de dome, de gongbaden of een QRS-sessie zijn er andere, voor de dagen waarop je liever begeleid wordt.
+De adem is de goedkoopste ingang. De yogasessies in de dome en de gongbaden zijn er andere, voor de dagen waarop je liever begeleid wordt.

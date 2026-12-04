@@ -37,3 +37,13 @@
   from = "/fr/chemin-prevenir.html"
   to = "/fr/parcours-prevenir"
   status = 301
+
+# Fiche Papimi suspendue (V9, 4 déc. 2026)
+[[redirects]]
+  from = "/fr/papimi"
+  to = "/fr/soins"
+  status = 301
+[[redirects]]
+  from = "/fr/papimi.html"
+  to = "/fr/soins"
+  status = 301

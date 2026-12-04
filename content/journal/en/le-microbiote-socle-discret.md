@@ -7,14 +7,14 @@ image: assets/img/chemin-digestif.webp
 image_alt: A bowl of noodles with vegetables and fresh herbs, served at hoona
 image_caption: The guesthouse kitchen · hoona
 author: The hoona team
-cta_label: Book a consultation
+cta_label: Book a session
 cta_url: consultation.html
-cta_text: Does your digestion feel heavy, or does your energy change from one day to the next? The naturopathy consultation reviews your plate and your habits with you. The Digestive balance day takes this further with care that revives your digestive rhythm.
-cta2_label: See the Digestive balance day
-cta2_url: journees.html#journee-digestive-balance
+cta_text: To go further, the Nutrition and digestive comfort day explores these habits with you.
+cta2_label: See the Nutrition and digestive comfort day
+cta2_url: journees.html#journee-nutrition-and-digestive-comfort
 ---
 
-Billions of bacteria live in our gut. They digest what we cannot digest ourselves, make vitamins, train our natural defences and talk to the brain all day long. At hoona, nutrition is the first of the 7 vitality axes, and the microbiome is its foundation: when it is doing well, energy, mood and immunity follow. When it suffers, you feel it in the belly first, then everywhere else.
+Billions of bacteria live in our gut. They digest what we cannot digest ourselves, make vitamins and talk to the brain all day long. At hoona, nutrition is the first of the 7 vitality axes, and the microbiome is its foundation: when it is doing well, energy and mood follow. When it suffers, you feel it in the belly first, then everywhere else.
 
 Good news: it feeds on simple gestures, long before supplements.
 

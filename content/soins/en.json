@@ -2,14 +2,14 @@
   "categories": [
     {
       "slug": "consultations",
-      "nom": "Consultations",
-      "intro": "Personalised support from our experts to sustain or restore your vitality, and keep it up on your own.",
+      "nom": "Individual guidance",
+      "intro": "Personalised guidance from our naturopaths to cultivate your vitality in everyday life, and keep it up on your own.",
       "image": "assets/img/consultation.webp",
-      "image_caption": "A consultation",
+      "image_caption": "A session",
       "prestations": [
         {
-          "nom": "Holistic naturopathy consultation",
-          "description": "An overall view of your vitality: your body-mind-spirit balance and how to support your metabolism.",
+          "nom": "Holistic naturopathy guidance",
+          "description": "An overview of your lifestyle habits: together we explore the balance between body, mind and spirit.",
           "duree": 80,
           "prix": 120,
           "axes": [
@@ -24,8 +24,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/76141800"
         },
         {
-          "nom": "Follow-up consultation",
-          "description": "With the same therapist, to anchor, adjust and go further.",
+          "nom": "Follow-up session",
+          "description": "With the same practitioner, to anchor, adjust and build on what you have started.",
           "duree": 50,
           "prix": 75,
           "apres_consultation": true,
@@ -41,8 +41,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520sp%25C3%25A9cifiques/appointment/79448166"
         },
         {
-          "nom": "Targeted naturopathy consultation",
-          "description": "A short time with your naturopath for one specific point, after a first consultation.",
+          "nom": "Targeted naturopathy guidance",
+          "description": "A short time with your naturopath to look at one specific topic, after a first guidance session.",
           "duree": 30,
           "prix": 45,
           "apres_consultation": true,
@@ -61,54 +61,20 @@
     },
     {
       "slug": "technologies",
-      "nom": "Regeneration technologies",
-      "intro": "Innovative tools to support the body's natural metabolism, regeneration and elimination.",
+      "nom": "Well-being technologies",
+      "intro": "Innovative tools for moments of relaxation, comfort and recharging.",
       "image": "assets/img/soin-indiba.webp",
       "image_position": "center 70%",
-      "image_caption": "The care & technology space",
+      "image_caption": "The well-being & technology space",
       "prestations": [
         {
-          "nom": "Ion induction therapy (Papimi) - 1st session",
-          "description": "Electromagnetic pulses to support regeneration and revitalise the body.",
-          "duree": 50,
-          "prix": 60,
-          "apres_consultation": true,
-          "axes": [
-            "detox",
-            "systeme-nerveux"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/79690218",
-          "alias": [
-            "Papimi",
-            "Papimi, ion induction, 1st session"
-          ]
-        },
-        {
-          "nom": "Ion induction therapy (Papimi) - from the 2nd session",
-          "description": null,
-          "duree": 30,
-          "prix": 60,
-          "apres_consultation": true,
-          "axes": [
-            "detox",
-            "systeme-nerveux"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/86482176",
-          "pack": 300,
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2154526",
-          "alias": [
-            "Papimi",
-            "Papimi, ion induction, further sessions"
-          ]
-        },
-        {
-          "nom": "Cellular regeneration by radiofrequency - Indiba",
+          "nom": "Radiofrequency session - Indiba",
           "alias": [
             "Indiba, radiofrequency",
             "Indiba",
             "radiofrequency"
           ],
-          "description": "A 448 kHz radiofrequency to support natural regeneration and cellular energy.",
+          "description": "You enjoy a 448 kHz radiofrequency for a moment of relaxation and comfort.",
           "duree": 45,
           "prix": 100,
           "apres_consultation": true,
@@ -129,7 +95,7 @@
             "Mitovit",
             "hypoxia"
           ],
-          "description": "Alternating oxygen-poor and oxygen-rich air, like altitude training.",
+          "description": "You breathe air that alternates between low and high oxygen levels, like altitude training.",
           "duree": 50,
           "prix": 60,
           "apres_consultation": true,
@@ -149,7 +115,7 @@
             "QRS",
             "Airnergy"
           ],
-          "description": "A gentle magnetic field boosts circulation, then you breathe air enriched with active oxygen.",
+          "description": "You lie down for a gentle electromagnetic stimulation, then continue with a breathing session using the Airnergy device.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -167,7 +133,7 @@
             "Infrared light",
             "infrared"
           ],
-          "description": "Gentle warmth to support regeneration and recharge your energy.",
+          "description": "You enjoy gentle warmth for a moment of recharging and relaxation.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -182,7 +148,7 @@
         },
         {
           "nom": "Private sauna",
-          "description": "An infrared sauna to support detox, ease tension and help circulation.",
+          "description": "You enjoy a private infrared sauna for a moment of warmth and relaxation.",
           "duree": 60,
           "prix": 40,
           "apres_consultation": true,
@@ -196,7 +162,7 @@
         },
         {
           "nom": "Magnesium salt bath",
-          "description": "To relax, rehydrate and remineralise.",
+          "description": "A warm magnesium salt bath to take your time and relax.",
           "duree": 30,
           "prix": 30,
           "apres_consultation": true,
@@ -209,7 +175,7 @@
         },
         {
           "nom": "Magnesium salt foot bath",
-          "description": "Recovery and deep relaxation.",
+          "description": "A warm magnesium salt foot bath for a moment of relaxation.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -223,8 +189,8 @@
           "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2075700"
         },
         {
-          "nom": "Liver compress",
-          "description": "Fresh herbs and a hot-water bottle to accompany detox and ease tiredness.",
+          "nom": "Relaxation ritual with herbs and warmth",
+          "description": "Lying down in calm, you enjoy a relaxation ritual with fresh herbs and a hot-water bottle.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -233,32 +199,20 @@
             "detox"
           ],
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76440638"
-        },
-        {
-          "nom": "Colon hydrotherapy",
-          "description": "A gentle cleanse of the colon to support elimination and digestive comfort.<br><br>This treatment is carried out only on medical prescription. Contact us by phone or email to schedule your session (please bring your prescription on the day of your visit).",
-          "duree": 90,
-          "prix": 120,
-          "axes": [
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ],
-          "url": "mailto:hello@hoona.life?subject=Colon%20hydrotherapy%20%E2%80%93%20appointment%20request&body=First%20name%3A%0D%0ALast%20name%3A%0D%0APhone%20number%3A%0D%0A%0D%0AYour%20message%3A%0D%0A%0D%0A"
         }
       ]
     },
     {
       "slug": "massages",
-      "nom": "Massages and energy work",
-      "intro": "Manual therapies to release tension, boost circulation and soothe the nervous system.",
+      "nom": "Massages and relaxation experiences",
+      "intro": "Well-being massages and relaxation experiences to take time for yourself and unwind.",
       "image": "assets/img/soin-massage.webp",
       "image_position": "center 50%",
-      "image_caption": "The care space",
+      "image_caption": "The well-being space",
       "prestations": [
         {
           "nom": "Full body massage",
-          "description": "Deep and enveloping, it alternates rhythms and intensities to release muscular and nervous tension.",
+          "description": "A deep, enveloping massage that alternates rhythms and intensities for a moment of relaxation.",
           "duree": 90,
           "prix": 150,
           "axes": [
@@ -276,7 +230,7 @@
             "Full body massage for two",
             "duo massage"
           ],
-          "description": "The same massage, shared by two. On request.",
+          "description": "The same massage, shared by two, on request.",
           "duree": 90,
           "prix": 250,
           "axes": [
@@ -289,7 +243,7 @@
         },
         {
           "nom": "Back massage",
-          "description": "A focused session to release tension throughout the back.",
+          "description": "A well-being massage focused on the whole back, for a moment of relaxation.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -300,12 +254,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Massages/appointment/79868394"
         },
         {
-          "nom": "Circulatory leg massage",
-          "alias": [
-            "Lymphatic drainage of the legs",
-            "lymphatic drainage"
-          ],
-          "description": "To lighten heavy legs and boost circulation.",
+          "nom": "Leg massage",
+          "description": "A leg massage that brings a feeling of lightness and encourages relaxation.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -317,7 +267,7 @@
         },
         {
           "nom": "Face and scalp massage",
-          "description": "Face, scalp and décolleté: drains, relaxes and tones.",
+          "description": "A massage of the face, scalp and décolleté to encourage relaxation.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -335,7 +285,7 @@
             "Face, feet and sound journey",
             "reflexology"
           ],
-          "description": "A three-part session to quiet the mind and bring the nervous system into harmony.",
+          "description": "A three-part session that invites calm and relaxation.",
           "duree": 90,
           "prix": 150,
           "axes": [
@@ -349,7 +299,7 @@
         },
         {
           "nom": "Tuina massage",
-          "description": "Chinese massage: kneading, rolling and stretching for mobility and circulation.",
+          "description": "A Chinese massage combining kneading, rolling and stretching for a moment of relaxation.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -367,7 +317,7 @@
             "Chi Nei Tsang, abdominal massage",
             "Chi Nei Tsang"
           ],
-          "description": "An abdominal massage for digestion and for physical and emotional tension.",
+          "description": "A gentle abdominal massage to take time for yourself and unwind.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -385,7 +335,7 @@
             "Dien Chan, Vietnamese massage",
             "Dien Chan"
           ],
-          "description": "Multi-reflexology of the face and body for relaxation and circulation.",
+          "description": "A multi-reflexology of the face and body for a moment of relaxation.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -398,7 +348,7 @@
         },
         {
           "nom": "Face and foot reflexology with sound journey, in-depth ritual",
-          "description": "A deep, enveloping session to quiet the mind, let energy flow and bring the nervous system into harmony.",
+          "description": "A deep, enveloping session that invites calm and relaxation.",
           "duree": 120,
           "prix": 180,
           "axes": [

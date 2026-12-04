@@ -1,6 +1,6 @@
 ---
 title: Walking with poles in the Sonian Forest
-description: Nordic walking works up to 90 % of the muscles without loading the knees, and the forest lowers cortisol. What it brings, how to start, how long to walk.
+description: Nordic walking sets the whole body in motion and the forest offers a soothing setting. What it can bring, how to start, how long to walk.
 date: 2026-10-12
 axes: [mouvement, systeme-nerveux]
 image: assets/img/chemin-prevenir.webp
@@ -16,15 +16,15 @@ cta2_url: bon-cadeau.html
 
 Movement is one of the 7 hoona vitality axes, and the simplest one to set in motion. No gym, no membership: a pair of poles, good shoes and a path. In Tervuren, the path starts at the door of the centre and enters the Sonian Forest.
 
-## What Nordic walking does for the body
+## What Nordic walking can bring to the body
 
-Done well, it engages 80 to 90 % of the muscle mass. Energy expenditure is 30 to 40 % higher than ordinary walking, with a release of endorphins but without the rise in cortisol that often comes with jogging. The poles spread the body's weight over four points instead of two: ankles and knees are spared.
+Done well, it gets the muscles of the upper and lower body working together. The poles ask for extra effort compared with ordinary walking and spread the body's weight over four points instead of two, which can ease the load on ankles and knees a little.
 
-With the technique, the deep muscles of the back grow stronger. The twisting movements massage the organs of the belly and give them more room. Opening the rib cage improves breathing; the dynamic stretches along the whole muscular chain support lymphatic drainage.
+With the technique, Nordic walking can help strengthen the back and mobilise the shoulders. The wide arm movement opens the rib cage and can help you breathe more deeply.
 
-## What the forest does for the nervous system
+## What the forest can bring
 
-Walking under the trees is not just about scenery. The calm their presence brings can be measured: the heart rate slows, cortisol, adrenaline and blood pressure drop, the nervous system finds its balance. Daylight sets the internal clock and supports vitamin D. And since it is hard to walk with poles while your mind is elsewhere, the practice brings you back into the body, the posture, the breath.
+Walking under the trees is not just about scenery. According to some studies on forest bathing, time in the forest can go with a lower heart rate and less perceived stress. Daylight also helps set the internal clock. And since it is hard to walk with poles while your mind is elsewhere, the practice brings you back into the body, the posture, the breath.
 
 ## Getting started
 
@@ -39,7 +39,7 @@ The movement is quickly learnt. After a few accompanied sessions you become inde
 
 - Beginner: 20 to 30 minutes.
 - Intermediate: 30 to 60 minutes.
-- Optimal well-being: 45 minutes to 1 hour, up to 1h30 depending on energy and habit.
+- To go further: 1 h to 1 h 30, depending on energy and habit.
 
 Recovery counts as much as the session. After the walk: drink, stretch gently, walk slowly to come back down, eat light and nourishing food, listen to what the body says. And do not go flat out every day.
 
@@ -47,4 +47,4 @@ Recovery counts as much as the session. After the walk: drink, stretch gently, w
 
 Between two outings, a daily walk even a short one, a few posture exercises, gentle strengthening of the legs, back and arms, a little mobility for the shoulders and hips. Nothing heroic. The body likes regularity far more than feats.
 
-At hoona, Nordic walking takes place in a small group on Tuesday mornings and Thursday lunchtimes, leaving from the centre, or in an individual session to learn the technique at your own pace. It suits almost everyone, at any age; only osteoarthritis of the hands and an acute flare of arthritis ask you to wait.
+At hoona, Nordic walking takes place in a small group on Tuesday mornings and Thursday lunchtimes, leaving from the centre, or in an individual session to learn the technique at your own pace. It is accessible to many people, at any age; if in doubt or if you have a health condition, ask your doctor first.

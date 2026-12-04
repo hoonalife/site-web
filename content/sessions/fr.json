@@ -3,7 +3,7 @@
     {
       "slug": "mouvement",
       "nom": "Mouvement",
-      "intro": "Renforcer le corps, améliorer la mobilité et cultiver la vitalité dans une énergie de groupe.",
+      "intro": "Bouger, renforcer le corps et cultiver la vitalité dans une énergie de groupe.",
       "image": "assets/img/sessions-mouvement.webp",
       "image_position": "center 30%",
       "image_caption": "Le parc de Tervuren",
@@ -35,7 +35,7 @@
         },
         {
           "nom": "Marche nordique",
-          "description": "La marche nordique consiste à amplifier le balancement naturel des bras et à utiliser deux bâtons pour se propulser activement vers l'avant.",
+          "description": "La marche nordique est une activité physique en plein air : elle consiste à amplifier le balancement naturel des bras et à utiliser deux bâtons pour avancer activement.",
           "horaire": [
             {
               "jour": "mar",
@@ -67,13 +67,13 @@
     {
       "slug": "voyagesonore",
       "nom": "Voyage sonore",
-      "intro": "La vibration des gongs, en bain de gongs ou précédée d'un kriya de Kundalini yoga, pour une expérience immersive et régénératrice.",
+      "intro": "La vibration des gongs, en bain de gongs ou précédée d'un kriya de Kundalini yoga, pour une expérience immersive de ressourcement.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_caption": "Le dôme",
       "sessions": [
         {
           "nom": "Bain de gongs",
-          "description": "Un soin vibratoire porté par la puissance des gongs. Une expérience immersive qui vous reconnecte à l'instant présent, à votre corps et à vos sensations, comme un massage sonore.",
+          "description": "Un bain sonore porté par la puissance des gongs. Cette expérience immersive vous invite à revenir à l'instant présent, à votre corps et à vos sensations.",
           "horaire": [
             {
               "jour": "mar",
@@ -102,7 +102,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "Une invitation à revenir à votre corps, à libérer ce qui est prêt à l'être et à faire plus de place au calme. Pendant deux heures, laissez-vous guider à travers un kriya de Kundalini yoga, un mantra et une relaxation profonde portée par le son du gong. Un moment pour respirer, lâcher prise et revenir à vous-même. La séance se clôture par un temps d'intégration libre, où vous êtes le/la bienvenu·e pour rester, échanger et tirer une carte.",
+          "description": "Une invitation à revenir à votre corps et à faire plus de place au calme. Pendant deux heures, laissez-vous guider à travers un kriya de Kundalini yoga, un mantra et une relaxation profonde portée par le son du gong. Un moment pour respirer, lâcher prise et revenir à vous-même. La séance se clôture par un temps libre, où vous êtes le/la bienvenu·e pour rester, échanger et tirer une carte.",
           "horaire": [
             {
               "jour": "jeu",
@@ -158,7 +158,7 @@
         },
         {
           "nom": "Yin Yoga",
-          "description": "Le yoga Yin est une pratique douce et profonde qui invite à la détente en maintenant les postures longtemps pour relâcher les tensions physiques et émotionnelles.",
+          "description": "Le yoga Yin est une pratique douce qui consiste à tenir chaque posture longtemps, au sol, en respirant calmement, pour un moment de détente.",
           "horaire": [
             {
               "jour": "mer",
@@ -205,7 +205,7 @@
         },
         {
           "nom": "Yoga Nidra",
-          "description": "Le yoga Nidra est une méditation guidée profonde, pratiquée allongé, qui induit un état de relaxation intense entre veille et sommeil. Caviar pour le système nerveux.",
+          "description": "Le yoga Nidra est une méditation guidée, pratiquée allongé·e, qui invite à un temps de repos et de relaxation profonde.",
           "horaire": [
             {
               "jour": "ven",
@@ -227,7 +227,7 @@
         },
         {
           "nom": "Yoga hormonal",
-          "description": "Le yoga hormonal stimule naturellement la production hormonale grâce à des techniques dynamiques de respiration, postures et circulation d'énergie.",
+          "description": "Le yoga hormonal est une pratique dynamique qui associe techniques de respiration, postures et mouvements d'énergie.",
           "horaire": [
             {
               "jour": "mar",

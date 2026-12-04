@@ -6,7 +6,7 @@
       "prestations": [
         {
           "nom": "Deep calm",
-          "description": "A programme to release tension and regenerate the nervous system.",
+          "description": "A programme to unwind gently and recharge.",
           "inclus": [
             "Face and foot reflexology with sound journey",
             "Intermittent Hypoxia-Hyperoxia (IHHT) session - Mitovit",
@@ -17,12 +17,12 @@
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Digestive balance",
-          "description": "A programme to get digestion moving again and bring back abdominal comfort.",
+          "nom": "Nutrition and digestive comfort",
+          "description": "A programme to explore your eating habits and take a moment to relax.",
           "inclus": [
             "Chi Nei Tsang or Indiba",
             "Reflexology (1 hr)",
-            "Liver compress or Papimi"
+            "Relaxation ritual with herbs and warmth"
           ],
           "duree_txt": "2 hr 30",
           "prix": 247,
@@ -41,10 +41,9 @@
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Natural prevention",
-          "description": "A programme to support detox and vitality, as prevention.",
+          "nom": "Everyday vitality",
+          "description": "A programme to cultivate your vitality in everyday life.",
           "inclus": [
-            "Ion induction therapy (Papimi)",
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
             "Private sauna",
             "Magnesium salt bath"
@@ -61,9 +60,9 @@
       "prestations": [
         {
           "nom": "Deep calm",
-          "description": "A programme to release tension and regenerate the nervous system.",
+          "description": "A programme to unwind gently and recharge.",
           "inclus": [
-            "Naturopathy consultation (80 min)",
+            "Naturopathy guidance (80 min)",
             "Targeted massage (1 hr)",
             "Intermittent Hypoxia-Hyperoxia (IHHT) session - Mitovit",
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
@@ -71,23 +70,22 @@
             "Magnesium salt bath",
             "Lunch"
           ],
-          "duree_txt": "5 hr 15 of care + lunch",
+          "duree_txt": "5 hr 15 of well-being sessions + lunch",
           "prix": 368,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Digestive balance",
-          "description": "A programme to get digestion moving again and bring back abdominal comfort.",
+          "nom": "Nutrition and digestive comfort",
+          "description": "A programme to explore your eating habits and take a moment to relax.",
           "inclus": [
-            "Naturopathy consultation (80 min)",
+            "Naturopathy guidance (80 min)",
             "Indiba on the abdomen",
             "Chi Nei Tsang or reflexology",
-            "Ion induction therapy (Papimi)",
-            "Liver compress",
+            "Relaxation ritual with herbs and warmth",
             "Infrared light exposure",
             "Lunch"
           ],
-          "duree_txt": "5 hr of care + lunch",
+          "duree_txt": "5 hr of well-being sessions + lunch",
           "prix": 431,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
@@ -102,16 +100,15 @@
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
             "Lunch"
           ],
-          "duree_txt": "4 hr 45 of care + lunch",
+          "duree_txt": "4 hr 45 of well-being sessions + lunch",
           "prix": 332,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Natural prevention",
-          "description": "A programme to support detox and vitality, as prevention.",
+          "nom": "Everyday vitality",
+          "description": "A programme to cultivate your vitality in everyday life.",
           "inclus": [
-            "Naturopathy consultation (80 min)",
-            "Ion induction therapy (Papimi)",
+            "Naturopathy guidance (80 min)",
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
             "Private sauna",
             "Magnesium salt foot bath",
@@ -119,7 +116,7 @@
             "Massage (1 hr)",
             "Lunch"
           ],
-          "duree_txt": "5 hr of care + lunch",
+          "duree_txt": "5 hr of well-being sessions + lunch",
           "prix": 422,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         }

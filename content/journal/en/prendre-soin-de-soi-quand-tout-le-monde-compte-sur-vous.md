@@ -9,8 +9,8 @@ image_caption: The Sonian Forest · hoona
 author: The hoona team
 cta_label: Discover the retreats
 cta_url: sejours.html
-cta_text: Do you often put yourself after everyone else? The immersive retreat gives you five days just for you, to find your vital energy again, away from everything that pulls at you. If you would rather go step by step, the naturopathy consultation first takes stock of your seven axes of vitality.
-cta2_label: Book my consultation
+cta_text: Do you often put yourself after everyone else? The immersive retreat gives you five days just for you, to find your vital energy again, away from everything that pulls at you. If you would rather go step by step, naturopathy guidance first takes stock of your seven axes of vitality.
+cta2_label: Book my session
 cta2_url: consultation.html
 ---
 
@@ -33,12 +33,12 @@ We suggest another reading. Taking care of yourself is not a bracket stolen from
 
 ## Three gestures to begin with
 
-- **An appointment with yourself, in the diary.** Not "when I have time": a date, a time, like for anyone else. A walk in the forest, a session at the dome, a consultation. What is written down exists.
+- **An appointment with yourself, in the diary.** Not "when I have time": a date, a time, like for anyone else. A walk in the forest, a session at the dome, an individual session. What is written down exists.
 - **One question to ask yourself every evening.** What did my body need today, and did I give it? Not to judge yourself. To listen to the whispers before they become shouts.
 - **One thing someone else can do.** Just one, this week. Delegating is not abandoning: it is making room.
 
 ## And when the fatigue has settled in
 
-When the basics are no longer enough, we look with you at what wears you down first: sleep, mental load, digestion, deficiencies. That is the work of the holistic naturopathy consultation, and it is also the point of the immersive retreat: five days where, for once, someone takes care of you. There is nothing to organise. You leave with renewed energy and a few simple landmarks, and we stay around afterwards, because change needs room to last.
+When the basics are no longer enough, you can take stock of your lifestyle habits: sleep, mental load, nutrition. The immersive retreat is one opportunity for it: five days where, for once, someone takes care of you. There is nothing to organise. You leave with a few simple landmarks and perhaps a new momentum. We stay around afterwards, because change needs room to last.
 
 Taking care of yourself is how you keep taking care of others. In that order.

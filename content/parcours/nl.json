@@ -1,21 +1,21 @@
 {
-  "intro": "Vier trajecten om je vitaliteit te ondersteunen. Elk traject begint met een eenvoudige eerste stap en wordt daarna samen met jou samengesteld.",
+  "intro": "Vier trajecten om je vitaliteit te koesteren. Elk traject begint met een eenvoudige eerste stap en wordt daarna samen met jou samengesteld.",
   "parcours": [
     {
       "slug": "epuisement",
       "num": "01",
-      "nom": "Uit de uitputting komen",
-      "titre": "Uit de uitputting en je zenuwstelsel tot rust brengen",
-      "chapeau": "De vermoeidheid nestelt zich, je slaap herstelt niet meer en je hoofd stopt niet meer. Je blijft alles draaiende houden en je begint jezelf onderweg kwijt te raken.",
+      "nom": "Energie en herstel",
+      "titre": "Vertragen en je energie terugvinden",
+      "chapeau": "Een druk dagelijks leven met veel prikkels en verplichtingen: wat als je de tijd nam om te vertragen? Je houdt alles draaiende en je hebt zin om je elan terug te vinden.",
       "image": "assets/img/chemin-nerveux.webp",
       "image_alt": "Een deelneemster ademt met gesloten ogen onder het houten dak van de dome",
       "image_caption": "De dome · hoona",
       "signaux": [
-        "Je slaapt wel, maar wordt al moe wakker.",
-        "De gedachten blijven 's avonds draaien en stoppen niet meer.",
-        "Je geduld raakt op en je reageert sneller dan vroeger.",
-        "Luisteren naar anderen, ook naar wie je graag ziet, kost je moeite.",
-        "Je houdt het huishouden, je werk en je gezin draaiende en je vraagt je af hoe lang nog."
+        "Je dagen zijn druk en je hebt weinig momenten voor jezelf.",
+        "'s Avonds heb je moeite om de dag los te laten.",
+        "Je neemt overdag weinig pauzes en je eet vaak snel tussendoor.",
+        "Je zou meer ruimte willen maken voor momenten van rust.",
+        "Je houdt het huishouden, je werk en je gezin draaiende en je hebt zin om even te vertragen."
       ],
       "axes": [
         "systeme-nerveux",
@@ -25,16 +25,16 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Een naturopathie-consultatie",
-          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en te ontdekken wat je het eerst uitput, zoals slaap, mentale belasting, spijsvertering of tekorten.",
-          "label": "De consultatie boeken",
+          "titre": "Een naturopathie-begeleiding",
+          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en je leefgewoonten te verkennen: ritme, mentale belasting, voeding en momenten van rust.",
+          "label": "De begeleiding boeken",
           "url": "consultation.html",
           "prix": "120 €"
         },
         {
           "phase": "experimenter",
           "titre": "De halve dag « Diepe ontspanning »",
-          "texte": "In 2u50 volg je een reflexologie van gezicht en voeten met klankreis, een IHHT-sessie met Mitovit en daarna QRS en Airnergy, zodat je zenuwstelsel tot rust kan komen.",
+          "texte": "In 2u50 volg je een reflexologie van gezicht en voeten met klankreis, een IHHT-sessie met Mitovit en daarna een moment QRS en Airnergy, in een rustig tempo.",
           "label": "De halve dag bekijken",
           "url": "journees.html#demi-diepe-ontspanning",
           "prix": "228 €"
@@ -42,7 +42,7 @@
         {
           "phase": "experimenter",
           "titre": "De dag « Diepe ontspanning »",
-          "texte": "Je begint met een naturopathie-consultatie van 1u20, daarna ontvang je een massage van een uur, IHHT met Mitovit, QRS en Airnergy, infraroodlicht en een bad met magnesiumzout, met een lunch in het centrum.",
+          "texte": "Je begint met een naturopathie-begeleiding van 1u20, daarna ontvang je een massage van een uur, een IHHT-sessie met Mitovit, een moment QRS en Airnergy, infraroodlicht en een bad met magnesiumzout, met een lunch in het centrum.",
           "label": "De dag bekijken",
           "url": "journees.html#journee-diepe-ontspanning",
           "prix": "368 €"
@@ -50,14 +50,14 @@
         {
           "phase": "immerger",
           "titre": "Vijf dagen om alles neer te leggen",
-          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je individuele sessies, welzijnstechnologieën en groepssessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
           "label": "De data bekijken",
           "url": "sejours.html#dates",
-          "prix": "vanaf 2 650 €"
+          "prix": "vanaf € 2 650"
         }
       ],
       "soins": [
-        "Holistische naturopathie-consultatie",
+        "Holistische naturopathie-begeleiding",
         "Lichaamsmassage",
         "Gezichts- en hoofdhuidmassage",
         "Massage van gezicht en voeten & klankreis",
@@ -77,18 +77,18 @@
     {
       "slug": "digestif",
       "num": "02",
-      "nom": "Een comfortabele spijsvertering terugvinden",
-      "titre": "Opnieuw een comfortabele spijsvertering vinden",
-      "chapeau": "Wanneer een opgeblazen gevoel, ongemak en een grillige spijsvertering blijven terugkomen, is het vaak de buik die als eerste spreekt. We luisteren er samen met jou naar.",
+      "nom": "Voeding en spijsverteringscomfort",
+      "titre": "Voeding en spijsverteringscomfort",
+      "chapeau": "Je wilt je eetgewoonten verkennen en weer genieten van eten. We nemen de tijd om er samen met jou over te praten, rond je bord en je ritme van elke dag.",
       "image": "assets/img/chemin-digestif.webp",
       "image_alt": "Een kom noedels met groenten en verse kruiden, geserveerd bij hoona",
       "image_caption": "De keuken van het gastenhuis · hoona",
       "signaux": [
-        "Je voelt je opgeblazen na de maaltijd, ook al is het maar licht.",
-        "Je stoelgang is onregelmatig, met een zwaar gevoel of reflux.",
-        "Je energie schommelt en je hebt in de namiddag zin in suiker.",
-        "Je labouitslagen zijn normaal en toch blijft het ongemak.",
-        "Je spijsvertering raakt ontregeld zodra de stress oploopt."
+        "Je maaltijden eet je vaak snel, voor een scherm of tussen twee afspraken.",
+        "Je zou beter willen weten wat je op je bord goed doet.",
+        "Je snoept 's namiddags iets zoets en je zou die gewoonte willen veranderen.",
+        "Als de druk oploopt, sla je maaltijden over of eet je zonder erbij na te denken.",
+        "Je wilt weer plezier halen uit koken en eten, zonder je duizend vragen te stellen."
       ],
       "axes": [
         "nutrition",
@@ -98,41 +98,40 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Een naturopathie-consultatie",
-          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen. De consultatie onderzoekt ook je spijsvertering, met je bord, het ritme van je maaltijden en je stress, en je krijgt persoonlijke aanbevelingen.",
-          "label": "De consultatie boeken",
+          "titre": "Een naturopathie-begeleiding",
+          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen. De begeleiding verkent ook je eetgewoonten, met je bord, het ritme van je maaltijden en je stressmomenten, en je krijgt persoonlijke tips.",
+          "label": "De begeleiding boeken",
           "url": "consultation.html",
           "prix": "120 €"
         },
         {
           "phase": "experimenter",
-          "titre": "De halve dag « Spijsverteringsbalans »",
-          "texte": "In 2u30 ontvang je Chi Nei Tsang of Indiba, een uur reflexologie en daarna een leverkompres of een sessie Papimi, om de spijsvertering weer op gang te brengen.",
+          "titre": "De halve dag « Voeding en spijsverteringscomfort »",
+          "texte": "In 2u30 ontvang je Chi Nei Tsang of Indiba, een uur reflexologie en daarna een ontspanningsritueel met planten en warmte, voor een moment van ontspanning.",
           "label": "De halve dag bekijken",
-          "url": "journees.html#demi-spijsverteringsbalans",
+          "url": "journees.html#demi-voeding-en-spijsverteringscomfort",
           "prix": "247 €"
         },
         {
           "phase": "experimenter",
-          "titre": "De dag « Spijsverteringsbalans »",
-          "texte": "Je begint met een naturopathie-consultatie van 1u20, daarna ontvang je Indiba op de buik, Chi Nei Tsang of reflexologie, Papimi, een leverkompres en infraroodlicht, met een lunch in het centrum.",
+          "titre": "De dag « Voeding en spijsverteringscomfort »",
+          "texte": "Je begint met een naturopathie-begeleiding van 1u20, daarna ontvang je Indiba op de buik, Chi Nei Tsang of reflexologie, een ontspanningsritueel met planten en warmte en infraroodlicht, met een lunch in het centrum.",
           "label": "De dag bekijken",
-          "url": "journees.html#journee-spijsverteringsbalans",
+          "url": "journees.html#journee-voeding-en-spijsverteringscomfort",
           "prix": "431 €"
         },
         {
           "phase": "immerger",
           "titre": "De immersieve retreat van vijf dagen",
-          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je individuele sessies, welzijnstechnologieën en groepssessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
           "label": "De data bekijken",
           "url": "sejours.html#dates",
-          "prix": "vanaf 2 650 €"
+          "prix": "vanaf € 2 650"
         }
       ],
       "soins": [
-        "Holistische naturopathie-consultatie",
+        "Holistische naturopathie-begeleiding",
         "Buikmassage Chi Nei Tsang",
-        "Colonhydrotherapie",
         "Vietnamese massage Dien Chan"
       ],
       "sessions": [
@@ -150,14 +149,14 @@
       "num": "03",
       "nom": "Diep herbronnen",
       "titre": "Diep herbronnen",
-      "chapeau": "Een echte pauze om te vertragen, neer te leggen wat je draagt en bij jezelf terug te keren. Enkele uren, een dag of vijf dagen weg van het dagelijks leven.",
+      "chapeau": "Een echte pauze om te vertragen, neer te leggen wat je draagt en bij jezelf terug te keren. Het kan voor enkele uren zijn, voor een dag of voor vijf dagen weg van het dagelijks leven.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_alt": "Een gong en klankschalen in het licht van de dome",
       "image_caption": "De dome · hoona",
       "signaux": [
         "Je hebt al maanden geen tijd voor jezelf genomen.",
         "Je functioneert, zonder er echt te zijn.",
-        "Het weekend volstaat niet meer om te recupereren.",
+        "Je weekends raken vol en laten weinig ruimte voor rust.",
         "Je hebt behoefte om neer te leggen, niet om te presteren.",
         "Je zou willen dat er voor één keer iemand voor jou zorgt."
       ],
@@ -169,9 +168,9 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Een naturopathie-consultatie",
+          "titre": "Een naturopathie-begeleiding",
           "texte": "1u20 met een naturopaat om neer te leggen wat je draagt, je 7 assen in kaart te brengen en de pauze te kiezen die bij je past.",
-          "label": "De consultatie boeken",
+          "label": "De begeleiding boeken",
           "url": "consultation.html",
           "prix": "120 €"
         },
@@ -195,10 +194,10 @@
         {
           "phase": "immerger",
           "titre": "De immersieve retreat van vijf dagen",
-          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je individuele sessies, welzijnstechnologieën en groepssessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
           "label": "De data bekijken",
           "url": "sejours.html#dates",
-          "prix": "vanaf 2 650 €"
+          "prix": "vanaf € 2 650"
         }
       ],
       "soins": [
@@ -222,18 +221,18 @@
     {
       "slug": "prevenir",
       "num": "04",
-      "nom": "Voorkomen en ontgiften",
-      "titre": "Actief voorkomen en ontgiften",
-      "chapeau": "We nodigen je uit om nu al zorg te dragen voor je vitaliteit, zodat ze blijft. Zoals Olivia zegt: “Er is niets slimmers dan voor je gezondheid te zorgen wanneer het goed met je gaat.”",
+      "nom": "Je vitaliteit dagelijks koesteren",
+      "titre": "Je vitaliteit dagelijks koesteren",
+      "chapeau": "We nodigen je uit om je vitaliteit nu al te koesteren, zodat ze blijft duren. Zoals Olivia zegt: “Er is niets slimmers dan zorg te dragen voor je energie wanneer het goed met je gaat.”",
       "image": "assets/img/chemin-prevenir.webp",
       "image_position": "center 72%",
       "image_alt": "Een groep beoefent Nordic walking onder de bomen van het park van Tervuren",
       "image_caption": "Nordic walking · park van Tervuren",
       "signaux": [
         "Het gaat goed met je en je wilt dat dat zo blijft.",
-        "Je voelt dat het dagelijks leven je vervuilt, met schermen, alcohol, suiker en informatie.",
+        "Je zou je leefgewoonten en je dagelijkse omgeving willen herbekijken: schermen, alcohol, suiker, informatiestroom.",
         "Je zoekt betrouwbare houvast in een wereld vol wondermiddelen.",
-        "Je wilt je lichaam begrijpen voordat het aan de alarmbel trekt.",
+        "Je wilt jezelf beter leren kennen en een stap voor blijven.",
         "Je beweegt graag, buiten, en je zou meer regelmaat willen."
       ],
       "axes": [
@@ -244,41 +243,40 @@
       "etapes": [
         {
           "phase": "point",
-          "titre": "Een naturopathie-consultatie",
-          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en te weten welke je het eerst ondersteunt. De consultatie vindt plaats in het centrum of op afstand.",
-          "label": "De consultatie boeken",
+          "titre": "Een naturopathie-begeleiding",
+          "texte": "1u20 met een naturopaat om je 7 assen in kaart te brengen en te kiezen welke leefgewoonten je eerst verkent. De begeleiding vindt plaats in het centrum of op afstand.",
+          "label": "De begeleiding boeken",
           "url": "consultation.html",
           "prix": "120 €"
         },
         {
           "phase": "experimenter",
-          "titre": "De halve dag « Natuurlijke preventie »",
-          "texte": "In 2u15 volg je Papimi, QRS en Airnergy, de privésauna en een bad met magnesiumzout, om de detox te ondersteunen en een stap voor te blijven.",
+          "titre": "De halve dag « Dagelijkse vitaliteit »",
+          "texte": "In 2u15 volg je QRS en Airnergy, de privésauna en een bad met magnesiumzout, voor een echt moment van ontspanning en welzijn in je dagelijks leven.",
           "label": "De halve dag bekijken",
-          "url": "journees.html#demi-natuurlijke-preventie",
+          "url": "journees.html#demi-dagelijkse-vitaliteit",
           "prix": "171 €"
         },
         {
           "phase": "experimenter",
-          "titre": "De dag « Natuurlijke preventie »",
-          "texte": "Je begint met een naturopathie-consultatie van 1u20, daarna volg je Papimi, QRS en Airnergy, de privésauna, een voetbad met magnesiumzout, infraroodlicht en een massage van een uur, met een lunch in het centrum.",
+          "titre": "De dag « Dagelijkse vitaliteit »",
+          "texte": "Je begint met een naturopathie-begeleiding van 1u20, daarna volg je QRS en Airnergy, de privésauna, een voetbad met magnesiumzout, infraroodlicht en een massage van een uur, met een lunch in het centrum.",
           "label": "De dag bekijken",
-          "url": "journees.html#journee-natuurlijke-preventie",
+          "url": "journees.html#journee-dagelijkse-vitaliteit",
           "prix": "422 €"
         },
         {
           "phase": "immerger",
           "titre": "De immersieve retreat van vijf dagen",
-          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je consultaties, verzorgingen, regeneratietechnologieën en sessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
+          "texte": "Van maandag tot vrijdag verblijf je in een kleine groep in ons gastenhuis met volpension en volg je individuele sessies, welzijnstechnologieën en groepssessies. Je neemt de tijd om los te laten en gaat naar huis met een nieuw ritme.",
           "label": "De data bekijken",
           "url": "sejours.html#dates",
-          "prix": "vanaf 2 650 €"
+          "prix": "vanaf € 2 650"
         }
       ],
       "soins": [
-        "Holistische naturopathie-consultatie",
-        "Colonhydrotherapie",
-        "Circulatiemassage van de benen",
+        "Holistische naturopathie-begeleiding",
+        "Massage van de benen",
         "Tuinamassage"
       ],
       "sessions": [

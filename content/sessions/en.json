@@ -3,14 +3,14 @@
     {
       "slug": "mouvement",
       "nom": "Movement",
-      "intro": "Strengthen the body, improve mobility and build vitality in the energy of a group.",
+      "intro": "Move, strengthen the body and build vitality in the energy of a group.",
       "image": "assets/img/sessions-mouvement.webp",
       "image_position": "center 30%",
       "image_caption": "Tervuren park",
       "sessions": [
         {
           "nom": "Sports coaching & strength training",
-          "description": "These strength training sessions promote physical wellbeing and vitality within an energising group dynamic.",
+          "description": "These strength training sessions promote physical well-being and vitality within an energising group dynamic.",
           "horaire": [
             {
               "jour": "mar",
@@ -35,7 +35,7 @@
         },
         {
           "nom": "Nordic walking",
-          "description": "Nordic walking involves amplifying the natural arm swing and using two poles to actively propel yourself forward.",
+          "description": "Nordic walking is an outdoor physical activity that involves amplifying the natural arm swing and using two poles to propel yourself actively forward.",
           "horaire": [
             {
               "jour": "mar",
@@ -67,13 +67,13 @@
     {
       "slug": "voyagesonore",
       "nom": "Sound journey",
-      "intro": "The vibration of the gongs, as a gong bath or after a Kundalini yoga kriya, for an immersive and regenerating experience.",
+      "intro": "The vibration of the gongs, as a gong bath or after a Kundalini yoga kriya, for an immersive experience of recharging.",
       "image": "assets/img/chemin-ressourcer.webp",
       "image_caption": "The dome",
       "sessions": [
         {
           "nom": "Gong bath",
-          "description": "A unique vibratory experience, carried by the magic and power of the gongs. An immersive experience that reconnects you to the present moment, your body and your sensations, like a true sound massage.",
+          "description": "A sound bath carried by the power of the gongs. This immersive experience invites you back to the present moment, your body and your sensations.",
           "horaire": [
             {
               "jour": "mar",
@@ -96,7 +96,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "An invitation to come back to your body, release what is ready to be released, and make more room for calm. For two hours, let yourself be guided through a Kundalini yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open integration time, where you are welcome to stay, share, and draw a card.",
+          "description": "An invitation to come back to your body and make more room for calm. For two hours, let yourself be guided through a Kundalini yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open time where you are welcome to stay, share, and draw a card.",
           "horaire": [
             {
               "jour": "jeu",
@@ -131,7 +131,7 @@
       "sessions": [
         {
           "nom": "Yoga Flow",
-          "description": "Yoga Flow is a dynamic and fluid practice that combines postures, breathing and movement to strengthen the body, soothe the mind and cultivate presence. It promotes coordination, flexibility and overall wellbeing. Accessible to all, no prerequisites.",
+          "description": "Yoga Flow is a dynamic and fluid practice that combines postures, breathing and movement to strengthen the body, soothe the mind and cultivate presence. It promotes coordination, flexibility and overall well-being. Accessible to all, no prerequisites.",
           "horaire": [
             {
               "jour": "mer",
@@ -152,7 +152,7 @@
         },
         {
           "nom": "Yin Yoga",
-          "description": "Yin Yoga is a gentle and deep practice that invites relaxation by holding postures for a long time to release physical and emotional tensions.",
+          "description": "Yin Yoga is a gentle practice in which you hold each posture for a long time, on the floor and with calm breathing, for a moment of relaxation.",
           "horaire": [
             {
               "jour": "mer",
@@ -199,7 +199,7 @@
         },
         {
           "nom": "Yoga Nidra",
-          "description": "Yoga Nidra is a deep guided meditation, practised lying down, which induces an intense state of relaxation between waking and sleep. Caviar for the nervous system.",
+          "description": "Yoga Nidra is a deep guided meditation, practised lying down, that invites a time of rest and deep relaxation.",
           "horaire": [
             {
               "jour": "ven",
@@ -221,7 +221,7 @@
         },
         {
           "nom": "Hormonal yoga",
-          "description": "Hormonal yoga naturally stimulates hormonal production through dynamic breathing techniques, postures and energy circulation.",
+          "description": "Hormonal yoga is a dynamic practice that combines breathing techniques, postures and energy movements.",
           "horaire": [
             {
               "jour": "mar",

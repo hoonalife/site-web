@@ -2,14 +2,14 @@
   "categories": [
     {
       "slug": "consultations",
-      "nom": "Consultaties",
-      "intro": "Persoonlijke begeleiding door onze experts om je vitaliteit te ondersteunen of te herstellen, zodat je zelfstandig verder kunt.",
+      "nom": "Individuele begeleiding",
+      "intro": "Persoonlijke begeleiding door onze naturopaten om je vitaliteit in het dagelijks leven te cultiveren, zodat je zelfstandig verder kunt.",
       "image": "assets/img/consultation.webp",
-      "image_caption": "Een consultatie",
+      "image_caption": "Een sessie",
       "prestations": [
         {
-          "nom": "Holistische naturopathie-consultatie",
-          "description": "Een globaal beeld van je vitaliteit: het evenwicht tussen lichaam, ziel en geest en de ondersteuning van je metabolisme.",
+          "nom": "Holistische naturopathie-begeleiding",
+          "description": "Een overzicht van je leefgewoonten: samen verkennen we het evenwicht tussen lichaam, ziel en geest.",
           "duree": 80,
           "prix": 120,
           "axes": [
@@ -24,8 +24,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520g%25C3%25A9n%25C3%25A9rales/appointment/76141800"
         },
         {
-          "nom": "Opvolgconsultatie",
-          "description": "Met dezelfde therapeut, om te verankeren, bij te sturen en te verdiepen.",
+          "nom": "Opvolgsessie",
+          "description": "Met dezelfde begeleider, om te verankeren, bij te sturen en te verdiepen wat je bent gestart.",
           "duree": 50,
           "prix": 75,
           "apres_consultation": true,
@@ -41,8 +41,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Consultations%2520sp%25C3%25A9cifiques/appointment/79448166"
         },
         {
-          "nom": "Gerichte naturopathie-consultatie",
-          "description": "Een kort moment met je naturopaat voor een specifiek punt, na een eerste consultatie.",
+          "nom": "Gerichte naturopathie-begeleiding",
+          "description": "Een kort moment met je naturopaat om een specifiek onderwerp te bekijken, na een eerste begeleiding.",
           "duree": 30,
           "prix": 45,
           "apres_consultation": true,
@@ -61,54 +61,20 @@
     },
     {
       "slug": "technologies",
-      "nom": "Regeneratietechnologieën",
-      "intro": "Innovatieve hulpmiddelen om het natuurlijke metabolisme van het lichaam, de regeneratie en de afvoer van afvalstoffen te ondersteunen.",
+      "nom": "Welzijnstechnologieën",
+      "intro": "Innovatieve hulpmiddelen voor momenten van ontspanning, comfort en herbronning.",
       "image": "assets/img/soin-indiba.webp",
       "image_position": "center 70%",
-      "image_caption": "De ruimte verzorgingen & technologieën",
+      "image_caption": "De ruimte voor welzijn & technologieën",
       "prestations": [
         {
-          "nom": "Therapie met ioneninductie (Papimi) - 1ste sessie",
-          "description": "Elektromagnetische impulsen om de regeneratie te ondersteunen en het organisme te revitaliseren.",
-          "duree": 50,
-          "prix": 60,
-          "apres_consultation": true,
-          "axes": [
-            "detox",
-            "systeme-nerveux"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/79690218",
-          "alias": [
-            "Papimi",
-            "Papimi, ioneninductie · eerste sessie"
-          ]
-        },
-        {
-          "nom": "Therapie met ioneninductie (Papimi) - vanaf de 2de sessie",
-          "description": null,
-          "duree": 30,
-          "prix": 60,
-          "apres_consultation": true,
-          "axes": [
-            "detox",
-            "systeme-nerveux"
-          ],
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/86482176",
-          "pack": 300,
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2154526",
-          "alias": [
-            "Papimi",
-            "Papimi, ioneninductie · volgende sessies"
-          ]
-        },
-        {
-          "nom": "Cellulaire regeneratie met radiofrequentie - Indiba",
+          "nom": "Radiofrequentiesessie - Indiba",
           "alias": [
             "Indiba, radiofrequentie",
             "Indiba",
             "radiofrequentie"
           ],
-          "description": "Een radiofrequentie van 448 kHz om de natuurlijke regeneratie en de celenergie te ondersteunen.",
+          "description": "Je geniet van een radiofrequentie van 448 kHz voor een moment van ontspanning en comfort.",
           "duree": 45,
           "prix": 100,
           "apres_consultation": true,
@@ -129,7 +95,7 @@
             "Mitovit",
             "hypoxie"
           ],
-          "description": "Afwisselend zuurstofarme en zuurstofrijke lucht, zoals een hoogtetraining.",
+          "description": "Je ademt afwisselend zuurstofarme en zuurstofrijke lucht in, zoals bij een hoogtetraining.",
           "duree": 50,
           "prix": 60,
           "apres_consultation": true,
@@ -149,7 +115,7 @@
             "QRS",
             "Airnergy"
           ],
-          "description": "Een zacht magnetisch veld brengt de doorbloeding op gang, daarna adem je lucht in die verrijkt is met actieve zuurstof.",
+          "description": "Je gaat liggen voor een zachte elektromagnetische stimulatie en gaat daarna verder met een ademsessie met het Airnergy-toestel.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -167,7 +133,7 @@
             "Infraroodlicht",
             "infrarood"
           ],
-          "description": "Een zachte warmte om de regeneratie te ondersteunen en je energie op te laden.",
+          "description": "Je geniet van een zachte warmte voor een moment van herbronning en ontspanning.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -182,7 +148,7 @@
         },
         {
           "nom": "Privésauna",
-          "description": "Een infraroodsauna om de detox te ondersteunen, spanningen te verlichten en de doorbloeding te bevorderen.",
+          "description": "Je geniet van een privé-infraroodsauna voor een moment van warmte en ontspanning.",
           "duree": 60,
           "prix": 40,
           "apres_consultation": true,
@@ -196,7 +162,7 @@
         },
         {
           "nom": "Bad met magnesiumzout",
-          "description": "Om te ontspannen, te rehydrateren en te remineraliseren.",
+          "description": "Een warm bad met magnesiumzout om rustig te ontspannen.",
           "duree": 30,
           "prix": 30,
           "apres_consultation": true,
@@ -209,7 +175,7 @@
         },
         {
           "nom": "Voetbad met magnesiumzout",
-          "description": "Recuperatie en diepe ontspanning.",
+          "description": "Een warm voetbad met magnesiumzout voor een moment van ontspanning.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -223,8 +189,8 @@
           "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2075700"
         },
         {
-          "nom": "Leverkompres",
-          "description": "Verse kruiden en een warme kruik om de detox te begeleiden en vermoeidheid te verzachten.",
+          "nom": "Ontspanningsritueel met kruiden en warmte",
+          "description": "Liggend in rust geniet je van een ontspanningsritueel met verse kruiden en een warme kruik.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,
@@ -233,32 +199,20 @@
             "detox"
           ],
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76440638"
-        },
-        {
-          "nom": "Colonhydrotherapie",
-          "description": "Een zachte reiniging van de dikke darm om de afvoer en het spijsverteringscomfort te ondersteunen.<br><br>Deze behandeling wordt uitsluitend op medisch voorschrift uitgevoerd. Neem telefonisch of per e-mail contact met ons op om uw sessie in te plannen (breng uw voorschrift mee op de dag van uw komst).",
-          "duree": 90,
-          "prix": 120,
-          "axes": [
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ],
-          "url": "mailto:hello@hoona.life?subject=Colonhydrotherapie%20%E2%80%93%20afspraak&body=Voornaam%20%3A%0D%0ANaam%20%3A%0D%0ATelefoonnummer%20%3A%0D%0A%0D%0AUw%20bericht%20%3A%0D%0A%0D%0A"
         }
       ]
     },
     {
       "slug": "massages",
-      "nom": "Massages en energetische verzorgingen",
-      "intro": "Manuele therapieën om spanningen los te maken, de doorbloeding op gang te brengen en het zenuwstelsel tot rust te brengen.",
+      "nom": "Massages en ontspanningservaringen",
+      "intro": "Welzijnsmassages en ontspanningservaringen om tijd voor jezelf te nemen en te ontspannen.",
       "image": "assets/img/soin-massage.webp",
       "image_position": "center 50%",
-      "image_caption": "De verzorgingsruimte",
+      "image_caption": "De welzijnsruimte",
       "prestations": [
         {
           "nom": "Lichaamsmassage",
-          "description": "Diep en omhullend, met wisselende ritmes en intensiteit om spier- en zenuwspanningen los te maken.",
+          "description": "Een diepe, omhullende massage met wisselende ritmes en intensiteit voor een moment van ontspanning.",
           "duree": 90,
           "prix": 150,
           "axes": [
@@ -276,7 +230,7 @@
             "Lichaamsmassage voor twee",
             "Duomassage"
           ],
-          "description": "Dezelfde massage, met z’n tweeën. Op aanvraag.",
+          "description": "Dezelfde massage, met z’n tweeën, op aanvraag.",
           "duree": 90,
           "prix": 250,
           "axes": [
@@ -289,7 +243,7 @@
         },
         {
           "nom": "Rugmassage",
-          "description": "Een gerichte massage om spanningen in de hele rug los te maken.",
+          "description": "Een welzijnsmassage gericht op de hele rug, voor een moment van ontspanning.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -300,12 +254,8 @@
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Massages/appointment/79868394"
         },
         {
-          "nom": "Circulatiemassage van de benen",
-          "alias": [
-            "Lymfedrainage van de benen",
-            "lymfedrainage"
-          ],
-          "description": "Voor lichtere benen en een betere doorbloeding.",
+          "nom": "Massage van de benen",
+          "description": "Een massage van de benen die een gevoel van lichtheid geeft en de ontspanning bevordert.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -317,7 +267,7 @@
         },
         {
           "nom": "Gezichts- en hoofdhuidmassage",
-          "description": "Gezicht, hoofdhuid en decolleté: draineert, ontspant en verstevigt.",
+          "description": "Een massage van gezicht, hoofdhuid en decolleté om de ontspanning te bevorderen.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -335,7 +285,7 @@
             "Gezicht, voeten en klankreis",
             "reflexologie"
           ],
-          "description": "Een verzorging in drie delen om het hoofd tot rust te brengen en het zenuwstelsel in balans te brengen.",
+          "description": "Een sessie in drie delen die uitnodigt tot rust en ontspanning.",
           "duree": 90,
           "prix": 150,
           "axes": [
@@ -349,7 +299,7 @@
         },
         {
           "nom": "Tuinamassage",
-          "description": "Chinese massage: kneden, rollen en strekken voor mobiliteit en doorbloeding.",
+          "description": "Een Chinese massage die kneden, rollen en strekken combineert voor een moment van ontspanning.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -367,7 +317,7 @@
             "Chi Nei Tsang, buikmassage",
             "Chi Nei Tsang"
           ],
-          "description": "Een buikmassage voor de spijsvertering en voor fysieke en emotionele spanningen.",
+          "description": "Een zachte buikmassage om tijd voor jezelf te nemen en te ontspannen.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -385,7 +335,7 @@
             "Dien Chan, Vietnamese massage",
             "Dien Chan"
           ],
-          "description": "Multireflexologie van gezicht en lichaam voor ontspanning en doorbloeding.",
+          "description": "Een multireflexologie van gezicht en lichaam voor een moment van ontspanning.",
           "duree": 60,
           "prix": 100,
           "axes": [
@@ -398,7 +348,7 @@
         },
         {
           "nom": "Reflexologie van gezicht en voeten met klankreis, verdiepend ritueel",
-          "description": "Een diepe, omhullende verzorging om het hoofd tot rust te brengen, de energie te laten stromen en het zenuwstelsel in balans te brengen.",
+          "description": "Een diepe, omhullende sessie die uitnodigt tot rust en ontspanning.",
           "duree": 120,
           "prix": 180,
           "axes": [

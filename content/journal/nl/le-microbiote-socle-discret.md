@@ -7,14 +7,14 @@ image: assets/img/chemin-digestif.webp
 image_alt: Een kom noedels met groenten en verse kruiden, geserveerd bij hoona
 image_caption: De keuken van het gastenhuis · hoona
 author: Het hoona-team
-cta_label: Een consultatie boeken
+cta_label: Een sessie boeken
 cta_url: consultation.html
-cta_text: Weegt je spijsvertering zwaar of schommelt je energie van dag tot dag? De naturopathie-consultatie bekijkt samen met jou je bord en je gewoonten. De dag Spijsverteringsbalans zet dat werk voort met verzorgingen die de spijsvertering opnieuw op gang brengen.
-cta2_label: De dag Spijsverteringsbalans bekijken
-cta2_url: journees.html#journee-spijsverteringsbalans
+cta_text: Om verder te gaan, verkent de dag Voeding en spijsverteringscomfort die gewoonten samen met jou.
+cta2_label: De dag Voeding en spijsverteringscomfort bekijken
+cta2_url: journees.html#journee-voeding-en-spijsverteringscomfort
 ---
 
-Miljarden bacteriën leven in onze darmen. Ze verteren wat wij zelf niet kunnen verteren, maken vitaminen aan, trainen onze natuurlijke afweer en praten de hele dag met de hersenen. Bij hoona is voeding de eerste van de 7 vitaliteitsassen, en het microbioom is er de basis van: als het goed gaat, volgen energie, humeur en immuniteit. Als het lijdt, voel je dat eerst in de buik, en dan overal elders.
+Miljarden bacteriën leven in onze darmen. Ze verteren wat wij zelf niet kunnen verteren, maken vitaminen aan en praten de hele dag met de hersenen. Bij hoona is voeding de eerste van de 7 vitaliteitsassen, en het microbioom is er de basis van: als het goed gaat, volgen energie en humeur. Als het lijdt, voel je dat eerst in de buik, en dan overal elders.
 
 Goed nieuws: het voedt zich met eenvoudige gebaren, lang voor de supplementen.
 

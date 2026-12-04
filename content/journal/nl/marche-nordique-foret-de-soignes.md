@@ -1,6 +1,6 @@
 ---
 title: Wandelen met stokken in het Zoniënwoud
-description: Nordic walking zet tot 90 % van de spieren aan het werk zonder de knieën te belasten, en het bos doet het cortisol dalen. Wat het oplevert, hoe je begint, hoe lang je wandelt.
+description: Nordic walking zet het hele lichaam in beweging en het bos biedt een rustgevend decor. Wat het kan opleveren, hoe je begint, hoe lang je wandelt.
 date: 2026-10-12
 axes: [mouvement, systeme-nerveux]
 image: assets/img/chemin-prevenir.webp
@@ -16,15 +16,15 @@ cta2_url: bon-cadeau.html
 
 Beweging is een van de 7 vitaliteitsassen van hoona, en de eenvoudigste om in gang te zetten. Geen fitnesszaal, geen abonnement: een paar stokken, goede schoenen en een pad. In Tervuren begint het pad aan de deur van het centrum en loopt het het Zoniënwoud in.
 
-## Wat nordic walking met het lichaam doet
+## Wat nordic walking het lichaam kan opleveren
 
-Goed uitgevoerd zet het 80 tot 90 % van de spiermassa aan het werk. Het energieverbruik ligt 30 tot 40 % hoger dan bij gewoon wandelen, met een afgifte van endorfines maar zonder de stijging van cortisol die vaak met joggen gepaard gaat. De stokken verdelen het lichaamsgewicht over vier steunpunten in plaats van twee: enkels en knieën worden gespaard.
+Goed uitgevoerd laat het de spieren van het boven- en onderlichaam samenwerken. De stokken vragen extra inspanning ten opzichte van gewoon wandelen en verdelen het lichaamsgewicht over vier steunpunten in plaats van twee, wat de enkels en knieën wat kan ontlasten.
 
-Met de techniek worden de diepe rugspieren sterker. De draaibewegingen masseren de organen in de buik en geven ze meer ruimte. Het openen van de borstkas verbetert de ademhaling; de dynamische rekkingen over de hele spierketen steunen de lymfedrainage.
+Met de techniek kan nordic walking helpen om de rug te versterken en de schouders te mobiliseren. De ruime armbeweging opent de borstkas en kan helpen om dieper te ademen.
 
-## Wat het bos met het zenuwstelsel doet
+## Wat het bos kan opleveren
 
-Wandelen onder de bomen is niet alleen een kwestie van decor. De rust die hun aanwezigheid brengt, is meetbaar: het hartritme vertraagt, cortisol, adrenaline en bloeddruk dalen, het zenuwstelsel vindt zijn evenwicht. Het daglicht stelt de inwendige klok af en ondersteunt vitamine D. En omdat het moeilijk is om met stokken te wandelen terwijl je hoofd elders is, brengt de praktijk je terug in het lichaam, in de houding, in de adem.
+Wandelen onder de bomen is niet alleen een kwestie van decor. Volgens sommige studies over bosbaden kan tijd in het bos gepaard gaan met een lagere hartslag en minder ervaren stress. Daglicht helpt ook om de inwendige klok af te stellen. En omdat het moeilijk is om met stokken te wandelen terwijl je hoofd elders is, brengt de praktijk je terug in het lichaam, in de houding, in de adem.
 
 ## Beginnen
 
@@ -39,7 +39,7 @@ De beweging leer je snel. Na enkele begeleide sessies ben je zelfstandig, en de 
 
 - Beginner: 20 tot 30 minuten.
 - Gevorderd: 30 tot 60 minuten.
-- Optimaal welzijn: 45 minuten tot 1 uur, tot 1 u 30 naargelang energie en gewoonte.
+- Om verder te gaan: 1 u tot 1 u 30, naargelang energie en gewoonte.
 
 Herstel telt evenveel als de sessie. Na de wandeling: drinken, zacht rekken, rustig uitwandelen, licht en voedzaam eten, luisteren naar wat het lichaam vertelt. En niet elke dag het onderste uit de kan halen.
 
@@ -47,4 +47,4 @@ Herstel telt evenveel als de sessie. Na de wandeling: drinken, zacht rekken, rus
 
 Tussen twee uitstappen: een dagelijkse wandeling, ook al is ze kort, enkele houdingsoefeningen, zachte versterking van benen, rug en armen, wat mobiliteit voor schouders en heupen. Niets heroïsch. Het lichaam houdt veel meer van regelmaat dan van krachttoeren.
 
-Bij hoona gaat nordic walking door in kleine groep op dinsdagochtend en donderdagmiddag, met vertrek aan het centrum, of in een individuele sessie om de techniek op eigen tempo te leren. Het past bij bijna iedereen, op elke leeftijd; alleen artrose van de handen en een acute opstoot van artritis vragen om te wachten.
+Bij hoona gaat nordic walking door in kleine groep op dinsdagochtend en donderdagmiddag, met vertrek aan het centrum, of in een individuele sessie om de techniek op eigen tempo te leren. Het is toegankelijk voor veel mensen, op elke leeftijd; bij twijfel of een gezondheidsprobleem vraag je best eerst het advies van je arts.

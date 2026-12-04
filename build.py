@@ -1115,6 +1115,12 @@ BANNED = {
 }
 
 
+# V9 (4 déc. 2026) : les pages légales parlent de « traitement des données » et d'avis médical ; la mention
+# « ni un diagnostic ni un traitement » est demandée par l'avocate. Ni l'une ni l'autre ne sont signalées.
+LEGAL_PAGES = {"conditions-generales", "confidentialite", "cookies", "non-responsabilite"}
+BANNED_OK = re.compile(r"ni un diagnostic ni un traitement|neither a diagnosis nor a treatment|geen diagnose en geen behandeling", re.I)
+
+
 def page_jsonld(html, lang, depth):
     """FAQPage depuis les blocs <details> de la page, BreadcrumbList depuis le fil d'Ariane."""
     strip = lambda x: re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
@@ -1169,7 +1175,9 @@ def render_page(lang, t, page_id, meta, content, tokens, available, outpath, war
         html = html.replace("{{CUR_G_%s}}" % group, 'aria-current="page"' if active in members else "")
     for k, v in tokens.items():
         html = html.replace(k, v)
-    html = re.sub(r"\{\{t:([a-z0-9_]+)\}\}", lambda m: htmllib.escape(t[m.group(1)], quote=True), html)
+    # V9 : une URL de traduction qui renvoie vers une autre langue (« ../en/… ») remonte aussi d'un niveau par profondeur.
+    tv = lambda k: ("../" * depth + t[k]) if depth and k.endswith("_url") and t[k].startswith("../") else t[k]
+    html = re.sub(r"\{\{t:([a-z0-9_]+)\}\}", lambda m: htmllib.escape(tv(m.group(1)), quote=True), html)
     # Les pages vivent dans /<langue>/ : les médias partagés sont un niveau plus haut.
     up = "../" * (depth + 1)
     html = re.sub(r'((?:src|href|data-src|data-src-webm|data-video|content)=")assets/', r"\g<1>%s" % up + "assets/", html)
@@ -1187,8 +1195,8 @@ def render_page(lang, t, page_id, meta, content, tokens, available, outpath, war
     for ch in ("—", "–"):
         if ch in html:
             warnings.append("%s : tiret long %r" % (name, ch))
-    if lang in BANNED:
-        visible = re.sub(r"<[^>]+>", " ", html)
+    if lang in BANNED and page_id not in LEGAL_PAGES:
+        visible = BANNED_OK.sub(" ", re.sub(r"<[^>]+>", " ", html))
         for m in BANNED[lang].finditer(visible):
             warnings.append("%s : « %s » (charte éditoriale)" % (name, m.group(0)))
     outpath.parent.mkdir(parents=True, exist_ok=True)

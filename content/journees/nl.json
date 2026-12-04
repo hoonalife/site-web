@@ -6,7 +6,7 @@
       "prestations": [
         {
           "nom": "Diepe ontspanning",
-          "description": "Een programma om spanningen los te laten en het zenuwstelsel te laten regenereren.",
+          "description": "Een programma om je zachtjes te ontspannen en te herbronnen.",
           "inclus": [
             "Reflexologie van gezicht en voeten met klankreis",
             "Sessie Intermitterende Hypoxie-Hyperoxie (IHHT) - Mitovit",
@@ -17,12 +17,12 @@
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Spijsverteringsbalans",
-          "description": "Een programma om de spijsvertering weer op gang te brengen en het buikcomfort te bevorderen.",
+          "nom": "Voeding en spijsverteringscomfort",
+          "description": "Een programma om je eetgewoonten te verkennen en een moment van ontspanning te nemen.",
           "inclus": [
             "Chi Nei Tsang of Indiba",
             "Reflexologie (1u)",
-            "Leverkompres of Papimi"
+            "Ontspanningsritueel met kruiden en warmte"
           ],
           "duree_txt": "2u30",
           "prix": 247,
@@ -41,10 +41,9 @@
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Natuurlijke preventie",
-          "description": "Een programma om de detox en de vitaliteit te ondersteunen, als preventie.",
+          "nom": "Dagelijkse vitaliteit",
+          "description": "Een programma om je vitaliteit in het dagelijks leven te cultiveren.",
           "inclus": [
-            "Therapie met ioneninductie (Papimi)",
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
             "Privésauna",
             "Bad met magnesiumzout"
@@ -61,9 +60,9 @@
       "prestations": [
         {
           "nom": "Diepe ontspanning",
-          "description": "Een programma om spanningen los te laten en het zenuwstelsel te laten regenereren.",
+          "description": "Een programma om je zachtjes te ontspannen en te herbronnen.",
           "inclus": [
-            "Naturopathie-consultatie (1u20)",
+            "Naturopathie-begeleiding (1u20)",
             "Specifieke massage (1u)",
             "Sessie Intermitterende Hypoxie-Hyperoxie (IHHT) - Mitovit",
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
@@ -71,23 +70,22 @@
             "Bad met magnesiumzout",
             "Lunch"
           ],
-          "duree_txt": "5u15 verzorging + lunch",
+          "duree_txt": "5u15 welzijnssessies + lunch",
           "prix": 368,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Spijsverteringsbalans",
-          "description": "Een programma om de spijsvertering weer op gang te brengen en het buikcomfort te bevorderen.",
+          "nom": "Voeding en spijsverteringscomfort",
+          "description": "Een programma om je eetgewoonten te verkennen en een moment van ontspanning te nemen.",
           "inclus": [
-            "Naturopathie-consultatie (1u20)",
+            "Naturopathie-begeleiding (1u20)",
             "Indiba op de buik",
             "Chi Nei Tsang of reflexologie",
-            "Therapie met ioneninductie (Papimi)",
-            "Leverkompres",
+            "Ontspanningsritueel met kruiden en warmte",
             "Blootstelling aan infraroodlicht",
             "Lunch"
           ],
-          "duree_txt": "5u verzorging + lunch",
+          "duree_txt": "5u welzijnssessies + lunch",
           "prix": 431,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
@@ -102,16 +100,15 @@
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
             "Lunch"
           ],
-          "duree_txt": "4u45 verzorging + lunch",
+          "duree_txt": "4u45 welzijnssessies + lunch",
           "prix": 332,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         },
         {
-          "nom": "Natuurlijke preventie",
-          "description": "Een programma om de detox en de vitaliteit te ondersteunen, als preventie.",
+          "nom": "Dagelijkse vitaliteit",
+          "description": "Een programma om je vitaliteit in het dagelijks leven te cultiveren.",
           "inclus": [
-            "Naturopathie-consultatie (1u20)",
-            "Therapie met ioneninductie (Papimi)",
+            "Naturopathie-begeleiding (1u20)",
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
             "Privésauna",
             "Voetbad met magnesiumzout",
@@ -119,7 +116,7 @@
             "Massage (1u)",
             "Lunch"
           ],
-          "duree_txt": "5u verzorging + lunch",
+          "duree_txt": "5u welzijnssessies + lunch",
           "prix": 422,
           "url": "https://hoonalife.as.me/schedule/584843fc"
         }
