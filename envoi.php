@@ -1,0 +1,246 @@
+<?php
+/*
+ * hoona : réception des formulaires du site et envoi par Brevo.
+ *
+ * Formulaires reconnus (champ caché form-name) : newsletter, contact, demande-entreprise, reservation-sejour.
+ * La clé Brevo et les réglages sont lus hors du web, dans ../prive/formulaires/config.php :
+ *   <?php return ['brevo_key' => '...', 'to' => 'hello@hoona.life', 'from_email' => 'hello@hoona.life',
+ *                 'from_name' => 'hoona', 'list_ids' => [3], 'welcome_template' => 2];
+ * Aucune clé ne doit être écrite dans ce fichier ni dans le dépôt GitHub.
+ */
+declare(strict_types=1);
+
+const FORMS = ['newsletter', 'contact', 'demande-entreprise', 'reservation-sejour'];
+const LANGS = ['fr', 'nl', 'en'];
+const KEEP_DAYS = 30;          // durée de conservation de la copie des demandes
+const RATE_MAX = 6;            // envois maximum par adresse IP...
+const RATE_WINDOW = 900;       // ...sur 15 minutes
+const MIN_MS = 2500;           // un humain met plus de 2,5 s à remplir un formulaire
+
+$PRIVE = dirname(__DIR__) . '/prive/formulaires';
+$wantsJson = stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json') !== false;
+
+function journal(string $msg): void {
+    global $PRIVE;
+    @file_put_contents($PRIVE . '/erreurs.log', date('c') . ' ' . $msg . "\n", FILE_APPEND | LOCK_EX);
+}
+
+/** Répond au navigateur : JSON pour le JavaScript, redirection pour un envoi sans JavaScript. */
+function repondre(bool $ok, int $code = 200, string $suite = ''): void {
+    global $wantsJson;
+    if ($wantsJson) {
+        http_response_code($ok ? 200 : $code);
+        header('Content-Type: application/json; charset=utf-8');
+        header('Cache-Control: no-store');
+        echo json_encode(['ok' => $ok]);
+        exit;
+    }
+    $retour = $_SERVER['HTTP_REFERER'] ?? '/';
+    $host = $_SERVER['HTTP_HOST'] ?? '';
+    if (parse_url($retour, PHP_URL_HOST) !== $host) $retour = '/';
+    if ($ok && $suite !== '') $retour = $suite;
+    elseif (!$ok) $retour .= (strpos($retour, '?') === false ? '?' : '&') . 'envoi=erreur';
+    header('Location: ' . $retour, true, 303);
+    exit;
+}
+
+function champ(string $k, int $max = 300): string {
+    $v = $_POST[$k] ?? '';
+    if (is_array($v)) $v = implode(', ', array_map('strval', $v));
+    $v = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', trim((string)$v)) ?? '';
+    return mb_substr($v, 0, $max);
+}
+
+function h(string $s): string { return htmlspecialchars($s, ENT_QUOTES | ENT_HTML5, 'UTF-8'); }
+
+function brevo(array $cfg, string $path, array $body): bool {
+    $ch = curl_init('https://api.brevo.com/v3/' . $path);
+    curl_setopt_array($ch, [
+        CURLOPT_POST => true,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 15,
+        CURLOPT_HTTPHEADER => ['accept: application/json', 'content-type: application/json', 'api-key: ' . $cfg['brevo_key']],
+        CURLOPT_POSTFIELDS => json_encode($body, JSON_UNESCAPED_UNICODE),
+    ]);
+    $rep = curl_exec($ch);
+    $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    $err = curl_error($ch);
+    curl_close($ch);
+    if ($code >= 200 && $code < 300) return true;
+    journal("Brevo $path : HTTP $code $err " . mb_substr((string)$rep, 0, 300));
+    return false;
+}
+
+function inscrire(array $cfg, string $email, string $lang): bool {
+    return brevo($cfg, 'contacts', [
+        'email' => $email,
+        'updateEnabled' => true,
+        'listIds' => array_map('intval', $cfg['list_ids'] ?? [3]),
+        'attributes' => ['SOURCE' => 'website', 'LANGUE' => $lang],
+    ]);
+}
+
+function courriel(array $cfg, array $to, string $sujet, string $html, ?array $replyTo = null): bool {
+    $body = [
+        'sender' => ['name' => $cfg['from_name'] ?? 'hoona', 'email' => $cfg['from_email']],
+        'to' => [$to],
+        'subject' => $sujet,
+        'htmlContent' => $html,
+    ];
+    if ($replyTo) $body['replyTo'] = $replyTo;
+    return brevo($cfg, 'smtp/email', $body);
+}
+
+function tableau(array $lignes): string {
+    $t = '';
+    foreach ($lignes as $label => $val) {
+        if ($val === '') continue;
+        $t .= '<tr><td style="padding:4px 12px 4px 0;color:#666;vertical-align:top">' . h($label) . '</td><td style="padding:4px 0">' . nl2br(h($val)) . '</td></tr>';
+    }
+    return '<table style="border-collapse:collapse;font:15px/1.5 Arial,sans-serif">' . $t . '</table>';
+}
+
+function page_html(string $contenu): string {
+    return '<!DOCTYPE html><html><body style="font:15px/1.6 Arial,sans-serif;color:#222;max-width:620px">' . $contenu . '</body></html>';
+}
+
+/* ---------- Contrôles d'entrée ---------- */
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { http_response_code(405); header('Allow: POST'); exit; }
+
+$form = champ('form-name', 40);
+if (!in_array($form, FORMS, true)) repondre(false, 400);
+
+// Robots : champ piège rempli ou formulaire rempli trop vite. On fait semblant d'accepter.
+if (champ('site') !== '') repondre(true);
+if (isset($_POST['ms']) && (int)$_POST['ms'] < MIN_MS) repondre(true);
+
+$cfgFile = $PRIVE . '/config.php';
+$cfg = is_file($cfgFile) ? include $cfgFile : null;
+if (!is_array($cfg) || empty($cfg['brevo_key']) || empty($cfg['to']) || empty($cfg['from_email'])) {
+    journal('Configuration absente ou incomplète');
+    repondre(false, 500);
+}
+
+// Limite d'envois par adresse IP (adresse non conservée : empreinte seulement).
+$dirLim = $PRIVE . '/limites';
+if (!is_dir($dirLim)) @mkdir($dirLim, 0700, true);
+$fLim = $dirLim . '/' . hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . substr(hash('sha256', $cfg['brevo_key']), 0, 16));
+$now = time();
+$hits = array_filter(array_map('intval', is_file($fLim) ? file($fLim, FILE_IGNORE_NEW_LINES) : []), fn($t) => $t > $now - RATE_WINDOW);
+if (count($hits) >= RATE_MAX) { journal("Limite atteinte ($form)"); repondre(false, 429); }
+$hits[] = $now;
+@file_put_contents($fLim, implode("\n", $hits), LOCK_EX);
+
+$email = champ('email', 254);
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) repondre(false, 400);
+
+$lang = champ('langue', 5);
+if ($form === 'demande-entreprise' || $form === 'reservation-sejour' || !in_array($lang, LANGS, true)) $lang = 'fr';
+
+$hoteProd = in_array($_SERVER['HTTP_HOST'] ?? '', ['www.hoona.life', 'hoona.life'], true);
+$prefixe = $hoteProd ? '' : '[TEST ' . ($_SERVER['HTTP_HOST'] ?? '?') . '] ';
+
+/* ---------- Copie de sécurité (30 jours, hors du web) ---------- */
+$dirDem = $PRIVE . '/demandes';
+if (!is_dir($dirDem)) @mkdir($dirDem, 0700, true);
+$copie = ['date' => date('c'), 'formulaire' => $form, 'hote' => $_SERVER['HTTP_HOST'] ?? ''];
+foreach ($_POST as $k => $v) {
+    if (in_array($k, ['site', 'ms', 'form-name'], true)) continue;
+    $copie[$k] = champ((string)$k, 5000);
+}
+$fDem = $dirDem . '/' . date('Y-m-d') . '.jsonl';
+@file_put_contents($fDem, json_encode($copie, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
+@chmod($fDem, 0600);
+foreach (glob($dirDem . '/*.jsonl') ?: [] as $f) {
+    if (filemtime($f) < $now - KEEP_DAYS * 86400) @unlink($f);
+}
+
+$signature = '<p>L\'équipe hoona<br>Elisabethlaan 6, 3080 Tervuren<br>+32 471 25 09 22 · <a href="mailto:hello@hoona.life">hello@hoona.life</a></p>';
+$signatures = [
+    'fr' => $signature,
+    'nl' => '<p>Het hoona-team<br>Elisabethlaan 6, 3080 Tervuren<br>+32 471 25 09 22 · <a href="mailto:hello@hoona.life">hello@hoona.life</a></p>',
+    'en' => '<p>The hoona team<br>Elisabethlaan 6, 3080 Tervuren<br>+32 471 25 09 22 · <a href="mailto:hello@hoona.life">hello@hoona.life</a></p>',
+];
+$admin = ['email' => $cfg['to']];
+$equipe = ['email' => $cfg['to'], 'name' => 'hoona'];
+
+/* ---------- Newsletter : comme l'ancien site (liste 3, puis modèle de bienvenue) ---------- */
+if ($form === 'newsletter') {
+    if (!inscrire($cfg, $email, $lang)) repondre(false, 502);
+    if (!empty($cfg['welcome_template'])) {
+        brevo($cfg, 'smtp/email', ['sender' => ['name' => $cfg['from_name'] ?? 'hoona', 'email' => $cfg['from_email']], 'to' => [['email' => $email]], 'templateId' => (int)$cfg['welcome_template']]);
+    }
+    repondre(true);
+}
+
+/* ---------- Contact ---------- */
+if ($form === 'contact') {
+    $nom = champ('nom', 120);
+    $sujets = ['sejour' => 'Un séjour immersif', 'experience' => "Une expérience d'une demi-journée", 'soin' => 'Un soin ou une consultation',
+               'session' => 'Une session collective', 'cadeau' => 'Un bon cadeau', 'entreprise' => 'Un projet pour une entreprise ou une équipe', 'autre' => 'Autre chose'];
+    $sujet = $sujets[champ('sujet', 40)] ?? champ('sujet', 80);
+    $message = champ('message', 5000);
+    if ($nom === '' || $message === '') repondre(false, 400);
+    $lettre = isset($_POST['lettre']);
+    $lignes = ['Sujet' => $sujet, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Langue' => strtoupper($lang),
+               'Lettre hoona' => $lettre ? 'oui' : 'non', 'Message' => $message, 'Page' => champ('page', 200)];
+    if (!courriel($cfg, $admin, $prefixe . 'Site hoona : contact (' . $sujet . ') de ' . $nom,
+                  page_html('<p>Nouvelle demande reçue par le formulaire de contact.</p>' . tableau($lignes)), ['email' => $email, 'name' => $nom])) {
+        repondre(false, 502);
+    }
+    $accuse = [
+        'fr' => ['hoona : nous avons bien reçu votre message', "<p>Bonjour %s,</p><p>Merci pour votre message. Nous l'avons bien reçu et nous revenons vers vous au plus vite.</p><p>Pour rappel, voici ce que vous nous avez écrit :</p>"],
+        'nl' => ['hoona: we hebben je bericht goed ontvangen', '<p>Hallo %s,</p><p>Bedankt voor je bericht. We hebben het goed ontvangen en nemen zo snel mogelijk contact met je op.</p><p>Ter herinnering, dit schreef je ons:</p>'],
+        'en' => ['hoona: we have received your message', '<p>Hello %s,</p><p>Thank you for your message. We have received it and will get back to you as soon as possible.</p><p>For your records, here is what you wrote:</p>'],
+    ][$lang];
+    courriel($cfg, ['email' => $email, 'name' => $nom], $prefixe . $accuse[0],
+             page_html(sprintf($accuse[1], h($nom)) . '<blockquote style="border-left:3px solid #ccc;margin:0;padding-left:12px">' . nl2br(h($message)) . '</blockquote>' . $signatures[$lang]), $equipe);
+    if ($lettre) inscrire($cfg, $email, $lang);
+    repondre(true);
+}
+
+/* ---------- Demande entreprise ---------- */
+if ($form === 'demande-entreprise') {
+    $nom = champ('nom', 120);
+    $societe = champ('societe', 160);
+    if ($nom === '' || $societe === '') repondre(false, 400);
+    $lignes = ['Entreprise' => $societe, 'Fonction' => champ('fonction', 120), 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40),
+               'Participants' => champ('participants', 40), 'Format' => champ('format', 120), 'Période' => champ('periode', 120),
+               'Objectifs' => champ('objectif', 400), "Langue de l'activité" => champ('langue', 40), 'Budget' => champ('budget', 120),
+               'Message' => champ('message', 5000), 'Page' => champ('page', 200)];
+    if (!courriel($cfg, $admin, $prefixe . 'Site hoona : demande entreprise de ' . $societe,
+                  page_html('<p>Nouvelle demande reçue par le formulaire entreprises.</p>' . tableau($lignes)), ['email' => $email, 'name' => $nom])) {
+        repondre(false, 502);
+    }
+    courriel($cfg, ['email' => $email, 'name' => $nom], $prefixe . 'hoona : votre demande pour votre équipe',
+             page_html('<p>Bonjour ' . h($nom) . ',</p><p>Votre demande pour votre équipe est bien arrivée. Nous revenons vers vous par e-mail ou par téléphone pour fixer un premier échange.</p>'
+                       . tableau(array_intersect_key($lignes, array_flip(['Entreprise', 'Participants', 'Format', 'Période', 'Message']))) . $signature), $equipe);
+    repondre(true, 200, '/fr/merci-entreprise.html');
+}
+
+/* ---------- Réservation de séjour ---------- */
+if ($form === 'reservation-sejour') {
+    $prenom = champ('prenom', 80);
+    $nom = champ('nom', 120);
+    if ($prenom === '' || $nom === '' || !isset($_POST['conditions'])) repondre(false, 400);
+    $lettre = isset($_POST['lettre']);
+    $eur = fn(string $k) => ($v = champ($k, 20)) === '' ? '' : $v . ' €';
+    $recap = ['Séjour' => champ('sejour_libelle', 200) ?: champ('sejour', 80), 'Chambre' => champ('chambre_libelle', 120) ?: champ('chambre', 40),
+              'Personnes' => champ('personnes', 5), 'Prix par personne' => $eur('prix_par_personne'), 'Total' => $eur('total'),
+              'Acompte (30 %)' => $eur('acompte'), 'Solde' => $eur('solde')];
+    $lignes = $recap + ['Prénom' => $prenom, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Message' => champ('message', 5000),
+              'Conditions acceptées' => 'oui', 'Lettre hoona' => $lettre ? 'oui' : 'non', 'Page' => champ('page', 200),
+              'utm_source' => champ('utm_source', 100), 'utm_medium' => champ('utm_medium', 100), 'utm_campaign' => champ('utm_campaign', 100),
+              'utm_content' => champ('utm_content', 100), 'gclid' => champ('gclid', 200), 'fbclid' => champ('fbclid', 200)];
+    if (!courriel($cfg, $admin, $prefixe . 'Site hoona : demande de réservation de ' . $prenom . ' ' . $nom,
+                  page_html('<p>Nouvelle demande de réservation de séjour.</p>' . tableau($lignes)), ['email' => $email, 'name' => "$prenom $nom"])) {
+        repondre(false, 502);
+    }
+    courriel($cfg, ['email' => $email, 'name' => "$prenom $nom"], $prefixe . 'hoona : votre demande de réservation',
+             page_html('<p>Bonjour ' . h($prenom) . ',</p><p>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement de l\'acompte.</p>'
+                       . tableau($recap) . $signature), $equipe);
+    if ($lettre) inscrire($cfg, $email, 'fr');
+    repondre(true, 200, '/fr/merci-sejour.html');
+}
+
+repondre(false, 400);

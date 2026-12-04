@@ -6,6 +6,7 @@
   var form = document.querySelector("form[data-rsv]");
   if (!form) return;
 
+  var started = Date.now();
   var DEPOSIT = parseInt(form.getAttribute("data-deposit"), 10) || 100;
   var MAX = parseInt(form.getAttribute("data-max-people"), 10) || 8;
   var people = form.querySelector("#rsv-personnes");
@@ -146,8 +147,9 @@
       status.textContent = "L'envoi n'a pas abouti. Réessayez, ou écrivez-nous à hello@hoona.life.";
     };
     if (!endpoint) { window.setTimeout(done, 500); return; } /* aperçu local : aucun envoi */
-    fetch(endpoint, { method: "POST", body: new FormData(form), mode: "cors" })
-      .then(function (r) { if (r.ok) done(); else fail(); })
+    var fd = new FormData(form); fd.set("ms", String(Date.now() - started));
+    fetch(endpoint, { method: "POST", body: fd, headers: { "Accept": "application/json" }, credentials: "same-origin" })
+      .then(function (r) { return r.json().then(function (j) { if (r.ok && j && j.ok) done(); else fail(); }); })
       .catch(fail);
   });
 

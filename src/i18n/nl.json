@@ -72,6 +72,7 @@
     "bad_email": "Controleer het e-mailadres (bv. naam@domein.be).",
     "required": "Dit veld hebben we nodig om je te antwoorden.",
     "thanks": "Bedankt, we hebben het goed ontvangen.",
+    "send_error": "Het versturen is niet gelukt. Probeer opnieuw, of schrijf ons op hello@hoona.life.",
     "prefill": "Hallo, ik wil graag de immersieve retreat reserveren die begint op ",
     "session_one": "sessie",
     "session_many": "sessies",
