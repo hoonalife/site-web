@@ -22,7 +22,7 @@ Dit profiel heeft een kracht: het gaat vooruit. Het lost op, voorziet, organisee
 
 De tekenen komen via het lichaam voor ze via het hoofd komen. De nachten worden korter. Het geduld slijt. De gedachten blijven 's avonds malen. Naar iemand luisteren, zelfs naar iemand van wie je houdt, vraagt een inspanning. En het gewone antwoord is wat harder duwen: meer regelen, meer lopen, minder slapen. Dat houdt de illusie van controle in stand, een tijdje.
 
-> We zijn vaak aandachtiger voor het kleinste waarschuwingslampje van onze auto dan voor ons eigen lichaam.
+> We letten vaak beter op het kleinste waarschuwingslampje van onze auto dan op onszelf.
 > -- Olivia De Stoop, oprichtster van hoona
 
 ## Het is geen egoïsme

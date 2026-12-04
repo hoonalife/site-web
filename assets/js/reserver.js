@@ -6,7 +6,7 @@
   var form = document.querySelector("form[data-rsv]");
   if (!form) return;
 
-  var DEPOSIT = parseInt(form.getAttribute("data-deposit"), 10) || 30;
+  var DEPOSIT = parseInt(form.getAttribute("data-deposit"), 10) || 100;
   var MAX = parseInt(form.getAttribute("data-max-people"), 10) || 8;
   var people = form.querySelector("#rsv-personnes");
   var status = form.querySelector("[data-status]");
@@ -16,7 +16,7 @@
   var hidden = {};
   [].forEach.call(form.querySelectorAll("[data-h]"), function (el) { hidden[el.getAttribute("data-h")] = el; });
 
-  function eur(n) { return n.toLocaleString("fr-BE") + " €"; }
+  function eur(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €"; }
   function count() { return Math.min(MAX, Math.max(1, parseInt(people.value, 10) || 1)); }
   function checked(name) { return form.querySelector('input[name="' + name + '"]:checked'); }
   function setError(key, msg) {
@@ -76,8 +76,12 @@
     recap.unit.textContent = room ? eur(unit) : "·";
     recap.total.textContent = room ? eur(total) : "·";
     recap.deposit.textContent = room
-      ? "Acompte de " + DEPOSIT + " % à la réservation : " + eur(deposit) + ". Solde de " + eur(total - deposit) + " avant le séjour."
-      : "Un acompte de " + DEPOSIT + " % confirme la réservation. Le solde se règle avant le séjour.";
+      ? (DEPOSIT < 100
+          ? "Acompte de " + DEPOSIT + " % à la réservation : " + eur(deposit) + ". Solde de " + eur(total - deposit) + " avant le séjour."
+          : "Montant à régler à la réservation : " + eur(total) + ", par le lien de paiement envoyé après confirmation.")
+      : (DEPOSIT < 100
+          ? "Un acompte de " + DEPOSIT + " % confirme la réservation. Le solde se règle avant le séjour."
+          : "Le séjour se règle en une fois, par le lien de paiement envoyé après confirmation.");
 
     hidden.sejour_libelle.value = stay ? stay.getAttribute("data-label") : "";
     hidden.chambre_libelle.value = room ? room.getAttribute("data-label") : "";

@@ -218,7 +218,8 @@ def duree(minutes, lang):
 def prix(value, t, lang):
     if value in (None, ""):
         return t["price_on_request"]
-    n = "%d" % int(value)
+    # 4 déc. 2026 (décision Romuald) : milliers avec un point en FR et en NL (« 2.650 € »), une virgule en EN.
+    n = "{:,}".format(int(value)).replace(",", "," if lang == "en" else ".")
     return {"fr": n + "\u00a0€", "en": "€" + n, "nl": "€\u00a0" + n}[lang]
 
 

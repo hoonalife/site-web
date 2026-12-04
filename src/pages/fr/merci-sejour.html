@@ -8,7 +8,7 @@ noindex: true
 <header class="wrap page-head">
   <p class="cartouche" style="margin-bottom:var(--space-lg)">Demande reçue</p>
   <h1>Merci, c'est noté.</h1>
-  <p class="chapeau" data-merci-recap>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement de l'acompte.</p>
+  <p class="chapeau" data-merci-recap>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement du séjour.</p>
 </header>
 
 <section class="section section--tight" aria-labelledby="suite-title">
@@ -19,7 +19,7 @@ noindex: true
     <div class="stack-lg">
       <ol class="steps-list">
         <li><strong>Nous vérifions les disponibilités</strong> de la date et de la chambre choisies, puis nous vous écrivons.</li>
-        <li><strong>Vous réglez l'acompte de 30 %</strong> par le lien de paiement reçu. La réservation est alors confirmée.</li>
+        <li><strong>Vous réglez le séjour</strong> par le lien de paiement reçu. La réservation est alors confirmée.</li>
         <li><strong>Avant le séjour,</strong> un accompagnement en ligne prépare votre programme, et vous recevez la liste des essentiels à apporter.</li>
       </ol>
       <p class="muted">Rien reçu dans les deux jours ? Vérifiez vos courriers indésirables, ou appelez-nous : <a href="tel:+32471250922" style="white-space:nowrap">+32 471 25 09 22</a>.</p>
@@ -49,8 +49,8 @@ noindex: true
     var when = new Date(d + "T00:00:00").toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" });
     var n = parseInt(p.get("personnes"), 10) || 1;
     el.textContent = "Votre demande pour le séjour du " + when + (n > 1 ? ", pour " + n + " personnes," : "") +
-      " est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement de l'acompte" +
-      (acompte ? " (" + acompte.toLocaleString("fr-BE") + " €)" : "") + ".";
+      " est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement du séjour" +
+      (acompte ? " (" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €)" : "") + ".";
   }
 })();
 </script>

@@ -22,7 +22,7 @@ This profile has a strength: it keeps moving. It solves, anticipates, organises,
 
 The signs come through the body before they come through the mind. Nights get shorter. Patience wears thin. Thoughts loop in the evening. Listening to someone, even someone you love, takes effort. And the usual answer is to push a little harder: manage more, run more, sleep less. It keeps the illusion of control, for a while.
 
-> We are often more attentive to the smallest warning light on our car than to our own body.
+> We are often more attentive to the slightest warning light on our car than to ourselves.
 > -- Olivia De Stoop, founder of hoona
 
 ## It is not selfish

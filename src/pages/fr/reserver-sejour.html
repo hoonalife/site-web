@@ -1,20 +1,20 @@
 <!--
 title: Réserver un séjour immersif | hoona Tervuren
-description: Choisissez vos dates, votre chambre et le nombre de participants. Un acompte de 30 % confirme la réservation du séjour, tout compris.
+description: Choisissez vos dates, votre chambre et le nombre de participants. Le séjour se règle en une fois, par un lien de paiement envoyé après confirmation.
 nav: SEJOURS
 -->
 
 <header class="wrap page-head page-head--compact">
   <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="index.html">Accueil</a></li><li><a href="sejours.html">Séjours</a></li><li><span aria-current="page">Réserver</span></li></ol>
   <h1>Réserver mon séjour</h1>
-  <p class="chapeau">Cinq jours, quatre nuits, du lundi au vendredi, en petit groupe. Choisissez une date, le nombre de participants et votre chambre : nous revenons vers vous avec le lien de paiement de l'acompte.</p>
+  <p class="chapeau">Cinq jours, quatre nuits, du lundi au vendredi, en petit groupe. Choisissez une date, le nombre de participants et votre chambre : nous revenons vers vous avec le lien de paiement du séjour.</p>
 </header>
 
 <section class="section section--tight" aria-label="Formulaire de réservation">
   <div class="wrap">
     <form class="rsv" id="rsv-form" name="reservation-sejour" method="post" action="merci-sejour.html"
           data-rsv data-endpoint="" data-netlify="true" netlify-honeypot="site" novalidate
-          data-deposit="30" data-max-people="8">
+          data-deposit="100" data-max-people="8">
       <input type="hidden" name="form-name" value="reservation-sejour">
       <p class="visually-hidden" aria-hidden="true"><label>Laissez ce champ vide <input name="site" tabindex="-1" autocomplete="off"></label></p>
 
@@ -26,7 +26,7 @@ nav: SEJOURS
 {{SEJOURS_OPTIONS}}
           </div>
           <button type="button" class="link" data-dates-more>Voir toutes les dates</button>
-          <p class="rsv__none muted" data-none hidden>Les prochaines dates sont en préparation. Écrivez-nous à <a href="mailto:hello@hoona.life">hello@hoona.life</a> pour être prévenu·e.</p>
+          <p class="rsv__none muted" data-none hidden>Les prochaines dates sont en préparation. Écrivez-nous à <a href="mailto:hello@hoona.life">hello@hoona.life</a> pour recevoir les prochaines dates.</p>
           <p class="error" data-err="sejour"></p>
         </fieldset>
 
@@ -51,21 +51,21 @@ nav: SEJOURS
               <input type="radio" name="chambre" value="confort" data-price="2950" data-label="Chambre confort" required>
               <span class="rsv__room-name">Chambre confort</span>
               <span class="rsv__room-desc">Un cocon simple et lumineux, entre 18 et 21 m², avec un grand lit double, une tête de lit en bois clair et votre salle de bain privée avec douche. Le soir, le calme de la maison fait le reste.</span>
-              <span class="rsv__room-price">2 950 € <small>par personne</small></span>
+              <span class="rsv__room-price">2.950 € <small>par personne</small></span>
             </label>
             <label class="rsv__room">
               <button class="rsv__zoom" type="button" data-zoom aria-label="Agrandir la photo de la chambre premium"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="Une chambre à lit double, avec une tête de lit en lattes de bois, un couvre-lit bleu marine et une fenêtre sur les arbres" width="1800" height="1200" loading="lazy" decoding="async"></button>
               <input type="radio" name="chambre" value="premium" data-price="3350" data-label="Chambre premium">
               <span class="rsv__room-name">Chambre premium</span>
               <span class="rsv__room-desc">Plus d'espace et une fenêtre sur le jardin. Entre 23 et 38 m², vous y trouvez un grand lit double, un coin pour lire ou écrire et votre salle de bain privée avec douche. De quoi prolonger la douceur de la journée.</span>
-              <span class="rsv__room-price">3 350 € <small>par personne</small></span>
+              <span class="rsv__room-price">3.350 € <small>par personne</small></span>
             </label>
             <label class="rsv__room" data-min-people="2">
               <button class="rsv__zoom" type="button" data-zoom aria-label="Agrandir la photo de la chambre partagée"><img class="rsv__room-img" src="assets/img/maison-chambre-twin.webp" alt="Une chambre sous les combles avec deux lits simples en bois, des couvre-lits bleu marine et un bureau près de la fenêtre" width="1772" height="1181" loading="lazy" decoding="async"></button>
               <input type="radio" name="chambre" value="partagee" data-price="2650" data-label="Chambre partagée">
               <span class="rsv__room-name">Chambre partagée</span>
               <span class="rsv__room-desc">Vous venez à deux ? Vous partagez l'une de nos grandes chambres, entre 23 et 38 m², avec deux lits simples, la vue sur le jardin et une salle de bain privée avec douche. Chacun son lit, le séjour se vit ensemble.</span>
-              <span class="rsv__room-price">2 650 € <small>par personne</small></span>
+              <span class="rsv__room-price">2.650 € <small>par personne</small></span>
             </label>
           </div>
           <p class="muted" style="font-size:var(--text-sm)">Dans chaque chambre vous attendent un peignoir, le linge de bain, un sèche-cheveux, du savon, un shampooing et un après-shampooing, ainsi qu'une liseuse pour lire au lit.</p>
@@ -126,7 +126,7 @@ nav: SEJOURS
           <div><dt>Par personne</dt><dd data-recap="unit">selon la chambre</dd></div>
         </dl>
         <p class="rsv__total"><span>Total</span><strong data-recap="total">selon la chambre</strong></p>
-        <p class="rsv__deposit muted" data-recap="deposit">Un acompte de 30 % confirme la réservation. Le solde se règle avant le séjour.</p>
+        <p class="rsv__deposit muted" data-recap="deposit">Le séjour se règle en une fois, par le lien de paiement envoyé après confirmation.</p>
 
         <input type="hidden" name="sejour_libelle" data-h="sejour_libelle">
         <input type="hidden" name="chambre_libelle" data-h="chambre_libelle">
@@ -147,7 +147,7 @@ nav: SEJOURS
           <button class="btn" type="submit" data-submit>Envoyer ma demande de réservation</button>
         </div>
         <p class="form__status" role="status" aria-live="polite" data-status></p>
-        <p class="rsv__note muted">Sans engagement tant que l'acompte n'est pas réglé. Réponse sous deux jours ouvrés, par e-mail ou par téléphone.</p>
+        <p class="rsv__note muted">Sans engagement tant que le paiement n'est pas effectué. Réponse sous deux jours ouvrés, par e-mail ou par téléphone.</p>
       </aside>
     </form>
   </div>

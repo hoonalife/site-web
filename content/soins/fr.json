@@ -191,7 +191,7 @@
         },
         {
           "nom": "Rituel de détente aux plantes et à la chaleur",
-          "description": "Allongé·e au calme, vous profitez d'un rituel de détente avec des plantes fraîches et une bouillotte chaude.",
+          "description": "Au calme, en position allongée, vous profitez d'un rituel de détente avec des plantes fraîches et une bouillotte chaude.",
           "duree": 25,
           "prix": 30,
           "apres_consultation": true,

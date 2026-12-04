@@ -22,7 +22,7 @@ Ce profil a une force : il avance. Il résout, anticipe, organise et trouve dans
 
 Les signes arrivent par le corps avant d'arriver par la tête. Les nuits raccourcissent. La patience s'use. Les pensées tournent en boucle le soir. Écouter quelqu'un, même quelqu'un qu'on aime, demande un effort. Et la réponse habituelle consiste à pousser un peu plus fort : gérer plus, courir plus, dormir moins. Cela maintient l'illusion de contrôle, un moment.
 
-> On est souvent plus attentif au moindre voyant lumineux de notre voiture qu'à notre propre corps.
+> On est souvent plus attentif au moindre voyant lumineux de notre voiture qu'à nous-mêmes.
 > -- Olivia De Stoop, fondatrice de hoona
 
 ## Ce n'est pas de l'égoïsme

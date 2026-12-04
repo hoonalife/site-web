@@ -102,7 +102,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "Une invitation à revenir à votre corps et à faire plus de place au calme. Pendant deux heures, laissez-vous guider à travers un kriya de Kundalini yoga, un mantra et une relaxation profonde portée par le son du gong. Un moment pour respirer, lâcher prise et revenir à vous-même. La séance se clôture par un temps libre, où vous êtes le/la bienvenu·e pour rester, échanger et tirer une carte.",
+          "description": "Une invitation à revenir à votre corps et à faire plus de place au calme. Pendant deux heures, laissez-vous guider à travers un kriya de Kundalini yoga, un mantra et une relaxation profonde portée par le son du gong. Un moment pour respirer, lâcher prise et revenir à vous-même. La séance se clôture par un temps libre, où vous pouvez rester, échanger et tirer une carte.",
           "horaire": [
             {
               "jour": "jeu",
@@ -205,7 +205,7 @@
         },
         {
           "nom": "Yoga Nidra",
-          "description": "Le yoga Nidra est une méditation guidée, pratiquée allongé·e, qui invite à un temps de repos et de relaxation profonde.",
+          "description": "Le yoga Nidra est une méditation guidée, pratiquée en position allongée, qui invite à un temps de repos et de relaxation profonde.",
           "horaire": [
             {
               "jour": "ven",
