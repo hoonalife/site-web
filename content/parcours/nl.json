@@ -8,6 +8,7 @@
       "titre": "Vertragen en je energie terugvinden",
       "chapeau": "Een druk dagelijks leven met veel prikkels en verplichtingen: wat als je de tijd nam om te vertragen? Je houdt alles draaiende en je hebt zin om je elan terug te vinden.",
       "image": "assets/img/chemin-nerveux.webp",
+      "image_position": "center 55%",
       "image_alt": "Een deelneemster ademt met gesloten ogen onder het houten dak van de dome",
       "image_caption": "De dome · hoona",
       "signaux": [
@@ -81,6 +82,7 @@
       "titre": "Voeding en spijsverteringscomfort",
       "chapeau": "Je wilt je eetgewoonten verkennen en weer genieten van eten. We nemen de tijd om er samen met jou over te praten, rond je bord en je ritme van elke dag.",
       "image": "assets/img/chemin-digestif.webp",
+      "image_position": "center 55%",
       "image_alt": "Een kom noedels met groenten en verse kruiden, geserveerd bij hoona",
       "image_caption": "De keuken van het gastenhuis · hoona",
       "signaux": [

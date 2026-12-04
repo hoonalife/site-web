@@ -5,6 +5,7 @@
       "nom": "Accompagnements individuels",
       "intro": "Un accompagnement personnalisé avec nos naturopathes pour cultiver votre vitalité au quotidien, de façon autonome.",
       "image": "assets/img/consultation.webp",
+      "image_position": "center 25%",
       "image_caption": "Une séance",
       "prestations": [
         {
@@ -64,7 +65,7 @@
       "nom": "Technologies de bien-être",
       "intro": "Des outils innovants pour vivre des moments de détente, de confort et de ressourcement.",
       "image": "assets/img/soin-indiba.webp",
-      "image_position": "center 70%",
+      "image_position": "center 50%",
       "image_caption": "L'espace bien-être & technologies",
       "prestations": [
         {
@@ -207,7 +208,7 @@
       "nom": "Massages et expériences de relaxation",
       "intro": "Des massages bien-être et des expériences de relaxation pour prendre un temps pour soi et se détendre.",
       "image": "assets/img/soin-massage.webp",
-      "image_position": "center 50%",
+      "image_position": "center 40%",
       "image_caption": "L'espace bien-être",
       "prestations": [
         {

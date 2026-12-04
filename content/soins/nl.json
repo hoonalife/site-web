@@ -5,6 +5,7 @@
       "nom": "Individuele begeleiding",
       "intro": "Persoonlijke begeleiding door onze naturopaten om je vitaliteit in het dagelijks leven te cultiveren, zodat je zelfstandig verder kunt.",
       "image": "assets/img/consultation.webp",
+      "image_position": "center 25%",
       "image_caption": "Een sessie",
       "prestations": [
         {
@@ -64,7 +65,7 @@
       "nom": "Welzijnstechnologieën",
       "intro": "Innovatieve hulpmiddelen voor momenten van ontspanning, comfort en herbronning.",
       "image": "assets/img/soin-indiba.webp",
-      "image_position": "center 70%",
+      "image_position": "center 50%",
       "image_caption": "De ruimte voor welzijn & technologieën",
       "prestations": [
         {
@@ -207,7 +208,7 @@
       "nom": "Massages en ontspanningservaringen",
       "intro": "Welzijnsmassages en ontspanningservaringen om tijd voor jezelf te nemen en te ontspannen.",
       "image": "assets/img/soin-massage.webp",
-      "image_position": "center 50%",
+      "image_position": "center 40%",
       "image_caption": "De welzijnsruimte",
       "prestations": [
         {

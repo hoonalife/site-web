@@ -5,6 +5,7 @@
       "nom": "Individual guidance",
       "intro": "Personalised guidance from our naturopaths to cultivate your vitality in everyday life, and keep it up on your own.",
       "image": "assets/img/consultation.webp",
+      "image_position": "center 25%",
       "image_caption": "A session",
       "prestations": [
         {
@@ -64,7 +65,7 @@
       "nom": "Well-being technologies",
       "intro": "Innovative tools for moments of relaxation, comfort and recharging.",
       "image": "assets/img/soin-indiba.webp",
-      "image_position": "center 70%",
+      "image_position": "center 50%",
       "image_caption": "The well-being & technology space",
       "prestations": [
         {
@@ -207,7 +208,7 @@
       "nom": "Massages and relaxation experiences",
       "intro": "Well-being massages and relaxation experiences to take time for yourself and unwind.",
       "image": "assets/img/soin-massage.webp",
-      "image_position": "center 50%",
+      "image_position": "center 40%",
       "image_caption": "The well-being space",
       "prestations": [
         {

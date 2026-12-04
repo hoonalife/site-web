@@ -8,6 +8,7 @@
       "titre": "Slowing down and regaining your energy",
       "chapeau": "An intense daily life, many demands on your time: what if you took the time to slow down? You keep everything running, and you feel like finding your momentum again.",
       "image": "assets/img/chemin-nerveux.webp",
+      "image_position": "center 55%",
       "image_alt": "A participant, eyes closed, breathes beneath the timber frame of the dome",
       "image_caption": "The dome, hoona",
       "signaux": [
@@ -81,6 +82,7 @@
       "titre": "Food and digestive comfort",
       "chapeau": "You would like to explore your eating habits and enjoy eating again. We take the time to talk it through with you, around your plate and your daily rhythm.",
       "image": "assets/img/chemin-digestif.webp",
+      "image_position": "center 55%",
       "image_alt": "A bowl of noodles with vegetables and fresh herbs, served at hoona",
       "image_caption": "The guesthouse kitchen, hoona",
       "signaux": [

@@ -1250,3 +1250,22 @@ html.has-lightbox { overflow: hidden; }
   }
 }
 /* ==================== fin Lot 7 ==================== */
+
+/* ---------- Cadrage photos, 4 déc. 2026 ---------- */
+/* Cadrage photos, 4 déc. 2026 : carte d'article d'Olivia (journal), la tête ne doit plus être coupée. */
+.post-card__media img[src*="olivia"] { object-position: center 15%; }
+/* Cadrage photos, 4 déc. 2026 : bandeau de la consultation sur ordinateur (la règle mobile à 78 % reste en place, elle est sous 56rem). */
+@media (min-width: 56rem) {
+  .plate img[src*="consultation.webp"] { object-position: center 30%; }
+}
+/* Cadrage photos, 4 déc. 2026 : héros de l'accueil sur mobile (la praticienne n'est plus coupée en deux),
+   grille « centre » de a-propos (4/3 sous 60rem) et photo de la FAQ du bon cadeau. */
+@media (max-width: 55.99rem) {
+  .fold__media img, .fold__media video { object-position: 42% center; }
+  .gift-faq__img { object-position: 50% 45%; }
+}
+@media (max-width: 59.99rem) {
+  .space img[src*="espace-workshop-groupe"] { object-position: center 60%; }
+  .space img[src*="dome-yoga"] { object-position: center 65%; }
+  .space img[src*="espace-consultation-bureau"] { object-position: center 35%; }
+}
