@@ -1300,3 +1300,25 @@ html.has-lightbox { overflow: hidden; }
 /* 8. Réservation du séjour : la colonne du récapitulatif ne peut plus dépasser son cadre. */
 .rsv__recap { grid-template-columns: minmax(0, 1fr); }
 /* 9. (retiré : l'intitulé « Persoonlijke opvolging » déborde de quelques pixels dans la marge de la vignette, sans coupure visible ; une césure le rendait moins lisible.) */
+
+/* Journées thématiques : un bloc par thème, la demi-journée puis la journée avec ce qu'elle ajoute (7 déc. 2026) */
+.themes { display: grid; gap: var(--space-2xl); }
+.theme { display: grid; gap: var(--space-lg); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule-strong); }
+.theme:first-child { border-top: 0; padding-top: 0; }
+.theme__title { font-size: var(--text-2xl); font-weight: var(--weight-light); line-height: 1.15; margin: 0 0 var(--space-2xs); }
+.theme__intro .muted { max-width: 60ch; }
+.theme__formules { display: grid; gap: var(--space-md); }
+.formule { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.formule--jour { background: var(--color-paper); box-shadow: inset 0 0 0 1px var(--color-rule-strong); }
+.formule__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2xs) var(--space-sm); }
+.formule__label { margin: 0; white-space: nowrap; font-size: var(--text-sm); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-ink); font-weight: var(--weight-bold); }
+.formule__lead { margin: 0; color: var(--color-ink-2); font-size: var(--text-sm); }
+.formule__list { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.25rem; color: var(--color-ink); }
+.formule__list li { line-height: 1.4; }
+.formule__note { margin: 0; font-size: var(--text-sm); color: var(--color-ink-2); font-style: italic; }
+.formule__foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+.formule:target { outline: 2px solid var(--color-accent-ink); outline-offset: 4px; }
+@media (min-width: 56rem) {
+  .theme { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: start; }
+  .theme__formules { grid-template-columns: 1fr 1fr; }
+}

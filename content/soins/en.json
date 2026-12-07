@@ -200,6 +200,18 @@
             "detox"
           ],
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76440638"
+        },
+        {
+          "nom": "Colon hydrotherapy",
+          "description": "A gentle cleanse of the colon to support elimination and digestive comfort.<br><br>This treatment is carried out only on medical prescription. Contact us by phone or email to schedule your session (please bring your prescription on the day of your visit).",
+          "duree": 90,
+          "prix": 120,
+          "axes": [
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
+          ],
+          "url": "mailto:hello@hoona.life?subject=Colon%20hydrotherapy%20%E2%80%93%20appointment%20request&body=First%20name%3A%0D%0ALast%20name%3A%0D%0APhone%20number%3A%0D%0A%0D%0AYour%20message%3A%0D%0A%0D%0A"
         }
       ]
     },

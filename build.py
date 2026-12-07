@@ -33,7 +33,7 @@ Contenus éditables dans Sveltia CMS (admin/) :
                                Produit <langue>/journal.html (liste), <langue>/journal/<slug>.html (une page par
                                article, données BlogPosting), <langue>/journal.xml (flux RSS). Un article daté dans
                                le futur attend sa date ; `draft: true` le garde hors ligne.
-  content/journees/<langue>.json  les journées et demi-journées (nom, description, prix, lien Acuity par journée)
+  content/journees/<langue>.json  les journées et demi-journées (nom, description, prix, lien Acuity ; en_plus et note pour la journée)
   content/temoignages/<langue>.json  avis Google (texte, auteur, format, séjour) et témoignages vidéo (fichier, affiche,
                                auteur, format, durée) : accueil et page séjours
   content/parcours/<langue>.json les quatre parcours de l'accueil : signaux, étapes conseillées, soins et sessions
@@ -566,6 +566,29 @@ def render_journees(t, lang):
         prix = [i["prix"] for i in c.get("prestations", []) if isinstance(i.get("prix"), (int, float))]
         if prix:
             out["{{JOURNEES_%s_PRIX}}" % key] = {"fr": "%d à %d\u00a0€", "nl": "€\u00a0%d tot €\u00a0%d", "en": "€%d to €%d"}[lang] % (min(prix), max(prix))
+    # Présentation par thème (page Journées) : le nom du thème, puis la demi-journée avec son contenu
+    # et la journée avec ce qu'elle ajoute (champ en_plus, note facultative quand une séance change).
+    cats = load_json(path).get("categories", [])
+    demi_list = next((c for c in cats if c["slug"] == "demi-journees"), {}).get("prestations", [])
+    jour_map = {i.get("nom"): i for c in cats if c["slug"] == "journees" for i in c.get("prestations", [])}
+    def formule(i, label, lead, items, note, jour):
+        li = "".join("<li>%s</li>" % link_products(e(x), lang) for x in items)
+        return ('<article class="formule%s" id="%s-%s"><header class="formule__head"><p class="formule__label">%s</p>%s</header>'
+                '<p class="formule__lead">%s</p><ul class="formule__list">%s</ul>%s'
+                '<footer class="formule__foot">%s%s</footer></article>'
+                % (" formule--jour" if jour else "", "journee" if jour else "demi", slugify(i.get("nom", "")), e(label),
+                   pill(i["duree_txt"], ICON_CLOCK) if i.get("duree_txt") else "", e(lead), li,
+                   '<p class="formule__note">%s</p>' % e(note) if note else "", price_span(i.get("prix"), t, lang), actions(i, t, lang)))
+    themes = []
+    for d in demi_list:
+        j = jour_map.get(d.get("nom"))
+        if not j:
+            continue
+        themes.append('      <div class="theme" id="theme-%s"><div class="theme__intro"><h3 class="theme__title">%s</h3><p class="muted">%s</p></div><div class="theme__formules">%s%s</div></div>'
+                      % (slugify(d["nom"]), e(d["nom"]), link_products(e(d.get("description")), lang),
+                         formule(d, t["jt_demi"], t["jt_demi_lead"], d.get("inclus", []), "", False),
+                         formule(j, t["jt_jour"], t["jt_jour_lead"], j.get("en_plus") or j.get("inclus", []), j.get("note", ""), True)))
+    out["{{JOURNEES_THEMES}}"] = '<div class="themes">\n%s\n    </div>' % "\n".join(themes)
     return out
 
 

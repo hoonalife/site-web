@@ -253,5 +253,9 @@
   "locked_lead": "Pas encore de premier accompagnement ?",
   "locked_cta": "Commencez par un accompagnement",
   "axes_label": "Axes concernés :",
-  "colon": " : "
+  "colon": " : ",
+  "jt_demi": "Demi-journée",
+  "jt_jour": "Journée",
+  "jt_demi_lead": "Deux à trois séances, avec une pause entre chacune.",
+  "jt_jour_lead": "Tout ce que comprend la demi-journée, et en plus :"
 }

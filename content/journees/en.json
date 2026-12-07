@@ -72,7 +72,15 @@
           ],
           "duree_txt": "5 hr 15 of well-being sessions + lunch",
           "prix": 368,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Naturopathy guidance (80 min)",
+            "Targeted massage (60 min)",
+            "Infrared light exposure",
+            "Magnesium salt bath",
+            "Lunch"
+          ],
+          "note": "The targeted massage replaces the half-day's reflexology and sound journey."
         },
         {
           "nom": "Nutrition and digestive comfort",
@@ -87,7 +95,14 @@
           ],
           "duree_txt": "5 hr of well-being sessions + lunch",
           "prix": 431,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Naturopathy guidance (80 min)",
+            "Indiba on the abdomen",
+            "Infrared light exposure",
+            "Lunch"
+          ],
+          "note": "Chi Nei Tsang or reflexology remains your choice, and Indiba on the abdomen is added."
         },
         {
           "nom": "Absolute serenity",
@@ -102,7 +117,13 @@
           ],
           "duree_txt": "4 hr 45 of well-being sessions + lunch",
           "prix": 332,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "A second targeted massage (60 min)",
+            "Infrared light exposure",
+            "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
+            "Lunch"
+          ]
         },
         {
           "nom": "Everyday vitality",
@@ -118,7 +139,14 @@
           ],
           "duree_txt": "5 hr of well-being sessions + lunch",
           "prix": 422,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Naturopathy guidance (80 min)",
+            "Massage (60 min)",
+            "Infrared light exposure",
+            "Lunch"
+          ],
+          "note": "The magnesium salt bath becomes a foot bath."
         }
       ]
     }

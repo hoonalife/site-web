@@ -200,6 +200,18 @@
             "detox"
           ],
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76440638"
+        },
+        {
+          "nom": "Colonhydrotherapie",
+          "description": "Een zachte reiniging van de dikke darm om de afvoer en het spijsverteringscomfort te ondersteunen.<br><br>Deze behandeling wordt uitsluitend op medisch voorschrift uitgevoerd. Neem telefonisch of per e-mail contact met ons op om uw sessie in te plannen (breng uw voorschrift mee op de dag van uw komst).",
+          "duree": 90,
+          "prix": 120,
+          "axes": [
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
+          ],
+          "url": "mailto:hello@hoona.life?subject=Colonhydrotherapie%20%E2%80%93%20afspraak&body=Voornaam%20%3A%0D%0ANaam%20%3A%0D%0ATelefoonnummer%20%3A%0D%0A%0D%0AUw%20bericht%20%3A%0D%0A%0D%0A"
         }
       ]
     },

@@ -200,6 +200,18 @@
             "detox"
           ],
           "url": "https://hoonalife.as.me/schedule/584843fc/category/Soins%2520hoona/appointment/76440638"
+        },
+        {
+          "nom": "Hydrothérapie du côlon",
+          "description": "Un nettoyage doux du côlon pour soutenir l'élimination et le confort digestif.<br><br>Ce soin est réalisé uniquement sur prescription médicale. Contactez-nous par téléphone ou par e-mail pour planifier votre séance (merci de vous munir de votre ordonnance le jour de votre venue).",
+          "duree": 90,
+          "prix": 120,
+          "axes": [
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
+          ],
+          "url": "mailto:hello@hoona.life?subject=Hydroth%C3%A9rapie%20du%20c%C3%B4lon%20%E2%80%93%20prise%20de%20rendez-vous&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A"
         }
       ]
     },

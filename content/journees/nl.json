@@ -72,7 +72,15 @@
           ],
           "duree_txt": "5 u 15 welzijnssessies + lunch",
           "prix": 368,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Naturopathie-begeleiding (1 u 20)",
+            "Specifieke massage (1 u)",
+            "Blootstelling aan infraroodlicht",
+            "Bad met magnesiumzout",
+            "Lunch"
+          ],
+          "note": "De specifieke massage vervangt de reflexologie en de klankreis van de halve dag."
         },
         {
           "nom": "Voeding en spijsverteringscomfort",
@@ -87,7 +95,14 @@
           ],
           "duree_txt": "5 u welzijnssessies + lunch",
           "prix": 431,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Naturopathie-begeleiding (1 u 20)",
+            "Indiba op de buik",
+            "Blootstelling aan infraroodlicht",
+            "Lunch"
+          ],
+          "note": "Chi Nei Tsang of reflexologie blijft je keuze, de Indiba op de buik komt erbij."
         },
         {
           "nom": "Absolute sereniteit",
@@ -102,7 +117,13 @@
           ],
           "duree_txt": "4 u 45 welzijnssessies + lunch",
           "prix": 332,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Een tweede specifieke massage (1 u)",
+            "Blootstelling aan infraroodlicht",
+            "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
+            "Lunch"
+          ]
         },
         {
           "nom": "Dagelijkse vitaliteit",
@@ -118,7 +139,14 @@
           ],
           "duree_txt": "5 u welzijnssessies + lunch",
           "prix": 422,
-          "url": "https://hoonalife.as.me/schedule/584843fc"
+          "url": "https://hoonalife.as.me/schedule/584843fc",
+          "en_plus": [
+            "Naturopathie-begeleiding (1 u 20)",
+            "Massage (1 u)",
+            "Blootstelling aan infraroodlicht",
+            "Lunch"
+          ],
+          "note": "Het bad met magnesiumzout wordt een voetbad."
         }
       ]
     }
