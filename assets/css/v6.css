@@ -1322,3 +1322,19 @@ html.has-lightbox { overflow: hidden; }
   .theme { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: start; }
   .theme__formules { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Fleur des 7 axes : noms hors des cercles (7 déc. 2026) ----------
+   Le cadre du svg passe de 628 à 880 de large : à largeur égale, les cercles rétrécissent de 30 %.
+   Les cadres s'élargissent d'autant là où la mise en page le permet. */
+.flower__figure { max-width: 44rem; }
+.axes-strip .flower__figure { max-width: 30rem; }
+.axes__flower { max-width: 26rem; }
+.axes-bloom__flower { max-width: 28rem; }
+@media (max-width: 55.99rem) { .flower__figure { max-width: 34rem; } }
+@media (min-width: 40rem) and (max-width: 59.99rem) { .axes__flower { max-width: 22rem; } }
+@media (min-width: 60rem) {
+  .axes { grid-template-columns: 26rem minmax(0, 1fr); }
+  .axes-strip .flower__figure { max-width: 36rem; }
+  .axes-bloom { grid-template-columns: minmax(0, 44rem) minmax(0, 1fr); }
+  .axes-bloom__flower { max-width: 44rem; }
+}
