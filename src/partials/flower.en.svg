@@ -1,4 +1,4 @@
-<svg class="flower__svg" viewBox="-40 40 880 720" role="group" aria-label="The 7 hoona vitality axes, arranged as a flower: each circle overlaps its neighbours">
+<svg class="flower__svg" viewBox="-56 43 919 706" role="group" aria-label="The 7 hoona vitality axes, arranged as a flower: each circle overlaps its neighbours">
   <!-- 7 déc. 2026 : noms des axes hors des cercles, dans le prolongement de chaque pétale (cadre élargi).
        Lot 4 : fleur, éclosion, tracé et pulsation. Lueur du centre, onde (un disque à dégradé par pétale, découpé
        par son contour) et tirets lumineux : en display: none partout, sauf sur l'accueil quand [data-fleur-anim]
