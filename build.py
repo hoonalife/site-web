@@ -1510,7 +1510,12 @@ location.replace("%(d)s/index.html");})();</script>
         shutil.copytree(ROOT / lang, DIST / lang)
     # symlinks=False : les médias partagés avec la v2 sont copiés en dur.
     shutil.copytree(ROOT / "assets", DIST / "assets", symlinks=False)
-    for extra in ("_headers", "robots.txt", "sitemap.xml", "llms.txt"):
+    # Page 404 trilingue (ErrorDocument Apache) : chemins absolus, donc hors render_page.
+    _v = re.search(r"hoona\.css\?v=(\d+)", LAYOUT)
+    (ROOT / "404.html").write_text(
+        (SRC / "404.html").read_text(encoding="utf-8").replace("{{V}}", _v.group(1) if _v else "1"),
+        encoding="utf-8")
+    for extra in ("_headers", "robots.txt", "sitemap.xml", "llms.txt", "404.html"):
         if (ROOT / extra).exists():
             shutil.copy2(ROOT / extra, DIST / extra)
     print("dist/ prêt pour la mise en ligne")

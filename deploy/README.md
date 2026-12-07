@@ -1,0 +1,47 @@
+# deploy : fichiers de mise en ligne chez OVH (bascule du 9 décembre 2026)
+
+Ces fichiers ne sont pas copiés par `build.py` dans `dist/` : ils sont posés à la main sur le serveur,
+à la racine de `hoonasite/prod/`, car le rsync du site exclut `.htaccess`, `_headers` et `envoi.php`.
+
+| Fichier | Rôle |
+|---|---|
+| `htaccess-prod` | **Fichier maître.** `.htaccess` de production : https et www canonique, 151 règles (94 adresses du crawl, complément du 28 novembre, `/fr/fr/`, `/node/N`, liens courts, Short.io), URL sans `.html`, 301 de `/` vers `/fr/index.html`, `ErrorDocument 404` et `410` vers `/404.html`, en-têtes de sécurité (HSTS 1 jour, CSP en rapport seulement), fichiers sensibles en 403, cache et compression. |
+| `htaccess-new` | Le même, précédé du bloc de test (mot de passe Basic et `X-Robots-Tag: noindex`) pour new.hoona.life avant la bascule. Regénéré par `make-htaccess-new.sh` : ne pas éditer son corps. |
+| `make-htaccess-new.sh` | Reconstruit `htaccess-new` depuis `htaccess-prod`. |
+| `test-redirections.sh` | Rejoue par curl les cas de `test-redirections.tsv` contre une adresse (`--netrc` par défaut, `-n` sans, `-H` en-têtes, `-q` échecs seulement). |
+| `test-redirections.tsv` | 429 cas : générés depuis `htaccess-prod` par `genere-tests.py`, puis les cas manuels. Ne pas éditer à la main. |
+| `test-cas-manuels.tsv` | Cas écrits à la main (racine, URL sans `.html`, accents, paramètres, 403, 404, 200, deux sauts). |
+| `genere-tests.py` | Génère `test-redirections.tsv`. À relancer après toute modification de `htaccess-prod`. |
+
+## Avant la bascule : test sur new.hoona.life (sur demande de Romuald seulement)
+
+```bash
+ssh -i ~/.ssh/hoona_ovh jaluzid@ssh.cluster100.hosting.ovh.net 'cp hoonasite/prod/.htaccess hoonasite/prod/.htaccess.bak-$(date +%Y%m%d-%H%M)'
+scp -i ~/.ssh/hoona_ovh deploy/htaccess-new jaluzid@ssh.cluster100.hosting.ovh.net:hoonasite/prod/.htaccess
+deploy/test-redirections.sh -H https://new.hoona.life        # identifiant lu par curl dans ~/.netrc
+```
+Retour arrière : remettre `.htaccess.bak-…` à la place de `.htaccess`.
+
+## Le jour J, après le changement de dossier racine chez OVH
+
+```bash
+ssh -i ~/.ssh/hoona_ovh jaluzid@ssh.cluster100.hosting.ovh.net 'cp hoonasite/prod/.htaccess hoonasite/prod/.htaccess.bak-bascule'
+scp -i ~/.ssh/hoona_ovh deploy/htaccess-prod jaluzid@ssh.cluster100.hosting.ovh.net:hoonasite/prod/.htaccess
+deploy/test-redirections.sh -n -H https://www.hoona.life
+deploy/test-redirections.sh -n -f deploy/test-bascule.tsv https://www.hoona.life   # apex et http, voir ci-dessous
+```
+Puis, à J+7, J+14 et J+30 : monter `max-age` de HSTS (604800, 2592000, 31536000) et passer la CSP en mode bloquant si la console du navigateur ne signale rien.
+
+## Test local (sans serveur distant)
+
+L'Apache de macOS (`/usr/sbin/httpd`) sert `dist/` avec `htaccess-prod` et un en-tête `X-Forwarded-Proto: https`
+qui simule la terminaison TLS d'OVH (voir le relevé du 7 décembre dans `lot5-19-nov/ovh-releve-3-dec.md`).
+Le 7 décembre 2026 : 429 cas sur 429 réussis, variante `htaccess-new` vérifiée (401 sans identifiant, 200 et noindex avec).
+
+## Décisions prises dans ces fichiers
+
+- Hôte canonique `www.hoona.life` ; `/` et `/index.html` en 301 vers `/fr/index.html`.
+- Une seule page 404 trilingue (`/404.html`, générée depuis `src/404.html`), chemins absolus ; le 410 affiche la même page.
+- Liens courts proposés le 28 novembre (`/journees`, `/parcours`, `/gongs`, `/entreprises`, `/journal`, `/reserver`) laissés en commentaire, à valider.
+- Les trois PDF de l'ancien site non repris répondent 410 (règle conditionnelle prête si on les ajoute dans `assets/docs/`).
+- `/simulations/` n'est pas bloqué en 403 : le dossier sert aux relectures de Romuald ; il n'est pas dans `dist/`.

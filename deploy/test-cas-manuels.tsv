@@ -1,0 +1,73 @@
+# Cas écrits à la main : motifs génériques du .htaccess, adresses sans .html, 403, 404, 200.
+# Colonne 4 facultative : « 2sauts » quand la cible est elle-même une redirection (deux sauts voulus).
+# Racine, /index.html et accueils de langue
+/	301	/fr/index.html
+/index.html	301	/fr/index.html
+/fr	301	/fr/index.html
+/fr/	301	/fr/index.html
+/nl	301	/nl/index.html
+/en/	301	/en/index.html
+# Adresses sans .html (URL propres) et barre finale
+/fr/soins	301	/fr/soins.html
+/en/journal	301	/en/journal.html
+/fr/journal/	301	/fr/journal.html
+/fr/journal/la-premiere-detox	301	/fr/journal/la-premiere-detox.html
+/fr/soins/	301	/fr/soins	2sauts
+/fr/parcours-epuisement	301	/fr/parcours-epuisement.html
+/fr/chemin-epuisement.html	301	/fr/parcours-epuisement.html
+# Casse, accents encodés, paramètres conservés
+/fr/Soins-Consultations	301	/fr/soins.html
+/fr/sejours-experiences/	301	/fr/sejours.html
+/fr/sejours-experiences?utm_source=test&gclid=1	301	/fr/sejours.html?utm_source=test&gclid=1
+/fr/politique-de-confidentialit%c3%a9	301	/fr/confidentialite.html
+/fr/politique-de-confidentialité	301	/fr/confidentialite.html
+/fr/politique-de-confidentialite	301	/fr/confidentialite.html
+/fr/clauses-de-non-responsabililit%C3%A9	301	/fr/non-responsabilite.html
+# Doubles préfixes et nœuds (règles générales)
+/fr/fr/node/3	301	/fr/node/3	2sauts
+/en/en/about	301	/en/about	2sauts
+/fr/fr/retraites	301	/fr/retraites	2sauts
+/fr/node/999	410	-
+/en/node/61	410	-
+/node/999	410	-
+/node/7	410	-
+/en/node/76	410	-
+/en/node/78	410	-
+# Fichiers Drupal, PDF absents, restes de Drupal
+/sites/default/files/2026-02/soin%20hoona.jpg	410	-
+/sites/default/files/2025-10/Olivia.pdf	410	-
+/sites/default/files/2025-04/hoona-charte-deontologique.pdf	301	/assets/docs/hoona-charte-deontologique-avril-2025.pdf
+/user/login	410	-
+/fr/user/login	410	-
+/admin	410	-
+/en/admin/content	410	-
+/api/x	410	-
+/core/misc/drupal.js	410	-
+/themes/hoona/logo.svg	410	-
+# Fichiers sensibles : 403
+/.git/HEAD	403	-
+/README.md	403	-
+/_headers	403	-
+/build.py	403	-
+/src/layout.html	403	-
+/content/x.json	403	-
+/.htaccess	403	-
+# Pages existantes : 200
+/fr/index.html	200	-
+/nl/index.html	200	-
+/en/index.html	200	-
+/fr/sejours.html	200	-
+/fr/conditions-generales.html	200	-
+/en/confidentialite.html	200	-
+/sitemap.xml	200	-
+/robots.txt	200	-
+/llms.txt	200	-
+/fr/journal.xml	200	-
+/en/journal.xml	200	-
+/404.html	200	-
+/assets/docs/hoona-charte-deontologique-avril-2025.pdf	200	-
+# Inexistant : 404 (page 404.html servie par ErrorDocument)
+/fr/page-inexistante	404	-
+/nl/conditions-generales.html	404	-
+/meta.json	404	-
+/wp-login.php	404	-

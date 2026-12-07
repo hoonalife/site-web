@@ -1,0 +1,9 @@
+# Cas à rejouer APRÈS la bascule seulement (apex et http ne se testent pas sur new.hoona.life).
+http://hoona.life/	301	https://www.hoona.life/
+http://www.hoona.life/	301	https://www.hoona.life/
+https://hoona.life/	301	https://www.hoona.life/
+https://hoona.life/fr/sejours.html	301	https://www.hoona.life/fr/sejours.html
+http://hoona.life/fr/sejours-experiences	301	https://www.hoona.life/fr/sejours-experiences	2sauts
+https://www.hoona.life/	301	/fr/index.html
+https://www.hoona.life/fr/sejours-experiences	301	/fr/sejours.html
+https://www.hoona.life/sitemap.xml	200	-
