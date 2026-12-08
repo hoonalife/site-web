@@ -176,7 +176,7 @@ if ($form === 'newsletter') {
 /* ---------- Contact ---------- */
 if ($form === 'contact') {
     $nom = champ('nom', 120);
-    $sujets = ['sejour' => 'Un séjour immersif', 'experience' => "Une expérience d'une demi-journée", 'soin' => 'Un soin ou une consultation',
+    $sujets = ['sejour' => 'Un séjour immersif', 'experience' => "Une expérience d'une demi-journée", 'soin' => 'Une séance ou un accompagnement',
                'session' => 'Une session collective', 'cadeau' => 'Un bon cadeau', 'entreprise' => 'Un projet pour une entreprise ou une équipe', 'autre' => 'Autre chose'];
     $sujet = $sujets[champ('sujet', 40)] ?? champ('sujet', 80);
     $message = champ('message', 5000);
@@ -227,7 +227,7 @@ if ($form === 'reservation-sejour') {
     $eur = fn(string $k) => ($v = champ($k, 20)) === '' ? '' : $v . ' €';
     $recap = ['Séjour' => champ('sejour_libelle', 200) ?: champ('sejour', 80), 'Chambre' => champ('chambre_libelle', 120) ?: champ('chambre', 40),
               'Personnes' => champ('personnes', 5), 'Prix par personne' => $eur('prix_par_personne'), 'Total' => $eur('total'),
-              'Acompte (30 %)' => $eur('acompte'), 'Solde' => $eur('solde')];
+              'Montant à régler à la réservation' => $eur('acompte'), 'Solde' => in_array(champ('solde', 20), ['', '0'], true) ? '' : $eur('solde')];
     $lignes = $recap + ['Prénom' => $prenom, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Message' => champ('message', 5000),
               'Conditions acceptées' => 'oui', 'Lettre hoona' => $lettre ? 'oui' : 'non', 'Page' => champ('page', 200),
               'utm_source' => champ('utm_source', 100), 'utm_medium' => champ('utm_medium', 100), 'utm_campaign' => champ('utm_campaign', 100),
@@ -237,7 +237,7 @@ if ($form === 'reservation-sejour') {
         repondre(false, 502);
     }
     courriel($cfg, ['email' => $email, 'name' => "$prenom $nom"], $prefixe . 'hoona : votre demande de réservation',
-             page_html('<p>Bonjour ' . h($prenom) . ',</p><p>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement de l\'acompte.</p>'
+             page_html('<p>Bonjour ' . h($prenom) . ',</p><p>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement du séjour.</p>'
                        . tableau($recap) . $signature), $equipe);
     if ($lettre) inscrire($cfg, $email, 'fr');
     repondre(true, 200, '/fr/merci-sejour.html');
