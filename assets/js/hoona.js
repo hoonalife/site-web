@@ -596,9 +596,11 @@
     }
   }
 
-  /* ---------- Formulaires en démonstration (aucun envoi réel) ---------- */
-  [].forEach.call(document.querySelectorAll("form[data-demo]"), function (form) {
+  /* ---------- Formulaires : envoi réel vers /envoi.php (data-send), ou démonstration (data-demo) ---------- */
+  var formStart = Date.now();
+  [].forEach.call(document.querySelectorAll("form[data-send], form[data-demo]"), function (form) {
     var out = form.querySelector(".form__status");
+    var live = form.hasAttribute("data-send");
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var firstBad = null;
@@ -612,11 +614,26 @@
       if (firstBad) { firstBad.focus(); return; }
       var btn = form.querySelector("[type=submit]");
       btn.setAttribute("data-state", "loading"); btn.disabled = true;
-      window.setTimeout(function () {
+      if (out) { out.removeAttribute("data-state"); out.textContent = ""; }
+      var ok = function () {
         btn.removeAttribute("data-state"); btn.disabled = false;
+        var next = form.getAttribute("data-thanks");
+        if (next) { window.location.href = next; return; }
         form.reset();
         if (out) { out.setAttribute("data-state", "success"); out.textContent = form.getAttribute("data-success") || T.thanks; }
-      }, 600);
+      };
+      var ko = function () {
+        btn.removeAttribute("data-state"); btn.disabled = false;
+        if (out) { out.setAttribute("data-state", "error"); out.textContent = T.send_error; }
+        else { window.alert(T.send_error); }
+      };
+      if (!live || window.location.protocol === "file:") { window.setTimeout(ok, 600); return; }
+      var data = new FormData(form);
+      data.set("ms", String(Date.now() - formStart));
+      data.set("page", window.location.pathname);
+      fetch(form.getAttribute("action") || "/envoi.php", { method: "POST", body: data, headers: { "Accept": "application/json" }, credentials: "same-origin" })
+        .then(function (r) { return r.json().then(function (j) { if (r.ok && j && j.ok) ok(); else ko(); }); })
+        .catch(ko);
     });
   });
 

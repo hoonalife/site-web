@@ -72,6 +72,7 @@
     "bad_email": "Please check the email address (e.g. name@domain.com).",
     "required": "We need this to get back to you.",
     "thanks": "Thank you, we've got it.",
+    "send_error": "Sending failed. Please try again, or write to us at hello@hoona.life.",
     "prefill": "Hello, I would like to book the immersive retreat starting on ",
     "session_one": "session",
     "session_many": "sessions",

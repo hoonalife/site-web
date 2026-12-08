@@ -72,6 +72,7 @@
     "bad_email": "Vérifiez l'adresse e-mail (exemple : prenom@domaine.be).",
     "required": "Ce champ est nécessaire pour vous répondre.",
     "thanks": "Merci, c'est noté.",
+    "send_error": "L'envoi n'a pas abouti. Réessayez, ou écrivez-nous à hello@hoona.life.",
     "prefill": "Bonjour, je souhaite réserver le séjour immersif qui commence le ",
     "session_one": "session",
     "session_many": "sessions",

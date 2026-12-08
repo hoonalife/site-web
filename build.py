@@ -1533,7 +1533,7 @@ location.replace("%(d)s/index.html");})();</script>
     (ROOT / "404.html").write_text(
         (SRC / "404.html").read_text(encoding="utf-8").replace("{{V}}", _v.group(1) if _v else "1"),
         encoding="utf-8")
-    for extra in ("_headers", "robots.txt", "sitemap.xml", "llms.txt", "404.html"):
+    for extra in ("_headers", "robots.txt", "sitemap.xml", "llms.txt", "404.html", "envoi.php"):
         if (ROOT / extra).exists():
             shutil.copy2(ROOT / extra, DIST / extra)
     print("dist/ prêt pour la mise en ligne")

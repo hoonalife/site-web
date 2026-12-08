@@ -230,7 +230,10 @@ try{if(localStorage.getItem("hoona-banner")==="closed"){d.className+=" is-banner
     <section class="letter" aria-labelledby="letter-title">
       <h2 id="letter-title">{{t:letter_title}}</h2>
       <p>{{t:letter_text}}</p>
-      <form data-demo novalidate>
+      <form data-send action="/envoi.php" method="post" novalidate>
+        <input type="hidden" name="form-name" value="newsletter">
+        <input type="hidden" name="langue" value="{{LANG}}">
+        <p class="visually-hidden" aria-hidden="true"><input name="site" tabindex="-1" autocomplete="off" aria-label="site"></p>
         <label class="visually-hidden" for="letter-email">{{t:letter_label}}</label>
         <div class="letter__row">
           <input class="field" id="letter-email" name="email" type="email" autocomplete="email" placeholder="{{t:letter_label}}" required>

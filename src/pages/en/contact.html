@@ -14,7 +14,10 @@ nav:
   <div class="wrap retreat">
     <div>
       <h2 id="form-title" style="font-size:var(--text-xl);margin-bottom:var(--space-lg)">Your request</h2>
-      <form class="form" data-demo novalidate data-success="Thank you, your request is on its way. We will get back to you very soon.">
+      <form class="form" data-send action="/envoi.php" method="post" novalidate data-success="Thank you, your request is on its way. We will get back to you very soon.">
+        <input type="hidden" name="form-name" value="contact">
+        <input type="hidden" name="langue" value="en">
+        <p class="visually-hidden" aria-hidden="true"><label>Leave this field empty <input name="site" tabindex="-1" autocomplete="off"></label></p>
         <div>
           <label for="c-sujet">Your request is about</label>
           <select class="field" id="c-sujet" name="sujet" required aria-describedby="c-sujet-err">
