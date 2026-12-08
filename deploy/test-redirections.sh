@@ -10,6 +10,7 @@
 #             ou http://localhost:8081). Un slash final est retiré.
 #   -f FICHIER  fichier de règles (défaut : test-redirections.tsv à côté du script)
 #   -n        n'envoie pas --netrc (test local sans mot de passe)
+#   -p        site protégé sans identifiant : un 200 attendu est accepté en 401
 #   -H        vérifie aussi les en-têtes de sécurité sur BASE/fr/index.html
 #   -q        n'affiche que les FAIL et le résumé
 #
@@ -37,6 +38,7 @@ set -u
 
 CANON="https://www.hoona.life"
 NETRC="--netrc"
+PROT=0
 HDR=0
 QUIET=0
 TSV=""
@@ -46,9 +48,10 @@ usage() {
   exit 2
 }
 
-while getopts "nf:Hqh" opt; do
+while getopts "npf:Hqh" opt; do
   case "$opt" in
     n) NETRC="" ;;
+    p) PROT=1 ;;
     f) TSV="$OPTARG" ;;
     H) HDR=1 ;;
     q) QUIET=1 ;;
@@ -101,6 +104,7 @@ while IFS=$'\t' read -r path code want extra || [ -n "${path:-}" ]; do
   case "$path" in ''|'#'*) continue ;; esac
   TOTAL=$((TOTAL + 1))
   [ -n "$want" ] || want="-"
+  if [ "$PROT" -eq 1 ] && [ "$code" = "200" ]; then code="401"; fi
 
   case "$path" in
     http://*|https://*) url="$path" ;;
@@ -137,6 +141,7 @@ while IFS=$'\t' read -r path code want extra || [ -n "${path:-}" ]; do
             tc="$(target_code "$want")"
             # Colonne 4 « 2sauts » : la cible est elle-même une redirection voulue (301 accepté).
             if [ "$extra" = "2sauts" ] && [ "$tc" = "301" ]; then tc="200"; fi
+            if [ "$PROT" -eq 1 ] && [ "$tc" = "401" ]; then tc="200"; fi
             if [ "$tc" != "200" ]; then
               bad "cible $want répond $tc ($path)"
               continue
