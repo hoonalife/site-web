@@ -5,7 +5,7 @@
       "nom": "Mouvement",
       "intro": "Bouger, renforcer le corps et cultiver la vitalité dans une énergie de groupe.",
       "image": "assets/img/sessions-mouvement.webp",
-      "image_position": "center 18%",
+      "image_position": "center 20%",
       "image_caption": "Le parc de Tervuren",
       "sessions": [
         {
@@ -132,7 +132,7 @@
       "nom": "Yoga",
       "intro": "Plusieurs approches pour répondre à vos besoins de souplesse, de force, de détente ou d'éveil intérieur. Chaque yoga existe aussi en session individuelle.",
       "image": "assets/img/dome-repos.webp",
-      "image_position": "center 62%",
+      "image_position": "center 70%",
       "image_caption": "Le dôme",
       "sessions": [
         {

@@ -329,6 +329,23 @@ def anchor_chips(cats, key, t):
     return "\n      ".join('<a class="tab" href="#%s">%s<span class="count">%d</span></a>' % (e(c["slug"]), e(c["nom"]), len(c.get(key, []))) for c in cats)
 
 
+
+def webp_size(rel):
+    """Largeur et hauteur d'un WebP (VP8, VP8L ou VP8X) pour les attributs width/height ; (1600, 900) si illisible."""
+    try:
+        d = (ROOT / rel).read_bytes()[:30]
+        k = d[12:16]
+        if k == b"VP8 ":
+            return int.from_bytes(d[26:28], "little") & 0x3FFF, int.from_bytes(d[28:30], "little") & 0x3FFF
+        if k == b"VP8L":
+            b = d[21:25]
+            return 1 + (((b[1] & 0x3F) << 8) | b[0]), 1 + (((b[3] & 0xF) << 10) | (b[2] << 2) | ((b[1] & 0xC0) >> 6))
+        if k == b"VP8X":
+            return 1 + int.from_bytes(d[24:27], "little"), 1 + int.from_bytes(d[27:30], "little")
+    except Exception:
+        pass
+    return 1600, 900
+
 def cat_head(c, note=""):
     """L'en-tête d'une catégorie : bandeau photo avec le titre en réserve et une légende, puis l'intro ; sans photo, titre et intro.
     `note` : une phrase facultative sous l'intro (les soins réservés après consultation)."""
@@ -339,9 +356,10 @@ def cat_head(c, note=""):
     # La photo porte seulement le titre de la rubrique (la légende `image_caption` n'est plus affichée, 17 nov. 2026).
     # `image_position` (facultatif, ex. "center 62%") : point de cadrage quand la photo est recadrée en bandeau.
     pos = ' style="object-position:%s"' % e(c["image_position"]) if c.get("image_position") else ""
-    return ('      <figure class="cat-plate"><img src="%s" alt="" width="1600" height="900" loading="lazy" decoding="async"%s>'
+    w, h = webp_size(c["image"].lstrip("/"))
+    return ('      <figure class="cat-plate"><img src="%s" alt="" width="%d" height="%d" loading="lazy" decoding="async"%s>'
             '<figcaption><h2 id="h-%s">%s</h2></figcaption></figure>\n      <p class="cat-intro">%s</p>\n%s'
-            % (e(c["image"].lstrip("/")), pos, e(c["slug"]), e(c["nom"]), e(c.get("intro")), note))
+            % (e(c["image"].lstrip("/")), w, h, pos, e(c["slug"]), e(c["nom"]), e(c.get("intro")), note))
 
 
 ICON_CLOCK = '<svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>'

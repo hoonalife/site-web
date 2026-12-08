@@ -5,7 +5,7 @@
       "nom": "Movement",
       "intro": "Move, strengthen the body and build vitality in the energy of a group.",
       "image": "assets/img/sessions-mouvement.webp",
-      "image_position": "center 18%",
+      "image_position": "center 20%",
       "image_caption": "Tervuren park",
       "sessions": [
         {
@@ -126,7 +126,7 @@
       "nom": "Yoga",
       "intro": "Several approaches for flexibility, strength, relaxation or inner awakening. Each yoga style is also available as an individual session.",
       "image": "assets/img/dome-repos.webp",
-      "image_position": "center 62%",
+      "image_position": "center 70%",
       "image_caption": "The dome",
       "sessions": [
         {

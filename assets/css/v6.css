@@ -1338,3 +1338,10 @@ html.has-lightbox { overflow: hidden; }
   .axes-bloom { grid-template-columns: minmax(0, 44rem) minmax(0, 1fr); }
   .axes-bloom__flower { max-width: 44rem; }
 }
+
+/* ---------- Sessions collectives (8 déc. 2026) : les quatre photos sont des portraits, les bandeaux étaient trop bas
+   et coupaient les visages. Hero plus haut sur ordinateur, bandeaux de rubrique plus hauts partout. ---------- */
+[data-page="sessions"] .cat-plate img { height: clamp(16rem, 48vh, 30rem); }
+@media (min-width: 56rem) {
+  [data-page="sessions"] .plate img { height: min(78vh, 44rem); }
+}
