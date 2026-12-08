@@ -354,14 +354,14 @@ RewriteRule ^(fr|en|nl)/(.+)/$ https://%{HTTP_HOST}/$1/$2 [R=301,L]
 </IfModule>
 
 # ---------------------------------------------------------------------
-# 11. Polices TWK Lausanne pour les formulaires Tally (forms.hoona.life)
+# 11. Polices TWK Lausanne pour les formulaires Tally (forms.hoona.life) et l'agenda Acuity (hoonalife.as.me, app.acuityscheduling.com)
 #     Les woff2 de /assets/fonts/ peuvent être chargés par forms.hoona.life (formulaires publics)
 #     et par tally.so (éditeur et aperçu, pour l'admin). Aucune autre origine : pas de "*".
 #     X-Robots-Tag : les fichiers de police ne sont jamais indexés.
 #     Ne pas bloquer /assets/fonts/ dans robots.txt : Google ne verrait plus le noindex.
 # ---------------------------------------------------------------------
 <IfModule mod_setenvif.c>
-  SetEnvIf Origin "^https://(forms\.hoona\.life|tally\.so)$" HOONA_FONT_ORIGIN=$0
+  SetEnvIf Origin "^https://(forms\.hoona\.life|tally\.so|hoonalife\.as\.me|app\.acuityscheduling\.com)$" HOONA_FONT_ORIGIN=$0
 </IfModule>
 <IfModule mod_headers.c>
   <FilesMatch "\.(woff2?|ttf|otf)$">
