@@ -336,3 +336,21 @@ RewriteRule ^(fr|en|nl)/(.+)/$ /$1/$2 [R=301,L]
   ExpiresByType text/plain "access plus 1 hour"
   ExpiresByType application/json "access plus 1 hour"
 </IfModule>
+
+# ---------------------------------------------------------------------
+# 11. Polices TWK Lausanne pour les formulaires Tally (forms.hoona.life)
+#     Les woff2 de /assets/fonts/ peuvent être chargés par forms.hoona.life (formulaires publics)
+#     et par tally.so (éditeur et aperçu, pour l'admin). Aucune autre origine : pas de "*".
+#     X-Robots-Tag : les fichiers de police ne sont jamais indexés.
+#     Ne pas bloquer /assets/fonts/ dans robots.txt : Google ne verrait plus le noindex.
+# ---------------------------------------------------------------------
+<IfModule mod_setenvif.c>
+  SetEnvIf Origin "^https://(forms\.hoona\.life|tally\.so)$" HOONA_FONT_ORIGIN=$0
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2?|ttf|otf)$">
+    Header always set Access-Control-Allow-Origin "%{HOONA_FONT_ORIGIN}e" env=HOONA_FONT_ORIGIN
+    Header always merge Vary "Origin"
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
+</IfModule>

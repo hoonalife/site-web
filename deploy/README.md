@@ -45,3 +45,11 @@ Le 7 décembre 2026 : 429 cas sur 429 réussis, variante `htaccess-new` vérifi�
 - Liens courts proposés le 28 novembre (`/journees`, `/parcours`, `/gongs`, `/entreprises`, `/journal`, `/reserver`) laissés en commentaire, à valider.
 - Les trois PDF de l'ancien site non repris répondent 410 (règle conditionnelle prête si on les ajoute dans `assets/docs/`).
 - `/simulations/` n'est pas bloqué en 403 : le dossier sert aux relectures de Romuald ; il n'est pas dans `dist/`.
+
+### Lancer l'Apache local (8 décembre 2026)
+
+`deploy/httpd-local.conf.example` est la configuration utilisée : remplacer `__DOSSIER__` par un dossier de travail
+qui contient `docroot/` (copie de `dist/` avec `htaccess-prod` renommé en `.htaccess`) et `logs/`, puis
+`/usr/sbin/httpd -f <conf> -k start`, `deploy/test-redirections.sh -n -q http://127.0.0.1:8082`, et `-k stop`.
+Le 8 décembre : 429 sur 429 après l'ajout de la section 11 (polices TWK Lausanne pour Tally), et le script
+`test-polices.sh` du dossier Drive « 2026-12 Police TWK Tally » passe en local (40 OK, origine étrangère refusée, tally.so autorisé).
