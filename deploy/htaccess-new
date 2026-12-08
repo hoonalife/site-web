@@ -215,13 +215,13 @@ RewriteRule ^(stays|retreat|retreat-list)/?$ /en/sejours.html [R=301,L,NC]
 RewriteRule ^careofferings/?$ /en/soins.html [R=301,L,NC]
 RewriteRule ^(groupsessions|course-2)/?$ /en/sessions.html [R=301,L,NC]
 RewriteRule ^social/?$ https://linktr.ee/hoona.life [R=301,L,NC]
-# Liens courts proposés le 28 nov. pour les prochaines communications, À VALIDER par Romuald avant activation :
-# RewriteRule ^journees/?$ /fr/journees.html [R=301,L,NC]
-# RewriteRule ^parcours/?$ /fr/index.html#parcours [R=301,L,NC,NE]
-# RewriteRule ^gongs/?$ /fr/bain-de-gongs.html [R=301,L,NC]
-# RewriteRule ^entreprises/?$ /fr/entreprises.html [R=301,L,NC]
-# RewriteRule ^journal/?$ /fr/journal.html [R=301,L,NC]
-# RewriteRule ^reserver/?$ /fr/reserver-sejour.html [R=301,L,NC]
+# Liens courts pour les communications, proposés le 28 nov., activés par Romuald le 8 déc. 2026 :
+RewriteRule ^journees/?$ /fr/journees.html [R=301,L,NC]
+RewriteRule ^parcours/?$ /fr/index.html#parcours [R=301,L,NC,NE]
+RewriteRule ^gongs/?$ /fr/bain-de-gongs.html [R=301,L,NC]
+RewriteRule ^entreprises/?$ /fr/entreprises.html [R=301,L,NC]
+RewriteRule ^journal/?$ /fr/journal.html [R=301,L,NC]
+RewriteRule ^reserver/?$ /fr/reserver-sejour.html [R=301,L,NC]
 
 # 6d. Pages légales (anciennes adresses FR, EN et sans préfixe)
 RewriteRule ^en/cookie-policy/?$ /en/cookies.html [R=301,L,NC]

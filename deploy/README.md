@@ -42,7 +42,7 @@ Le 7 décembre 2026 : 429 cas sur 429 réussis, variante `htaccess-new` vérifi�
 
 - Hôte canonique `www.hoona.life` ; `/` et `/index.html` en 301 vers `/fr/index.html`.
 - Une seule page 404 trilingue (`/404.html`, générée depuis `src/404.html`), chemins absolus ; le 410 affiche la même page.
-- Liens courts proposés le 28 novembre (`/journees`, `/parcours`, `/gongs`, `/entreprises`, `/journal`, `/reserver`) laissés en commentaire, à valider.
+- Liens courts proposés le 28 novembre (`/journees`, `/parcours`, `/gongs`, `/entreprises`, `/journal`, `/reserver`) activés le 8 décembre sur décision de Romuald, actifs dès la bascule.
 - Les trois PDF de l'ancien site non repris répondent 410 (règle conditionnelle prête si on les ajoute dans `assets/docs/`).
 - `/simulations/` n'est pas bloqué en 403 : le dossier sert aux relectures de Romuald ; il n'est pas dans `dist/`.
 
