@@ -206,7 +206,7 @@ def main():
                 continue
             path = "/" + s
             if code == "301":
-                t = target
+                t = target.replace("https://%{HTTP_HOST}", "")
                 for idx, val in g.items():
                     t = t.replace("$%d" % (idx + 1), val)
                 if "$" in t:

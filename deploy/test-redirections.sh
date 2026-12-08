@@ -71,11 +71,18 @@ if [ ! -r "$TSV" ]; then
 fi
 
 # Met en minuscules le schéma et l'hôte d'une URL absolue (le reste est inchangé).
+# Apache local : le TLS est simule (X-Forwarded-Proto), les Location sortent en https
+# alors que BASE est en http ; on ramene https://hote-de-base a http://hote-de-base.
 norm() {
-  printf '%s\n' "$1" | awk '{
+  printf '%s\n' "$1" | awk -v base="$BASE" '{
     if (match($0, /^[A-Za-z][A-Za-z0-9+.-]*:\/\/[^\/]*/)) {
-      print tolower(substr($0, 1, RLENGTH)) substr($0, RLENGTH + 1)
-    } else print
+      $0 = tolower(substr($0, 1, RLENGTH)) substr($0, RLENGTH + 1)
+    }
+    if (base ~ /^http:\/\//) {
+      h = substr(base, 8); sub(/\/.*$/, "", h)
+      if (index($0, "https://" h) == 1) $0 = "http://" substr($0, 9)
+    }
+    print
   }'
 }
 
