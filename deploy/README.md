@@ -16,16 +16,17 @@ Ces fichiers ne sont pas copiés par `build.py` dans `dist/` : ils sont posés �
 ## Avant la bascule : test sur new.hoona.life (sur demande de Romuald seulement)
 
 ```bash
-ssh -i ~/.ssh/hoona_ovh jaluzid@ssh.cluster100.hosting.ovh.net 'cp hoonasite/prod/.htaccess hoonasite/prod/.htaccess.bak-$(date +%Y%m%d-%H%M)'
+ssh -i ~/.ssh/hoona_ovh jaluzid@ssh.cluster100.hosting.ovh.net 'cp -p hoonasite/prod/.htaccess hoonasite/prive/sauvegardes/prod.htaccess.$(date +%Y%m%d-%H%M)'
 scp -i ~/.ssh/hoona_ovh deploy/htaccess-new jaluzid@ssh.cluster100.hosting.ovh.net:hoonasite/prod/.htaccess
 deploy/test-redirections.sh -H https://new.hoona.life        # identifiant lu par curl dans ~/.netrc
 ```
-Retour arrière : remettre `.htaccess.bak-…` à la place de `.htaccess`.
+Retour arrière : remettre la copie de `hoonasite/prive/sauvegardes/` à la place de `.htaccess`.
+Les copies vont dans `prive/sauvegardes/`, jamais dans `prod/` : le rsync de `dist/` avec `--delete` y efface tout fichier absent de `dist/` (constaté le 8 décembre, `.htaccess.bak-2026-12-08` supprimé par le dépôt des formulaires).
 
 ## Le jour J, après le changement de dossier racine chez OVH
 
 ```bash
-ssh -i ~/.ssh/hoona_ovh jaluzid@ssh.cluster100.hosting.ovh.net 'cp hoonasite/prod/.htaccess hoonasite/prod/.htaccess.bak-bascule'
+ssh -i ~/.ssh/hoona_ovh jaluzid@ssh.cluster100.hosting.ovh.net 'cp -p hoonasite/prod/.htaccess hoonasite/prive/sauvegardes/prod.htaccess.avant-bascule'
 scp -i ~/.ssh/hoona_ovh deploy/htaccess-prod jaluzid@ssh.cluster100.hosting.ovh.net:hoonasite/prod/.htaccess
 deploy/test-redirections.sh -n -H https://www.hoona.life
 deploy/test-redirections.sh -n -f deploy/test-bascule.tsv https://www.hoona.life   # apex et http, voir ci-dessous
