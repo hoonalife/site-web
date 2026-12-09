@@ -1357,3 +1357,10 @@ html.has-lightbox { overflow: hidden; }
 .offer-aside p { margin: 0; max-width: 64ch; }
 .offer-aside__meta { white-space: nowrap; color: var(--color-ink-2); }
 .offer-aside .link { font-size: var(--text-sm); }
+
+/* Journées (9 déc. 2026) : la photo de tête est un portrait pris par une embrasure, sujet au centre.
+   Dans le bandeau de 520 px elle coupait les têtes : le bandeau prend la proportion de la zone utile
+   (les trois participantes assises), plafonné à 82 % de la hauteur d'écran. Mobile inchangé (4/3). */
+@media (min-width: 56rem) {
+  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 1158 / 560; max-height: min(82vh, 52rem); }
+}
