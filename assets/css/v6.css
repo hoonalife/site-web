@@ -1366,12 +1366,12 @@ html.has-lightbox { overflow: hidden; }
   [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 18 / 7; max-height: min(84vh, 54rem); }
 }
 
-/* Échange découverte (10 déc. 2026) : « Je choisis mon créneau : » précède les deux boutons (en visio, au centre hoona).
+/* Échange découverte (9 déc. 2026) : « Je choisis mon créneau : » précède les deux boutons (en visio, au centre hoona).
    Sur la même ligne quand la place le permet, sur sa propre ligne sur petit écran. */
 .actions__lead { font-weight: 500; }
 @media (max-width: 39.99rem) { .actions__lead { flex-basis: 100%; } }
 
-/* Encadré d'appel (10 déc. 2026, page journées) : une question, une phrase et le téléphone en bouton, pour que
+/* Encadré d'appel (9 déc. 2026, page journées) : une question, une phrase et le téléphone en bouton, pour que
    la réservation par téléphone se voie. Le bouton passe sous le texte quand la place manque. */
 .callout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md) var(--space-lg); margin-top: var(--space-xl); padding: var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-2); }
 .callout__text { flex: 1 1 20rem; display: grid; gap: var(--space-2xs); }
