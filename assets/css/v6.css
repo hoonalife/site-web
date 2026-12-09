@@ -1358,9 +1358,9 @@ html.has-lightbox { overflow: hidden; }
 .offer-aside__meta { white-space: nowrap; color: var(--color-ink-2); }
 .offer-aside .link { font-size: var(--text-sm); }
 
-/* Journées (9 déc. 2026) : la photo de tête est un portrait pris par une embrasure, sujet au centre.
-   Dans le bandeau de 520 px elle coupait les têtes : le bandeau prend la proportion de la zone utile
-   (les trois participantes assises), plafonné à 82 % de la hauteur d'écran. Mobile inchangé (4/3). */
+/* Journées (9 déc. 2026) : la photo de tête est recadrée sur l'ouverture de la porte (journee-pratique-large.webp,
+   1000 × 880) pour que la scène remplisse la largeur, sans les pans blancs de l'embrasure. Le bandeau de cette
+   page est un peu plus haut que les 520 px communs, plafonné à 82 % de la hauteur d'écran. Mobile inchangé (4/3). */
 @media (min-width: 56rem) {
-  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 1158 / 560; max-height: min(82vh, 52rem); }
+  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 1000 / 472; max-height: min(82vh, 52rem); }
 }
