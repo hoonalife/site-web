@@ -1382,3 +1382,10 @@ html.has-lightbox { overflow: hidden; }
 /* Pastille de durée des formules (9 déc. 2026) : sur la carte beige de la demi-journée, la pastille beige ne se
    voyait pas. Elle prend le fond clair de la page, pour que les deux cartes affichent la durée de la même façon. */
 .formule:not(.formule--jour) .row__pill { background: var(--color-paper); }
+
+/* Listes des formules (9 déc. 2026) : une puce discrète, dans le bleu des intitulés, pour distinguer les séances
+   qui tiennent sur deux lignes. Le retrait aligne la deuxième ligne sous le texte, et l'écart entre deux séances
+   dépasse l'interligne. La règle générale ul[class] retirait puces et retrait. */
+ul.formule__list { gap: 0.5rem; }
+ul.formule__list li { position: relative; padding-left: 1.05rem; }
+ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top: 0.55em; width: 0.32rem; height: 0.32rem; border-radius: 50%; background: var(--color-accent-ink); }
