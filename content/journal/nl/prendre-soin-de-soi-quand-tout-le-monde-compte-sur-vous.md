@@ -9,7 +9,7 @@ image_caption: Het Zoniënwoud · hoona
 author: Het hoona-team
 cta_label: De retreats ontdekken
 cta_url: sejours.html
-cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht terug te vinden, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de naturopathie-begeleiding eerst je zeven vitaliteitsassen in kaart.
+cta_text: Kom je vaak na de anderen? De immersieve retreat geeft je vijf dagen helemaal voor jezelf, om je levenskracht te ondersteunen, ver weg van alles wat aan je trekt. Ga je liever stap voor stap, dan brengt de naturopathie-begeleiding eerst je zeven vitaliteitsassen in kaart.
 cta2_label: Mijn sessie reserveren
 cta2_url: consultation.html
 ---

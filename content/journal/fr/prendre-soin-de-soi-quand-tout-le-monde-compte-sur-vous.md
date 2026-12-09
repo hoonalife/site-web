@@ -9,7 +9,7 @@ image_caption: La forêt de Soignes · hoona
 author: L'équipe hoona
 cta_label: Découvrir les séjours
 cta_url: sejours.html
-cta_text: Vous passez souvent après les autres ? Le séjour immersif vous offre cinq jours rien que pour vous, pour retrouver votre élan vital loin de ce qui vous sollicite. Si vous préférez avancer pas à pas, l’accompagnement en naturopathie fait d’abord le point sur vos sept axes de vitalité.
+cta_text: Vous passez souvent après les autres ? Le séjour immersif vous offre cinq jours rien que pour vous, pour soutenir votre élan vital loin de ce qui vous sollicite. Si vous préférez avancer pas à pas, l’accompagnement en naturopathie fait d’abord le point sur vos sept axes de vitalité.
 cta2_label: Réserver ma séance
 cta2_url: consultation.html
 ---

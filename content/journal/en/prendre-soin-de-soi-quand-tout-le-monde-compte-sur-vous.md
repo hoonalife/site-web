@@ -9,7 +9,7 @@ image_caption: The Sonian Forest · hoona
 author: The hoona team
 cta_label: Discover the retreats
 cta_url: sejours.html
-cta_text: Do you often put yourself after everyone else? The immersive retreat gives you five days just for you, to find your vital energy again, away from everything that pulls at you. If you would rather go step by step, naturopathy guidance first takes stock of your seven axes of vitality.
+cta_text: Do you often put yourself after everyone else? The immersive retreat gives you five days just for you, to support your vital energy, away from everything that pulls at you. If you would rather go step by step, naturopathy guidance first takes stock of your seven axes of vitality.
 cta2_label: Book my session
 cta2_url: consultation.html
 ---
