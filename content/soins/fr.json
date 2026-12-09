@@ -44,8 +44,8 @@
         {
           "nom": "Accompagnement en naturopathie ciblé",
           "description": "Un temps court avec votre naturopathe pour faire le point sur un sujet précis, après un premier accompagnement.",
-          "duree": 30,
-          "prix": 45,
+          "duree": 25,
+          "prix": 40,
           "apres_consultation": true,
           "axes": [
             "nutrition",

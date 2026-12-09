@@ -44,8 +44,8 @@
         {
           "nom": "Targeted naturopathy guidance",
           "description": "A short time with your naturopath to look at one specific topic, after a first guidance session.",
-          "duree": 30,
-          "prix": 45,
+          "duree": 25,
+          "prix": 40,
           "apres_consultation": true,
           "axes": [
             "nutrition",

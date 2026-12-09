@@ -44,8 +44,8 @@
         {
           "nom": "Gerichte naturopathie-begeleiding",
           "description": "Een kort moment met je naturopaat om een specifiek onderwerp te bekijken, na een eerste begeleiding.",
-          "duree": 30,
-          "prix": 45,
+          "duree": 25,
+          "prix": 40,
           "apres_consultation": true,
           "axes": [
             "nutrition",
