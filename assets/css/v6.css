@@ -1358,10 +1358,10 @@ html.has-lightbox { overflow: hidden; }
 .offer-aside__meta { white-space: nowrap; color: var(--color-ink-2); }
 .offer-aside .link { font-size: var(--text-sm); }
 
-/* Journées (9 déc. 2026) : la photo de tête est recadrée sur l'ouverture de la porte (journee-pratique-centre.webp,
-   1000 × 880) pour que la scène remplisse la largeur, sans les pans blancs de l'embrasure. L'image est ancrée en haut
-   (object-position: center top dans la page) : la personne du milieu tombe au centre du bandeau, et un bandeau plus
-   haut montre plus de corps. Plafond à 84 % de la hauteur d'écran. Mobile inchangé (4/3). */
+/* Journées (9 déc. 2026) : photo de tête journee-pratique-porte.webp (1520 × 1140), la scène vue par la porte,
+   cadrée plus large pour rester nette (choix de Romuald après simulation : les pans blancs de l'embrasure restent
+   visibles sur les côtés). L'image est ancrée en haut (object-position: center top dans la page) ; le bandeau
+   garde le format 18/7 de la simulation, plafonné à 84 % de la hauteur d'écran. Mobile inchangé (4/3, image entière). */
 @media (min-width: 56rem) {
-  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 1000 / 520; max-height: min(84vh, 54rem); }
+  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 18 / 7; max-height: min(84vh, 54rem); }
 }
