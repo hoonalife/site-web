@@ -8,6 +8,8 @@ Ces fichiers ne sont pas copiés par `build.py` dans `dist/` : ils sont posés �
 | `htaccess-prod` | **Fichier maître.** `.htaccess` de production : https et www canonique, 151 règles (94 adresses du crawl, complément du 28 novembre, `/fr/fr/`, `/node/N`, liens courts, Short.io), URL sans `.html`, 301 de `/` vers `/fr/index.html`, `ErrorDocument 404` et `410` vers `/404.html`, en-têtes de sécurité (HSTS 1 jour, CSP en rapport seulement), fichiers sensibles en 403, cache et compression. |
 | `htaccess-new` | Le même, précédé du bloc de test (mot de passe Basic et `X-Robots-Tag: noindex`) pour new.hoona.life avant la bascule. Regénéré par `make-htaccess-new.sh` : ne pas éditer son corps. |
 | `make-htaccess-new.sh` | Reconstruit `htaccess-new` depuis `htaccess-prod`. |
+| `htaccess-bascule` | Fichier posé sur `hoonasite/prod/` le 10 décembre 2026, avant le changement de dossier racine : `htaccess-prod` précédé d'un bloc qui limite le mot de passe et le noindex à new.hoona.life et répond 404 pour `/publish/` sur www. Aucune fenêtre 401 sur www pendant la propagation d'OVH, new reste protégé après la bascule. Régénéré par `make-htaccess-bascule.sh` : ne pas éditer son corps. |
+| `make-htaccess-bascule.sh` | Reconstruit `htaccess-bascule` depuis `htaccess-prod` (le bloc de tête est conservé jusqu'au repère « fin du bloc de bascule »). |
 | `test-redirections.sh` | Rejoue par curl les cas de `test-redirections.tsv` contre une adresse (`--netrc` par défaut, `-n` sans, `-H` en-têtes, `-q` échecs seulement). |
 | `test-redirections.tsv` | 429 cas : générés depuis `htaccess-prod` par `genere-tests.py`, puis les cas manuels. Ne pas éditer à la main. |
 | `test-cas-manuels.tsv` | Cas écrits à la main (racine, URL sans `.html`, accents, paramètres, 403, 404, 200, deux sauts). |
@@ -22,6 +24,10 @@ deploy/test-redirections.sh -H https://new.hoona.life        # identifiant lu pa
 ```
 Retour arrière : remettre la copie de `hoonasite/prive/sauvegardes/` à la place de `.htaccess`.
 Les copies vont dans `prive/sauvegardes/`, jamais dans `prod/` : le rsync de `dist/` avec `--delete` y efface tout fichier absent de `dist/` (constaté le 8 décembre, `.htaccess.bak-2026-12-08` supprimé par le dépôt des formulaires).
+
+## Le jour J (10 décembre 2026) : ordre retenu
+
+Le fichier `htaccess-bascule` est posé **avant** le changement de dossier racine, puis contrôlé sur new (440 cas avec identifiant). Feuille de route complète : `lot5-19-nov/bascule-10-dec-feuille-de-route.md` dans le Drive. La procédure ci-dessous (pose de `htaccess-prod` après le clic) est l'ancien plan, gardée comme plan B.
 
 ## Le jour J, après le changement de dossier racine chez OVH
 

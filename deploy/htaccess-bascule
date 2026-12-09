@@ -1,0 +1,383 @@
+# =====================================================================
+# .htaccess de BASCULE pour hoonasite/prod (10 décembre 2026)
+# = deploy/htaccess-prod précédé de ce bloc : le mot de passe et le noindex ne s'appliquent
+# qu'à l'hôte new.hoona.life. www.hoona.life et hoona.life sont servis sans mot de passe
+# ni noindex dès que le dossier racine change chez OVH : aucune fenêtre 401.
+# AuthMerging And : les fichiers refusés par la section 2 (Require all denied) le restent sur new.
+# publish/ (page « Push the button ») n'est servie que sur new.hoona.life, derrière le mot de passe :
+# sur www elle répond 404, l'apex y redirige d'abord (décision de Romuald du 9 décembre).
+# =====================================================================
+<If "%{HTTP_HOST} =~ /^new\.hoona\.life(:[0-9]+)?$/i">
+  AuthType Basic
+  AuthName "Site de test hoona"
+  AuthUserFile /home/jaluzid/.htpasswd-hoona
+  AuthMerging And
+  Require valid-user
+  <IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </IfModule>
+</If>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.hoona\.life(:[0-9]+)?$ [NC]
+  RewriteRule ^publish(/|$) - [R=404,L]
+</IfModule>
+# fin du bloc de bascule (régénérer avec make-htaccess-bascule.sh après toute modification de htaccess-prod)
+
+# =====================================================================
+# .htaccess de PRODUCTION du site statique hoona (OVH mutualisé Performance, Apache 2.4)
+# Fichier maître : deploy/htaccess-prod dans le dépôt hoonalife/site-web.
+# Posé à la racine de hoonasite/prod/ (contenu de dist/), jamais dans hoonaprod (Drupal).
+# Hôte canonique : https://www.hoona.life (celui des balises canonical, du sitemap et de la Search Console).
+# deploy/htaccess-new = ce fichier précédé du bloc de test (mot de passe + noindex) pour new.hoona.life.
+# Sources : redirections-301.md §3 (94 adresses), redirections-complement-28-nov.md (61 règles, /fr/fr/,
+# /node/N, Semrush), .htaccess de prod du 4 déc. 2026 (5 RedirectMatch repris en 6h et 6i).
+# Les redirections sont écrites en relatif (/fr/…) : elles valent sur tous les hôtes.
+# Sur une ligne RewriteRule ou RewriteCond, un commentaire en fin de ligne est interdit : ils sont au-dessus.
+# Tests : deploy/test-redirections.sh (règles dans deploy/test-redirections.tsv).
+# Préparé le 7 décembre 2026 pour la bascule du mercredi 9 décembre.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 0. Réglages généraux
+# ---------------------------------------------------------------------
+# -MultiViews : chez OVH la negociation de contenu servirait /fr/soins sans passer par la 301 vers /fr/soins.html
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType video/webm .webm
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 1. Pages d'erreur : une seule page trilingue, générée par build.py (src/404.html).
+#    Les chemins de cette page sont absolus : elle s'affiche quelle que soit l'adresse demandée.
+#    Le 410 (page supprimée) garde son code et affiche la même page.
+# ---------------------------------------------------------------------
+ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
+
+# ---------------------------------------------------------------------
+# 2. Fichiers et dossiers à ne jamais servir (403)
+#    dist/ ne les contient pas (rsync exclut .htaccess, _headers, envoi.php) : ceinture et bretelles.
+# ---------------------------------------------------------------------
+RedirectMatch 403 "(^|/)\.(git|github|svn|hg)(/|$)"
+RedirectMatch 403 "^/(src|content|node_modules)(/|$)"
+<FilesMatch "(^\.(?!well-known)|\.(md|py|toml|ya?ml|lock|log|bak|sh|ini)$|^(_headers|_redirects|netlify\.toml|build\.py|README.*|\.htpasswd.*)$)">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# ---------------------------------------------------------------------
+# 3. HTTPS et hôte canonique www.hoona.life
+#    %{HTTPS} est fiable sur cet hébergement : c'est la variable qu'utilise déjà hoonaprod/.htaccess.
+#    Le défi Let's Encrypt (/.well-known/acme-challenge/) n'est jamais redirigé.
+# ---------------------------------------------------------------------
+# 3a. Apex hoona.life (http ou https) → https://www.hoona.life, en un seul saut
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteCond %{HTTP_HOST} ^hoona\.life$ [NC]
+RewriteRule ^ https://www.hoona.life%{REQUEST_URI} [R=301,L]
+
+# 3b. HTTP → HTTPS sur l'hôte demandé (www, new, …)
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# 3c. Fichiers sensibles, en réécriture (403) en plus du FilesMatch de la section 2
+RewriteRule ^(.*/)?(_headers|_redirects|netlify\.toml|build\.py|envoi\.php\.bak|README[^/]*|\.htpasswd[^/]*|[^/]+\.(md|py|toml|ya?ml|lock|log|bak|sh|ini))$ - [F,NC]
+
+# 3d. Racine « / » et /index.html → accueil français (décision 5.7 du plan de migration).
+#     Cible /fr/index.html directement : /fr/ serait sinon redirigé une deuxième fois (section 8).
+RewriteRule ^$ https://%{HTTP_HOST}/fr/index.html [R=301,L]
+RewriteRule ^index\.html$ https://%{HTTP_HOST}/fr/index.html [R=301,L]
+
+# ---------------------------------------------------------------------
+# 4. Pages supprimées sans équivalent : 410 Gone
+#    Brouillons, pages noindex, tunnel de réservation et comptes Drupal, concours terminé
+#    (liens Short.io /concours et /fr/concours compris).
+# ---------------------------------------------------------------------
+RewriteRule ^en/404-page/?$ - [G,NC]
+RewriteRule ^(fr/)?concours/?$ - [G,NC]
+RewriteRule ^fr/(fr/)?contre-indications/?$ - [G,NC]
+RewriteRule ^(en/)?login/?$ - [G,NC]
+RewriteRule ^en/create-account/?$ - [G,NC]
+RewriteRule ^create-account-0/?$ - [G,NC]
+RewriteRule ^en/account(/|$) - [G,NC]
+RewriteRule ^en/guests-personal-details/?$ - [G,NC]
+RewriteRule ^en/additional-details/?$ - [G,NC]
+RewriteRule ^en/hoona-treatments-not-def/?$ - [G,NC]
+
+# Restes de Drupal : connexion, administration, API, vues, fichiers du thème et du noyau.
+RewriteRule ^((en|fr)/)?user(/|$) - [G,NC]
+RewriteRule ^((en|fr)/)?admin(/|$) - [G,NC]
+RewriteRule ^((en|fr)/)?api/ - [G,NC]
+RewriteRule ^((en|fr)/)?(taxonomy/term|contextual|history|search/node|batch|filter)(/|$) - [G,NC]
+RewriteRule ^(core|modules|themes|libraries|misc|profiles)/ - [G,NC]
+
+# ---------------------------------------------------------------------
+# 5. PDF et fichiers de l'ancien site
+#    Charte déontologique : présente dans le nouveau site (assets/docs/).
+#    Olivia.pdf, group_sessions.pdf et cours co FR.pdf ne sont pas repris (décision 24 nov., « pas bloquant ») :
+#    la règle se déclenche seulement si le fichier existe, sinon 410 comme les autres fichiers Drupal.
+# ---------------------------------------------------------------------
+RewriteRule ^sites/default/files/2025-04/hoona.*charte.*\.pdf$ https://%{HTTP_HOST}/assets/docs/hoona-charte-deontologique-avril-2025.pdf [R=301,L,NC]
+RewriteCond %{DOCUMENT_ROOT}/assets/docs/olivia.pdf -f
+RewriteRule ^sites/default/files/2025-10/Olivia\.pdf$ https://%{HTTP_HOST}/assets/docs/olivia.pdf [R=301,L,NC]
+RewriteCond %{DOCUMENT_ROOT}/assets/docs/sessions-collectives-en.pdf -f
+RewriteRule ^sites/default/files/2025-10/group_sessions\.pdf$ https://%{HTTP_HOST}/assets/docs/sessions-collectives-en.pdf [R=301,L,NC]
+RewriteCond %{DOCUMENT_ROOT}/assets/docs/cours-collectifs-fr.pdf -f
+RewriteRule ^sites/default/files/2025-11/cours.co.FR\.pdf$ https://%{HTTP_HOST}/assets/docs/cours-collectifs-fr.pdf [R=301,L,NC]
+# Images, vidéos et agrégats de l'ancien site : 410 (une image renvoyée vers une page HTML ferait un faux 404).
+RewriteRule ^sites/default/ - [G,NC]
+
+# ---------------------------------------------------------------------
+# 6. Redirections 301 de l'ancien site Drupal. Cibles vérifiées dans dist/.
+#    FR vers fr/, EN vers en/ (l'ancien site n'avait pas de NL). Casse ignorée (NC).
+#    Les paramètres (gclid, fbclid, utm_*) sont conservés par Apache.
+#    Les lettres accentuées sont comparées sur leurs octets UTF-8 (\xC3\xA9 = é), Apache décodant l'adresse
+#    avant la comparaison : %C3%A9, %c3%a9 et la forme brute passent ; la forme sans accent aussi.
+# ---------------------------------------------------------------------
+
+# 6a. Français (crawl du 20 nov., par trafic décroissant)
+RewriteRule ^fr/sejours-experiences/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^fr/soins-consultations/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^fr/lapproche-hoona/?$ https://%{HTTP_HOST}/fr/approche.html [R=301,L,NC]
+RewriteRule ^fr/a-propos-de-hoona/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^fr/workshop/?$ https://%{HTTP_HOST}/fr/journees.html [R=301,L,NC]
+RewriteRule ^fr/a-propos/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^fr/bilan-hoona/?$ https://%{HTTP_HOST}/fr/consultation.html [R=301,L,NC]
+RewriteRule ^fr/bon-cadeau-hoona(_[12])?/?$ https://%{HTTP_HOST}/fr/bon-cadeau.html [R=301,L,NC]
+RewriteRule ^fr/comment-arriver-chez-hoona/?$ https://%{HTTP_HOST}/fr/contact.html [R=301,L,NC]
+RewriteRule ^fr/consultations/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^fr/feedback/?$ https://%{HTTP_HOST}/fr/contact.html [R=301,L,NC]
+RewriteRule ^fr/groupes/?$ https://%{HTTP_HOST}/fr/sessions.html [R=301,L,NC]
+RewriteRule ^fr/homepage2?/?$ https://%{HTTP_HOST}/fr/index.html [R=301,L,NC]
+RewriteRule ^fr/retraite-detox(-holistique|-joelle)?/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^fr/retraite-immersive(-test-quentin)?/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^fr/retraites/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^fr/yoga2?/?$ https://%{HTTP_HOST}/fr/sessions.html [R=301,L,NC]
+# Complément du 28 nov. (anciennes redirections et alias Drupal à préfixe fr)
+RewriteRule ^fr/services/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^fr/cours/?$ https://%{HTTP_HOST}/fr/sessions.html [R=301,L,NC]
+RewriteRule ^fr/about/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^fr/propos/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^fr/accueil-new/?$ https://%{HTTP_HOST}/fr/index.html [R=301,L,NC]
+RewriteRule ^fr/one-day/?$ https://%{HTTP_HOST}/fr/journees.html [R=301,L,NC]
+RewriteRule ^fr/half-days/?$ https://%{HTTP_HOST}/fr/journees.html [R=301,L,NC]
+RewriteRule ^fr/contre-indications-0/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^fr/hoona-approach(/team)?/?$ https://%{HTTP_HOST}/fr/approche.html [R=301,L,NC]
+
+# 6b. Anglais (crawl du 20 nov.)
+RewriteRule ^en/care/?$ https://%{HTTP_HOST}/en/soins.html [R=301,L,NC]
+RewriteRule ^en/about-hoona/?$ https://%{HTTP_HOST}/en/a-propos.html [R=301,L,NC]
+RewriteRule ^en/hoona-approach/team/?$ https://%{HTTP_HOST}/en/a-propos.html [R=301,L,NC]
+RewriteRule ^en/hoona-approach/?$ https://%{HTTP_HOST}/en/approche.html [R=301,L,NC]
+RewriteRule ^en/stays-experiences/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/workshop2?/?$ https://%{HTTP_HOST}/en/journees.html [R=301,L,NC]
+RewriteRule ^en/gift-voucher(_[12])?/?$ https://%{HTTP_HOST}/en/bon-cadeau.html [R=301,L,NC]
+RewriteRule ^en/about/?$ https://%{HTTP_HOST}/en/a-propos.html [R=301,L,NC]
+RewriteRule ^en/approach/?$ https://%{HTTP_HOST}/en/approche.html [R=301,L,NC]
+RewriteRule ^en/consultations/?$ https://%{HTTP_HOST}/en/soins.html [R=301,L,NC]
+RewriteRule ^en/contact-us/?$ https://%{HTTP_HOST}/en/contact.html [R=301,L,NC]
+RewriteRule ^en/detox-retreat/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/feedback/?$ https://%{HTTP_HOST}/en/contact.html [R=301,L,NC]
+RewriteRule ^en/get-to-hoona/?$ https://%{HTTP_HOST}/en/contact.html [R=301,L,NC]
+RewriteRule ^en/groups/?$ https://%{HTTP_HOST}/en/sessions.html [R=301,L,NC]
+RewriteRule ^en/homepage2?/?$ https://%{HTTP_HOST}/en/index.html [R=301,L,NC]
+RewriteRule ^en/hoona-assessment/?$ https://%{HTTP_HOST}/en/consultation.html [R=301,L,NC]
+RewriteRule ^en/offer/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/retreats2?/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/spaces/?$ https://%{HTTP_HOST}/en/a-propos.html [R=301,L,NC]
+RewriteRule ^en/subscribe/?$ https://%{HTTP_HOST}/en/index.html [R=301,L,NC]
+# Complément du 28 nov. et Semrush du 29 nov. (alias EN hors crawl)
+RewriteRule ^en/booking-retreat/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/booking-consultations/?$ https://%{HTTP_HOST}/en/soins.html [R=301,L,NC]
+RewriteRule ^en/courses?(-[1-4])?/?$ https://%{HTTP_HOST}/en/sessions.html [R=301,L,NC]
+RewriteRule ^en/first-holistic-peaceful-course-2/?$ https://%{HTTP_HOST}/en/sessions.html [R=301,L,NC]
+RewriteRule ^en/immersive-retreat/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/holistic-detox-retreat/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^en/one-?day/?$ https://%{HTTP_HOST}/en/journees.html [R=301,L,NC]
+RewriteRule ^en/single-event/?$ https://%{HTTP_HOST}/en/journees.html [R=301,L,NC]
+RewriteRule ^en/services/?$ https://%{HTTP_HOST}/en/soins.html [R=301,L,NC]
+RewriteRule ^en/how-get-there/?$ https://%{HTTP_HOST}/en/contact.html [R=301,L,NC]
+RewriteRule ^en/lapproche-hoona/?$ https://%{HTTP_HOST}/en/approche.html [R=301,L,NC]
+
+# 6c. Liens courts sans préfixe de langue (imprimés, annonces, réseaux : à reprendre à l'identique)
+RewriteRule ^sejours(-experiences)?/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^(soins|accompagnements|services|soins-consultations)/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^(sessions|cours)/?$ https://%{HTTP_HOST}/fr/sessions.html [R=301,L,NC]
+RewriteRule ^bon-cadeau(-hoona_2)?/?$ https://%{HTTP_HOST}/fr/bon-cadeau.html [R=301,L,NC]
+RewriteRule ^gift-voucher_2/?$ https://%{HTTP_HOST}/fr/bon-cadeau.html [R=301,L,NC]
+RewriteRule ^contact/?$ https://%{HTTP_HOST}/fr/contact.html [R=301,L,NC]
+RewriteRule ^how-get-there/?$ https://%{HTTP_HOST}/en/contact.html [R=301,L,NC]
+RewriteRule ^contact-us/?$ https://%{HTTP_HOST}/en/contact.html [R=301,L,NC]
+RewriteRule ^(about|about3|apropos|propos)/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^lapproche-hoona/?$ https://%{HTTP_HOST}/fr/approche.html [R=301,L,NC]
+RewriteRule ^hoona-approach/team/?$ https://%{HTTP_HOST}/en/a-propos.html [R=301,L,NC]
+RewriteRule ^(accueil|accueil-new)/?$ https://%{HTTP_HOST}/fr/index.html [R=301,L,NC]
+RewriteRule ^(offres|retraites|retraite-immersive-test-quentin)/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^(stays|retreat|retreat-list)/?$ https://%{HTTP_HOST}/en/sejours.html [R=301,L,NC]
+RewriteRule ^careofferings/?$ https://%{HTTP_HOST}/en/soins.html [R=301,L,NC]
+RewriteRule ^(groupsessions|course-2)/?$ https://%{HTTP_HOST}/en/sessions.html [R=301,L,NC]
+RewriteRule ^social/?$ https://linktr.ee/hoona.life [R=301,L,NC]
+# Liens courts pour les communications, proposés le 28 nov., activés par Romuald le 8 déc. 2026 :
+RewriteRule ^journees/?$ https://%{HTTP_HOST}/fr/journees.html [R=301,L,NC]
+RewriteRule ^parcours/?$ https://%{HTTP_HOST}/fr/index.html#parcours [R=301,L,NC,NE]
+RewriteRule ^gongs/?$ https://%{HTTP_HOST}/fr/bain-de-gongs.html [R=301,L,NC]
+RewriteRule ^entreprises/?$ https://%{HTTP_HOST}/fr/entreprises.html [R=301,L,NC]
+RewriteRule ^journal/?$ https://%{HTTP_HOST}/fr/journal.html [R=301,L,NC]
+RewriteRule ^reserver/?$ https://%{HTTP_HOST}/fr/reserver-sejour.html [R=301,L,NC]
+
+# 6d. Pages légales (anciennes adresses FR, EN et sans préfixe)
+RewriteRule ^en/cookie-policy/?$ https://%{HTTP_HOST}/en/cookies.html [R=301,L,NC]
+RewriteRule ^en/disclaimer/?$ https://%{HTTP_HOST}/en/non-responsabilite.html [R=301,L,NC]
+RewriteRule ^(en/)?privacy-policy/?$ https://%{HTTP_HOST}/en/confidentialite.html [R=301,L,NC]
+RewriteRule ^en/terms-and-conditions/?$ https://%{HTTP_HOST}/en/conditions-generales.html [R=301,L,NC]
+RewriteRule ^fr/clauses-de-non-responsabil(il)?it(\xC3\xA9|e)/?$ https://%{HTTP_HOST}/fr/non-responsabilite.html [R=301,L,NC]
+RewriteRule ^(fr/)?politique-de-confidentialit(\xC3\xA9|e)/?$ https://%{HTTP_HOST}/fr/confidentialite.html [R=301,L,NC]
+RewriteRule ^fr/politique-de-cookies/?$ https://%{HTTP_HOST}/fr/cookies.html [R=301,L,NC]
+RewriteRule ^fr/termes-et-conditions/?$ https://%{HTTP_HOST}/fr/conditions-generales.html [R=301,L,NC]
+
+# 6e. Doubles préfixes /fr/fr/… et /en/en/… (503 sur l'ancien site) : les plus vus en un saut,
+#     les autres par la règle générale (deux sauts : /fr/fr/x → /fr/x → cible).
+RewriteRule ^fr/fr/(lapproche-hoona)/?$ https://%{HTTP_HOST}/fr/approche.html [R=301,L,NC]
+RewriteRule ^fr/fr/(half-days)/?$ https://%{HTTP_HOST}/fr/journees.html [R=301,L,NC]
+RewriteRule ^fr/fr/(contre-indications-0|soins-consultations)/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^fr/fr/(propos)/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^fr/fr/(sejours-experiences)/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^(fr|en)/(fr|en)/(.+)$ https://%{HTTP_HOST}/$1/$3 [R=301,L,NC]
+
+# 6f. Nœuds Drupal avec alias : le préfixe de langue décide de la cible, sans préfixe → français.
+#     Table : relevés-28-nov/drupal-aliases.tsv (77 alias, 56 nœuds).
+RewriteRule ^(fr|en)/node/(2|15|71)/?$ https://%{HTTP_HOST}/$1/index.html [R=301,L,NC]
+RewriteRule ^node/(2|15|71)/?$ https://%{HTTP_HOST}/fr/index.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(3|20|21|22|23|33|34|54|57|58|73)/?$ https://%{HTTP_HOST}/$1/sejours.html [R=301,L,NC]
+RewriteRule ^node/(3|20|21|22|23|33|34|54|57|58|73)/?$ https://%{HTTP_HOST}/fr/sejours.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(4|5|75)/?$ https://%{HTTP_HOST}/$1/a-propos.html [R=301,L,NC]
+RewriteRule ^node/(4|5|75)/?$ https://%{HTTP_HOST}/fr/a-propos.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(6|44|55|59|63|64)/?$ https://%{HTTP_HOST}/$1/journees.html [R=301,L,NC]
+RewriteRule ^node/(6|44|55|59|63|64)/?$ https://%{HTTP_HOST}/fr/journees.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(9|12|79)/?$ https://%{HTTP_HOST}/$1/contact.html [R=301,L,NC]
+RewriteRule ^node/(9|12|79)/?$ https://%{HTTP_HOST}/fr/contact.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(10|72)/?$ https://%{HTTP_HOST}/$1/approche.html [R=301,L,NC]
+RewriteRule ^node/(10|72)/?$ https://%{HTTP_HOST}/fr/approche.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/11/?$ https://%{HTTP_HOST}/$1/confidentialite.html [R=301,L,NC]
+RewriteRule ^node/11/?$ https://%{HTTP_HOST}/fr/confidentialite.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/13/?$ https://%{HTTP_HOST}/$1/cookies.html [R=301,L,NC]
+RewriteRule ^node/13/?$ https://%{HTTP_HOST}/fr/cookies.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/52/?$ https://%{HTTP_HOST}/$1/conditions-generales.html [R=301,L,NC]
+RewriteRule ^node/52/?$ https://%{HTTP_HOST}/fr/conditions-generales.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/53/?$ https://%{HTTP_HOST}/$1/non-responsabilite.html [R=301,L,NC]
+RewriteRule ^node/53/?$ https://%{HTTP_HOST}/fr/non-responsabilite.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/$1/soins.html [R=301,L,NC]
+RewriteRule ^node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(39|40|41|42|43|51|66)/?$ https://%{HTTP_HOST}/$1/sessions.html [R=301,L,NC]
+RewriteRule ^node/(39|40|41|42|43|51|66)/?$ https://%{HTTP_HOST}/fr/sessions.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/60/?$ https://%{HTTP_HOST}/$1/consultation.html [R=301,L,NC]
+RewriteRule ^node/60/?$ https://%{HTTP_HOST}/fr/consultation.html [R=301,L,NC]
+RewriteRule ^(fr|en)/node/(65|70)/?$ https://%{HTTP_HOST}/$1/bon-cadeau.html [R=301,L,NC]
+RewriteRule ^node/(65|70)/?$ https://%{HTTP_HOST}/fr/bon-cadeau.html [R=301,L,NC]
+# Autres nœuds (sans alias, brouillons, comptes, 404-page, concours) : 410
+RewriteRule ^((en|fr)/)?node/[0-9]+(/|$) - [G,NC]
+
+# 6g. Flux
+RewriteRule ^(en/)?rss\.xml$ https://%{HTTP_HOST}/en/journal.xml [R=301,L,NC]
+RewriteRule ^feed/?$ https://%{HTTP_HOST}/fr/journal.xml [R=301,L,NC]
+
+# 6h. Anciennes adresses des parcours (« chemins » jusqu'au 10 nov. 2026 ; repris du .htaccess du 4 déc.)
+RewriteRule ^fr/chemin-(epuisement|digestif|ressourcer|prevenir)(\.html)?/?$ https://%{HTTP_HOST}/fr/parcours-$1.html [R=301,L,NC]
+
+# 6i. Fiche Papimi suspendue (V9, 4 déc. 2026 ; repris du .htaccess du 4 déc.)
+RewriteRule ^fr/papimi(\.html)?/?$ https://%{HTTP_HOST}/fr/soins.html [R=301,L,NC]
+
+# ---------------------------------------------------------------------
+# 7. Alias actuel sans préfixe vu par Semrush : /sejours-experiences est en 6c.
+# 8. Accueils de langue et adresses sans « .html » (comportement « URL propres » de Netlify)
+# ---------------------------------------------------------------------
+RewriteRule ^(fr|en|nl)/?$ https://%{HTTP_HOST}/$1/index.html [R=301,L]
+RewriteRule ^(fr|en|nl)/journal/?$ https://%{HTTP_HOST}/$1/journal.html [R=301,L]
+# /fr/soins ou /fr/journal/la-premiere-detox → version .html, seulement si le fichier existe
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(fr|en|nl)/([a-z0-9-]+(/[a-z0-9-]+)?)$ https://%{HTTP_HOST}/$1/$2.html [R=301,L]
+# Barre oblique finale en trop (/fr/soins/) : on la retire, la règle précédente fait le reste
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(fr|en|nl)/(.+)/$ https://%{HTTP_HOST}/$1/$2 [R=301,L]
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 9. En-têtes de sécurité
+#    HSTS : 1 jour à la bascule, puis 1 semaine (J+7), 1 mois (J+14), 1 an à la clôture (J+30).
+#    Pas de includeSubDomains ni de preload : go.hoona.life (Short.io), old., staging., autodiscover.
+#    CSP en RAPPORT SEULEMENT : rien n'est bloqué, la console du navigateur liste ce qui le serait.
+#    Services présents via GTM-PXFZHRC6 : GA4, Google Ads, Meta, Clarity, Cookiebot, Leadinfo ; Acuity pour
+#    les bons cadeaux et les rendez-vous ; scripts et styles en ligne du site (d'où 'unsafe-inline').
+#    Passer en Content-Security-Policy (bloquant) à la clôture seulement si rien ne remonte.
+# ---------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=86400"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy 'camera=(), microphone=(), geolocation=(), usb=(), payment=(self "https://app.acuityscheduling.com" "https://hoonalife.as.me")'
+  Header always unset X-Powered-By
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://www.google.be https://consent.cookiebot.com https://consentcdn.cookiebot.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://cdn.leadinfo.net https://*.leadinfo.net https://embed.acuityscheduling.com; style-src 'self' 'unsafe-inline' https://consentcdn.cookiebot.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com https://www.google.be https://*.doubleclick.net https://www.facebook.com https://imgsct.cookiebot.com https://consentcdn.cookiebot.com https://*.clarity.ms https://c.bing.com https://*.leadinfo.net; font-src 'self' data:; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://www.google.be https://*.doubleclick.net https://consent.cookiebot.com https://consentcdn.cookiebot.com https://www.facebook.com https://*.clarity.ms https://*.leadinfo.net https://*.leadinfo.com; frame-src https://app.acuityscheduling.com https://hoonalife.as.me https://www.googletagmanager.com https://consentcdn.cookiebot.com https://www.facebook.com https://td.doubleclick.net https://*.doubleclick.net; worker-src 'self' blob:; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'"
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 10. Compression et cache
+#     CSS et JS sont versionnés par ?v=N dans les pages : un mois est sûr. HTML toujours revalidé.
+# ---------------------------------------------------------------------
+<IfModule mod_deflate.c>
+<IfModule mod_filter.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml text/xml application/rss+xml image/svg+xml
+</IfModule>
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 1 month"
+  ExpiresByType video/webm "access plus 1 month"
+  ExpiresByType application/pdf "access plus 1 month"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/xml "access plus 1 hour"
+  ExpiresByType application/rss+xml "access plus 1 hour"
+  ExpiresByType text/plain "access plus 1 hour"
+  ExpiresByType application/json "access plus 1 hour"
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 11. Polices TWK Lausanne pour les formulaires Tally (forms.hoona.life) et l'agenda Acuity (hoonalife.as.me, app.acuityscheduling.com)
+#     Les woff2 de /assets/fonts/ peuvent être chargés par forms.hoona.life (formulaires publics)
+#     et par tally.so (éditeur et aperçu, pour l'admin). Aucune autre origine : pas de "*".
+#     X-Robots-Tag : les fichiers de police ne sont jamais indexés.
+#     Ne pas bloquer /assets/fonts/ dans robots.txt : Google ne verrait plus le noindex.
+# ---------------------------------------------------------------------
+<IfModule mod_setenvif.c>
+  SetEnvIf Origin "^https://(forms\.hoona\.life|tally\.so|hoonalife\.as\.me|app\.acuityscheduling\.com)$" HOONA_FONT_ORIGIN=$0
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2?|ttf|otf)$">
+    Header always set Access-Control-Allow-Origin "%{HOONA_FONT_ORIGIN}e" env=HOONA_FONT_ORIGIN
+    Header always merge Vary "Origin"
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
+</IfModule>
