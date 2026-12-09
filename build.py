@@ -559,7 +559,7 @@ def parcours_html(c, parcours, t, lang, arts):
 
 def render_journees(t, lang):
     """Les journées et demi-journées, depuis content/journees/<langue>.json : chaque ligne a son bouton Réserver
-    (lien Acuity générique tant que les liens par journée ne sont pas fournis)."""
+    (lien direct vers le produit Acuity de la formule, relevé le 9 déc. 2026)."""
     path = CONTENT / "journees" / ("%s.json" % lang)
     if not path.exists():
         return {}

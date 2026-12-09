@@ -105,7 +105,8 @@
   "m_call": "Kennismakingsgesprek",
   "url_book_consultation": "https://hoonalife.as.me/schedule/584843fc",
   "url_book_soins": "https://hoonalife.as.me/schedule/584843fc",
-  "url_book_call": "https://hoonalife.as.me/schedule/584843fc",
+  "url_book_call_online": "https://hoonalife.as.me/?appointmentType=101326883",
+  "url_book_call_onsite": "https://hoonalife.as.me/?appointmentType=101326884",
   "nav_lieu": "De plek",
   "nav_journees_soins": "Dagen & sessies",
   "axes": {
