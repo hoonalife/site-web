@@ -1358,9 +1358,10 @@ html.has-lightbox { overflow: hidden; }
 .offer-aside__meta { white-space: nowrap; color: var(--color-ink-2); }
 .offer-aside .link { font-size: var(--text-sm); }
 
-/* Journées (9 déc. 2026) : la photo de tête est recadrée sur l'ouverture de la porte (journee-pratique-large.webp,
-   1000 × 880) pour que la scène remplisse la largeur, sans les pans blancs de l'embrasure. Le bandeau de cette
-   page est un peu plus haut que les 520 px communs, plafonné à 82 % de la hauteur d'écran. Mobile inchangé (4/3). */
+/* Journées (9 déc. 2026) : la photo de tête est recadrée sur l'ouverture de la porte (journee-pratique-salle.webp,
+   1000 × 880) pour que la scène remplisse la largeur, sans les pans blancs de l'embrasure. L'image est ancrée en haut
+   (object-position: center top dans la page) : la personne du milieu tombe au centre du bandeau, et un bandeau plus
+   haut montre plus de corps. Plafond à 84 % de la hauteur d'écran. Mobile inchangé (4/3). */
 @media (min-width: 56rem) {
-  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 1000 / 472; max-height: min(82vh, 52rem); }
+  [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 1000 / 520; max-height: min(84vh, 54rem); }
 }
