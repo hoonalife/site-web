@@ -110,7 +110,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Food and digestive comfort” half-day",
-          "texte": "In 2 hr 30, you receive Chi Nei Tsang or Indiba, an hour of reflexology, then a relaxation ritual with herbs and warmth, for a moment of calm.",
+          "texte": "In 2 hr 40, you receive Chi Nei Tsang or Indiba, an hour of reflexology, then a liver compress or a Papimi session, for a moment of calm.",
           "label": "See the half-day",
           "url": "journees.html#demi-nutrition-and-digestive-comfort",
           "prix": "€226"
@@ -118,7 +118,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Food and digestive comfort” full day",
-          "texte": "You begin with an 80-minute naturopathy guidance session, then receive Indiba on the abdomen, Chi Nei Tsang or reflexology, a relaxation ritual with herbs and warmth, and infrared light, with a lunch at the centre.",
+          "texte": "You begin with an 80-minute naturopathy guidance session, then receive Indiba on the abdomen, Chi Nei Tsang or reflexology, a Papimi session, a liver compress and infrared light, with a lunch at the centre.",
           "label": "See the full day",
           "url": "journees.html#journee-nutrition-and-digestive-comfort",
           "prix": "€470"
@@ -181,7 +181,7 @@
           "phase": "experimenter",
           "principal": true,
           "titre": "The “Absolute serenity” half-day",
-          "texte": "In 2 hr 15, you receive a one-hour targeted massage, then enjoy the private sauna and a magnesium salt bath, so you can let go without having to decide anything.",
+          "texte": "In 2 hr 30, you receive a one-hour targeted massage, then enjoy the private sauna and a magnesium salt bath, so you can let go without having to decide anything.",
           "label": "See the half-day",
           "url": "journees.html#demi-absolute-serenity",
           "prix": "€190"
@@ -255,7 +255,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Everyday vitality” half-day",
-          "texte": "In 2 hr 15, you move through QRS and Airnergy, the private sauna and a magnesium salt bath, for a real moment of relaxation and everyday well-being.",
+          "texte": "In 2 hr 50, you receive an hour of Indiba, then move through QRS and Airnergy, infrared light and a magnesium salt bath, for a real moment of relaxation and everyday well-being.",
           "label": "See the half-day",
           "url": "journees.html#demi-everyday-vitality",
           "prix": "€190"
@@ -263,7 +263,7 @@
         {
           "phase": "experimenter",
           "titre": "The “Everyday vitality” full day",
-          "texte": "You begin with an 80-minute naturopathy guidance session, then move through QRS and Airnergy, the private sauna, a magnesium salt foot bath, infrared light and a one-hour massage, with a lunch at the centre.",
+          "texte": "You begin with an 80-minute naturopathy guidance session, then move through a Papimi session, QRS and Airnergy, the private sauna, a magnesium salt foot bath, infrared light and an hour of Indiba, with a lunch at the centre.",
           "label": "See the full day",
           "url": "journees.html#journee-everyday-vitality",
           "prix": "€461"

@@ -22,9 +22,9 @@
           "inclus": [
             "Chi Nei Tsang or Indiba",
             "Reflexology (60 min)",
-            "Relaxation ritual with herbs and warmth"
+            "Liver compress (with Chi Nei Tsang) or Papimi (with Indiba)"
           ],
-          "duree_txt": "2 hr 30",
+          "duree_txt": "2 hr 40",
           "prix": 226,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342849"
         },
@@ -36,7 +36,7 @@
             "Private sauna",
             "Magnesium salt bath"
           ],
-          "duree_txt": "2 hr 15",
+          "duree_txt": "2 hr 30",
           "prix": 190,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342860"
         },
@@ -44,11 +44,12 @@
           "nom": "Everyday vitality",
           "description": "A programme to cultivate your vitality in everyday life.",
           "inclus": [
+            "Indiba (60 min)",
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
-            "Private sauna",
+            "Infrared light exposure",
             "Magnesium salt bath"
           ],
-          "duree_txt": "2 hr 15",
+          "duree_txt": "2 hr 50",
           "prix": 190,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342865"
         }
@@ -70,7 +71,7 @@
             "Magnesium salt bath",
             "Lunch"
           ],
-          "duree_txt": "5 hr 15 of well-being sessions + lunch",
+          "duree_txt": "5 hr of well-being sessions + lunch",
           "prix": 475,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342844",
           "en_plus": [
@@ -89,20 +90,22 @@
             "Naturopathy guidance (80 min)",
             "Indiba on the abdomen",
             "Chi Nei Tsang or reflexology",
-            "Relaxation ritual with herbs and warmth",
+            "Papimi",
+            "Liver compress",
             "Infrared light exposure",
             "Lunch"
           ],
-          "duree_txt": "5 hr of well-being sessions + lunch",
+          "duree_txt": "4 hr 55 of well-being sessions + lunch",
           "prix": 470,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342854",
           "en_plus": [
             "Naturopathy guidance (80 min)",
             "Indiba on the abdomen",
+            "Papimi",
             "Infrared light exposure",
             "Lunch"
           ],
-          "note": "Chi Nei Tsang or reflexology remains your choice, and Indiba on the abdomen is added."
+          "note": "Chi Nei Tsang or reflexology remains your choice. The liver compress and Papimi are both included."
         },
         {
           "nom": "Absolute serenity",
@@ -115,7 +118,7 @@
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
             "Lunch"
           ],
-          "duree_txt": "4 hr 45 of well-being sessions + lunch",
+          "duree_txt": "4 hr 40 of well-being sessions + lunch",
           "prix": 389,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2343058",
           "en_plus": [
@@ -130,20 +133,21 @@
           "description": "A programme to cultivate your vitality in everyday life.",
           "inclus": [
             "Naturopathy guidance (80 min)",
+            "Papimi",
             "Gentle electromagnetic stimulation (QRS) and active oxygen (Airnergy)",
             "Private sauna",
             "Magnesium salt foot bath",
             "Infrared light exposure",
-            "Massage (60 min)",
+            "Indiba (60 min)",
             "Lunch"
           ],
-          "duree_txt": "5 hr of well-being sessions + lunch",
+          "duree_txt": "5 hr 25 of well-being sessions + lunch",
           "prix": 461,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2343060",
           "en_plus": [
             "Naturopathy guidance (80 min)",
-            "Massage (60 min)",
-            "Infrared light exposure",
+            "Papimi",
+            "Private sauna",
             "Lunch"
           ],
           "note": "The magnesium salt bath becomes a foot bath."

@@ -110,7 +110,7 @@
         {
           "phase": "experimenter",
           "titre": "La demi-journée « Alimentation et confort digestif »",
-          "texte": "En 2h30, vous recevez du Chi Nei Tsang ou de l'Indiba, une heure de réflexologie, puis un rituel de détente aux plantes et à la chaleur, pour un temps de calme.",
+          "texte": "En 2h40, vous recevez du Chi Nei Tsang ou de l'Indiba, une heure de réflexologie, puis un cataplasme du foie ou une séance de Papimi, pour un temps de calme.",
           "label": "Voir la demi-journée",
           "url": "journees.html#demi-alimentation-et-confort-digestif",
           "prix": "226 €"
@@ -118,7 +118,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Alimentation et confort digestif »",
-          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous recevez de l'Indiba sur le ventre, du Chi Nei Tsang ou de la réflexologie, un rituel de détente aux plantes et à la chaleur et de la lumière infrarouge, avec un lunch au centre.",
+          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous recevez de l'Indiba sur le ventre, du Chi Nei Tsang ou de la réflexologie, une séance de Papimi, un cataplasme du foie et de la lumière infrarouge, avec un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-alimentation-et-confort-digestif",
           "prix": "470 €"
@@ -181,7 +181,7 @@
           "phase": "experimenter",
           "principal": true,
           "titre": "La demi-journée « Sérénité absolue »",
-          "texte": "En 2h15, vous recevez un massage spécifique d'une heure, puis vous profitez du sauna privé et d'un bain aux sels de magnésium, pour lâcher prise sans rien avoir à décider.",
+          "texte": "En 2h30, vous recevez un massage spécifique d'une heure, puis vous profitez du sauna privé et d'un bain aux sels de magnésium, pour lâcher prise sans rien avoir à décider.",
           "label": "Voir la demi-journée",
           "url": "journees.html#demi-serenite-absolue",
           "prix": "190 €"
@@ -256,7 +256,7 @@
         {
           "phase": "experimenter",
           "titre": "La demi-journée « Vitalité au quotidien »",
-          "texte": "En 2h15, vous enchaînez QRS et Airnergy, le sauna privé et un bain aux sels de magnésium, pour prendre un vrai moment de détente et de bien-être au quotidien.",
+          "texte": "En 2h50, vous recevez une heure d'Indiba, puis vous enchaînez QRS et Airnergy, la lumière infrarouge et un bain aux sels de magnésium, pour prendre un vrai moment de détente et de bien-être au quotidien.",
           "label": "Voir la demi-journée",
           "url": "journees.html#demi-vitalite-au-quotidien",
           "prix": "190 €"
@@ -264,7 +264,7 @@
         {
           "phase": "experimenter",
           "titre": "La journée « Vitalité au quotidien »",
-          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous enchaînez QRS et Airnergy, le sauna privé, un bain de pieds aux sels de magnésium, la lumière infrarouge et un massage d'une heure, avec un lunch au centre.",
+          "texte": "Vous commencez par un accompagnement en naturopathie de 1h20, puis vous enchaînez une séance de Papimi, QRS et Airnergy, le sauna privé, un bain de pieds aux sels de magnésium, la lumière infrarouge et une heure d'Indiba, avec un lunch au centre.",
           "label": "Voir la journée",
           "url": "journees.html#journee-vitalite-au-quotidien",
           "prix": "461 €"

@@ -22,9 +22,9 @@
           "inclus": [
             "Chi Nei Tsang of Indiba",
             "Reflexologie (1 u)",
-            "Ontspanningsritueel met kruiden en warmte"
+            "Leverkompres (bij Chi Nei Tsang) of Papimi (bij Indiba)"
           ],
-          "duree_txt": "2 u 30",
+          "duree_txt": "2 u 40",
           "prix": 226,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342849"
         },
@@ -36,7 +36,7 @@
             "Privésauna",
             "Bad met magnesiumzout"
           ],
-          "duree_txt": "2 u 15",
+          "duree_txt": "2 u 30",
           "prix": 190,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342860"
         },
@@ -44,11 +44,12 @@
           "nom": "Dagelijkse vitaliteit",
           "description": "Een programma om je vitaliteit in het dagelijks leven te cultiveren.",
           "inclus": [
+            "Indiba (1 u)",
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
-            "Privésauna",
+            "Blootstelling aan infraroodlicht",
             "Bad met magnesiumzout"
           ],
-          "duree_txt": "2 u 15",
+          "duree_txt": "2 u 50",
           "prix": 190,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342865"
         }
@@ -70,7 +71,7 @@
             "Bad met magnesiumzout",
             "Lunch"
           ],
-          "duree_txt": "5 u 15 welzijnssessies + lunch",
+          "duree_txt": "5 u welzijnssessies + lunch",
           "prix": 475,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342844",
           "en_plus": [
@@ -89,20 +90,22 @@
             "Naturopathie-begeleiding (1 u 20)",
             "Indiba op de buik",
             "Chi Nei Tsang of reflexologie",
-            "Ontspanningsritueel met kruiden en warmte",
+            "Papimi",
+            "Leverkompres",
             "Blootstelling aan infraroodlicht",
             "Lunch"
           ],
-          "duree_txt": "5 u welzijnssessies + lunch",
+          "duree_txt": "4 u 55 welzijnssessies + lunch",
           "prix": 470,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342854",
           "en_plus": [
             "Naturopathie-begeleiding (1 u 20)",
             "Indiba op de buik",
+            "Papimi",
             "Blootstelling aan infraroodlicht",
             "Lunch"
           ],
-          "note": "Chi Nei Tsang of reflexologie blijft je keuze, de Indiba op de buik komt erbij."
+          "note": "Chi Nei Tsang of reflexologie blijft je keuze. Het leverkompres en de Papimi zijn allebei inbegrepen."
         },
         {
           "nom": "Absolute sereniteit",
@@ -115,7 +118,7 @@
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
             "Lunch"
           ],
-          "duree_txt": "4 u 45 welzijnssessies + lunch",
+          "duree_txt": "4 u 40 welzijnssessies + lunch",
           "prix": 389,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2343058",
           "en_plus": [
@@ -130,20 +133,21 @@
           "description": "Een programma om je vitaliteit in het dagelijks leven te cultiveren.",
           "inclus": [
             "Naturopathie-begeleiding (1 u 20)",
+            "Papimi",
             "Zachte elektromagnetische stimulatie (QRS) en actieve zuurstof (Airnergy)",
             "Privésauna",
             "Voetbad met magnesiumzout",
             "Blootstelling aan infraroodlicht",
-            "Massage (1 u)",
+            "Indiba (1 u)",
             "Lunch"
           ],
-          "duree_txt": "5 u welzijnssessies + lunch",
+          "duree_txt": "5 u 25 welzijnssessies + lunch",
           "prix": 461,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2343060",
           "en_plus": [
             "Naturopathie-begeleiding (1 u 20)",
-            "Massage (1 u)",
-            "Blootstelling aan infraroodlicht",
+            "Papimi",
+            "Privésauna",
             "Lunch"
           ],
           "note": "Het bad met magnesiumzout wordt een voetbad."
