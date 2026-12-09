@@ -1365,3 +1365,8 @@ html.has-lightbox { overflow: hidden; }
 @media (min-width: 56rem) {
   [data-page="journees"] .plate--short img { height: auto; aspect-ratio: 18 / 7; max-height: min(84vh, 54rem); }
 }
+
+/* Échange découverte (10 déc. 2026) : « Je choisis mon créneau : » précède les deux boutons (en visio, au centre hoona).
+   Sur la même ligne quand la place le permet, sur sa propre ligne sur petit écran. */
+.actions__lead { font-weight: 500; }
+@media (max-width: 39.99rem) { .actions__lead { flex-basis: 100%; } }
