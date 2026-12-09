@@ -1358,7 +1358,7 @@ html.has-lightbox { overflow: hidden; }
 .offer-aside__meta { white-space: nowrap; color: var(--color-ink-2); }
 .offer-aside .link { font-size: var(--text-sm); }
 
-/* Journées (9 déc. 2026) : la photo de tête est recadrée sur l'ouverture de la porte (journee-pratique-salle.webp,
+/* Journées (9 déc. 2026) : la photo de tête est recadrée sur l'ouverture de la porte (journee-pratique-centre.webp,
    1000 × 880) pour que la scène remplisse la largeur, sans les pans blancs de l'embrasure. L'image est ancrée en haut
    (object-position: center top dans la page) : la personne du milieu tombe au centre du bandeau, et un bandeau plus
    haut montre plus de corps. Plafond à 84 % de la hauteur d'écran. Mobile inchangé (4/3). */
