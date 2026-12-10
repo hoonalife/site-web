@@ -1389,3 +1389,32 @@ html.has-lightbox { overflow: hidden; }
 ul.formule__list { gap: 0.5rem; }
 ul.formule__list li { position: relative; padding-left: 1.05rem; }
 ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top: 0.55em; width: 0.32rem; height: 0.32rem; border-radius: 50%; background: var(--color-accent-ink); }
+
+/* Page Contact (10 déc. 2026) : photo d'accueil dans l'en-tête, coordonnées directes en pavés,
+   formulaire dans une carte, bloc du centre avec son bouton Google Maps séparé de la photo. */
+.page-head--media { display: grid; gap: var(--space-xl); }
+.page-head__media { margin: 0; animation: fadeUp 1s var(--ease-spring) both; animation-delay: 380ms; }
+.page-head__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 32%; border-radius: var(--radius-media); }
+.contact-quick { display: grid; gap: var(--space-sm); margin-top: var(--space-xl); animation: fadeUp 1s var(--ease-spring) both; animation-delay: 320ms; }
+.contact-quick__item { display: flex; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-input); background: var(--color-paper-2); color: var(--color-ink); text-decoration: none; transition: background .2s, transform .2s; }
+.contact-quick__item:hover { background: var(--color-paper-3); transform: translateY(-1px); }
+.contact-quick__item .i { width: 1.25rem; height: 1.25rem; flex: none; }
+.contact-quick__item span { display: grid; gap: 0.15rem; }
+.contact-quick__item strong { font-size: var(--text-lg); font-weight: inherit; }
+.contact-quick__item small { font-size: var(--text-sm); color: var(--color-ink-2); }
+.contact-card { padding: var(--space-lg) var(--space-md); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.contact-place { display: grid; gap: var(--space-md); align-content: start; }
+.contact-place p { margin: 0; }
+.contact-place__photo { margin: var(--space-xs) 0 0; }
+.contact-place__photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-media); }
+@media (prefers-reduced-motion: reduce) { .page-head__media, .contact-quick { animation: none; } }
+@media (max-width: 55.99rem) {
+  /* #reserver .retreat est en column-reverse : le formulaire passe avant le bloc du centre,
+     les coordonnées directes étant déjà dans l'en-tête. */
+  .contact-main > .contact-place { order: -1; }
+}
+@media (min-width: 56rem) {
+  .page-head--media { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: var(--space-2xl); align-items: center; }
+  .contact-quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-card { padding: var(--space-2xl); }
+}

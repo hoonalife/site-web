@@ -4,15 +4,24 @@ description: Réservez un séjour, une séance ou une session chez hoona, Elisab
 nav:
 -->
 
-<header class="wrap page-head">
-  <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="index.html">Accueil</a></li><li><span aria-current="page">Contact</span></li></ol>
-  <h1>Parlons-en.</h1>
-  <p class="chapeau">Une réservation, une question, ou simplement l'envie d'en savoir plus : nous vous répondons au plus vite.</p>
+<header class="wrap page-head page-head--media">
+  <div class="page-head__text">
+    <ol class="crumbs" aria-label="Fil d'Ariane"><li><a href="index.html">Accueil</a></li><li><span aria-current="page">Contact</span></li></ol>
+    <h1>Parlons-en.</h1>
+    <p class="chapeau">Une réservation, une question, ou simplement l'envie d'en savoir plus : nous vous répondons au plus vite.</p>
+  <div class="contact-quick">
+    <a class="contact-quick__item" href="tel:+32471250922"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span><strong>+32 471 25 09 22</strong><small>En semaine, de 9h à 18h</small></span></a>
+    <a class="contact-quick__item" href="mailto:hello@hoona.life"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>hello@hoona.life</strong><small>Par e-mail, à tout moment</small></span></a>
+  </div>
+  </div>
+  <figure class="page-head__media">
+    <img src="assets/img/valerie-bureau.webp" alt="Valérie, de l'équipe hoona, sourit à la personne qu'elle reçoit" width="1126" height="1680" decoding="async" fetchpriority="high">
+  </figure>
 </header>
 
 <section class="section section--tight" id="reserver" aria-labelledby="form-title">
-  <div class="wrap retreat">
-    <div>
+  <div class="wrap retreat contact-main">
+    <div class="contact-card">
       <h2 id="form-title" style="font-size:var(--text-xl);margin-bottom:var(--space-lg)">Votre demande</h2>
       <form class="form" data-send action="/envoi.php" method="post" novalidate data-success="Merci, votre demande est bien partie. Nous revenons vers vous très vite.">
         <input type="hidden" name="form-name" value="contact">
@@ -64,21 +73,11 @@ nav:
         </div>
       </form>
     </div>
-    <aside class="stack-lg" aria-label="Coordonnées">
-      <div class="stack">
-        <p class="insert">Nous joindre</p>
-        <div class="contact-lines" style="font-size:var(--text-lg)">
-          <a href="tel:+32471250922"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>+32 471 25 09 22</a>
-          <p class="muted">Du lundi au vendredi, de 9h à 18h.</p>
-          <a href="mailto:hello@hoona.life"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>hello@hoona.life</a>
-        </div>
-      </div>
-      <div class="stack">
-        <p class="insert">Le centre</p>
-        <address style="font-style:normal">hoona<br>Elisabethlaan 6 (avenue Élisabeth)<br>3080 Tervuren, Belgique</address>
-        <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=hoona%20Elisabethlaan%206%203080%20Tervuren" rel="noopener">Ouvrir dans Google Maps</a></p>
-      </div>
-      <figure class="team__figure" style="margin:0">
+    <aside class="contact-place" aria-label="Le centre">
+      <p class="insert">Le centre</p>
+      <address style="font-style:normal">hoona<br>Elisabethlaan 6 (avenue Élisabeth)<br>3080 Tervuren, Belgique</address>
+      <p><a class="btn btn--line btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=hoona%20Elisabethlaan%206%203080%20Tervuren" rel="noopener">Ouvrir dans Google Maps</a></p>
+      <figure class="contact-place__photo">
         <img src="assets/img/lieu-centre.webp" alt="La façade du centre hoona" width="1800" height="771" loading="lazy" decoding="async">
       </figure>
       <p class="muted" style="font-size:var(--text-sm)">Nos séances se déroulent en français, en néerlandais ou en anglais ; nos sessions collectives en français ou en anglais.</p>
