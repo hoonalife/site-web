@@ -27,6 +27,20 @@ for lang in ("nl", "en"):
             text = text.replace("https://%%{HTTP_HOST}/%s/%s.html " % (lang, old),
                                 "https://%%{HTTP_HOST}/%s/%s.html " % (lang, new))
 
+# 1 bis. Nœuds Drupal « (fr|en)/node/… → $1/<page>.html » : une règle par langue quand le nom EN diffère,
+#        pour garder un seul saut.
+def split_node(m):
+    nodes, page, flags = m.group(1), m.group(2), m.group(3)
+    en = SLUGS["en"]["pages"].get(page, page)
+    if en == page:
+        return m.group(0)
+    return ("RewriteRule ^fr/node/%s https://%%{HTTP_HOST}/fr/%s.html %s\n"
+            "RewriteRule ^en/node/%s https://%%{HTTP_HOST}/en/%s.html %s" % (nodes, page, flags, nodes, en, flags))
+
+
+text = re.sub(r"^RewriteRule \^\(fr\|en\)/node/(\S+) https://%\{HTTP_HOST\}/\$1/([a-z0-9-]+)\.html (\[[^\]]+\])$",
+              split_node, text, flags=re.M)
+
 # 2. Section 6j.
 lines = [BEGIN,
          "#    Ancien nom (repris des pages françaises) → nom traduit. Les ancres ne passent pas par le serveur :",
@@ -37,6 +51,10 @@ for lang in ("nl", "en"):
             continue
         lines.append("RewriteRule ^%s/%s(\\.html)?/?$ https://%%{HTTP_HOST}/%s/%s.html [R=301,L,NC]"
                      % (lang, re.escape(old).replace("\\-", "-").replace("\\/", "/"), lang, new))
+    # Page du Journal renommée : sans .html, l'adresse tomberait sur le dossier des articles (barre ajoutée par Apache).
+    j = SLUGS[lang]["pages"].get("journal", "journal")
+    if j != "journal":
+        lines.append("RewriteRule ^%s/%s/?$ https://%%{HTTP_HOST}/%s/%s.html [R=301,L,NC]" % (lang, j, lang, j))
 lines.append(END)
 block = "\n".join(lines)
 
