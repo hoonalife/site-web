@@ -2,9 +2,9 @@
 http://hoona.life/	301	https://www.hoona.life/
 http://www.hoona.life/	301	https://www.hoona.life/
 https://hoona.life/	301	https://www.hoona.life/
-https://hoona.life/fr/sejours.html	301	https://www.hoona.life/fr/sejours.html
+https://hoona.life/fr/sejours.html	301	https://www.hoona.life/fr/sejours.html	2sauts
 http://hoona.life/fr/sejours-experiences	301	https://www.hoona.life/fr/sejours-experiences	2sauts
-https://www.hoona.life/	301	/fr/index.html
-https://www.hoona.life/fr/sejours-experiences	301	/fr/sejours.html
+https://www.hoona.life/	301	/fr/
+https://www.hoona.life/fr/sejours-experiences	301	/fr/sejours
 https://www.hoona.life/sitemap.xml	200	-
 https://www.hoona.life/publish/	404	-

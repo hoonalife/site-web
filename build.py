@@ -1504,6 +1504,46 @@ def localize_urls(langs):
             x.write_text(re.sub(r'("url":")([^"]+\.html(?:#[a-z0-9-]+)?)(")', u, x.read_text(encoding="utf-8")), encoding="utf-8")
 
 
+
+# ---- 10 déc. 2026 : adresses propres (sans .html, accueil en /<langue>/) ----
+# Les fichiers restent des .html sur le disque ; Apache sert /fr/soins depuis fr/soins.html (voir deploy/htaccess-prod,
+# section 8). Les liens, canoniques, hreflang, sitemap, RSS et l'index de recherche s'écrivent sans .html.
+def clean_href(path):
+    """« soins.html » → « soins » ; « index.html » → « ./ » ; « ../nl/index.html » → « ../nl/ »."""
+    if path == "index.html":
+        return "./"
+    if path.endswith("/index.html"):
+        return path[:-len("index.html")]
+    return path[:-5] if path.endswith(".html") else path
+
+
+def clean_urls(langs):
+    abs_re = re.compile(r"(%s)?(/(?:%s)/)([a-z0-9/-]*?)(index)?\.html" % (re.escape(SITE_URL), "|".join(langs)))
+
+    def abs_sub(m):
+        site, root, path, idx = m.group(1) or "", m.group(2), m.group(3), m.group(4)
+        if idx and (path == "" or path.endswith("/")):
+            return site + root + path
+        return site + root + path + (idx or "")
+
+    rel_re = re.compile(r'(href=")((?:\.\./)*[a-z0-9/-]*\.html)((?:[?#][^"]*)?")')
+    files = [f for l in langs for f in (ROOT / l).rglob("*.html")]
+    for f in files:
+        html = f.read_text(encoding="utf-8")
+        html = abs_re.sub(abs_sub, html)
+        html = rel_re.sub(lambda m: m.group(1) + clean_href(m.group(2)) + m.group(3), html)
+        f.write_text(html, encoding="utf-8")
+    for x in [ROOT / "sitemap.xml"] + [ROOT / l / "journal.xml" for l in langs]:
+        if x.exists():
+            x.write_text(abs_re.sub(abs_sub, x.read_text(encoding="utf-8")), encoding="utf-8")
+    for lang in langs:
+        for ext in ("json", "js"):
+            x = ROOT / "assets" / ("search-%s.%s" % (lang, ext))
+            if x.exists():
+                x.write_text(re.sub(r'("url":")([^"]+?\.html)', lambda m: m.group(1) + clean_href(m.group(2)),
+                                    x.read_text(encoding="utf-8")), encoding="utf-8")
+
+
 def build():
     today = dt.date.today()
     articles = {l: load_articles(l, today) for l in LANGS}
@@ -1597,18 +1637,19 @@ def build():
         """<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><title>hoona</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="%(site)s/%(d)s/index.html">
+<link rel="canonical" href="%(site)s/%(d)s/">
 <script>(function(){var a=%(langs)s,n=navigator.languages||[navigator.language||""];
-for(var i=0;i<n.length;i++){var l=(n[i]||"").slice(0,2).toLowerCase();if(a.indexOf(l)>-1){location.replace(l+"/index.html");return;}}
-location.replace("%(d)s/index.html");})();</script>
-<noscript><meta http-equiv="refresh" content="0; url=%(d)s/index.html"></noscript>
-</head><body><p><a href="%(d)s/index.html">hoona</a></p></body></html>
+for(var i=0;i<n.length;i++){var l=(n[i]||"").slice(0,2).toLowerCase();if(a.indexOf(l)>-1){location.replace(l+"/");return;}}
+location.replace("%(d)s/");})();</script>
+<noscript><meta http-equiv="refresh" content="0; url=%(d)s/"></noscript>
+</head><body><p><a href="%(d)s/">hoona</a></p></body></html>
 """ % {"d": DEFAULT_LANG, "site": SITE_URL, "langs": json.dumps(langs_live)},
         encoding="utf-8",
     )
 
     write_search_index(langs_live)  # Lot 4 S1 : recherche globale, avant la copie vers dist/
     localize_urls(langs_live)  # 10 déc. 2026 : adresses NL et EN traduites (src/i18n/slugs.json)
+    clean_urls(langs_live)  # 10 déc. 2026 : adresses sans .html, accueil en /<langue>/
 
     print("Généré : " + ", ".join(built))
     if warnings:

@@ -747,7 +747,7 @@
       e._h = norm((e.headings || []).join(" · "));
       e._d = norm(e.description);
       e._x = norm(e.text);
-      e._u = norm((e.url || "").replace(/\.html.*$/, "").replace(/^.*\//, ""));
+      e._u = norm((e.url || "").replace(/(\.html)?([?#].*)?$/, "").replace(/^.*\//, ""));
       return e;
     });
   }

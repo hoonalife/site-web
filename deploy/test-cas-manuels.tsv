@@ -1,31 +1,31 @@
 # Cas écrits à la main : motifs génériques du .htaccess, adresses sans .html, 403, 404, 200.
 # Colonne 4 facultative : « 2sauts » quand la cible est elle-même une redirection (deux sauts voulus).
 # Racine, /index.html et accueils de langue
-/	301	/fr/index.html
-/index.html	301	/fr/index.html
-/fr	301	/fr/index.html
-/fr/	301	/fr/index.html
-/nl	301	/nl/index.html
-/en/	301	/en/index.html
+/	301	/fr/
+/index.html	301	/fr/
+/fr	301	/fr/
+/fr/	200	-
+/nl	301	/nl/
+/en/	200	-
 # Adresses sans .html (URL propres) et barre finale
-/fr/soins	301	/fr/soins.html
-/en/journal	301	/en/journal.html
-/fr/journal/	301	/fr/journal.html
-/fr/journal/la-premiere-detox	301	/fr/journal/la-premiere-detox.html
-/fr/soins/	301	/fr/soins	2sauts
-/fr/parcours-epuisement	301	/fr/parcours-epuisement.html
-/fr/chemin-epuisement.html	301	/fr/parcours-epuisement.html
+/fr/soins	200	-
+/en/journal	200	-
+/fr/journal/	301	/fr/journal
+/fr/journal/la-premiere-detox	200	-
+/fr/soins/	301	/fr/soins
+/fr/parcours-epuisement	200	-
+/fr/chemin-epuisement.html	301	/fr/parcours-epuisement
 # Casse, accents encodés, paramètres conservés
-/fr/Soins-Consultations	301	/fr/soins.html
-/fr/sejours-experiences/	301	/fr/sejours.html
-/fr/sejours-experiences?utm_source=test&gclid=1	301	/fr/sejours.html?utm_source=test&gclid=1
-/fr/politique-de-confidentialit%c3%a9	301	/fr/confidentialite.html
-/fr/politique-de-confidentialité	301	/fr/confidentialite.html
-/fr/politique-de-confidentialite	301	/fr/confidentialite.html
-/fr/clauses-de-non-responsabililit%C3%A9	301	/fr/non-responsabilite.html
+/fr/Soins-Consultations	301	/fr/soins
+/fr/sejours-experiences/	301	/fr/sejours
+/fr/sejours-experiences?utm_source=test&gclid=1	301	/fr/sejours?utm_source=test&gclid=1
+/fr/politique-de-confidentialit%c3%a9	301	/fr/confidentialite
+/fr/politique-de-confidentialité	301	/fr/confidentialite
+/fr/politique-de-confidentialite	301	/fr/confidentialite
+/fr/clauses-de-non-responsabililit%C3%A9	301	/fr/non-responsabilite
 # Doubles préfixes et nœuds (règles générales)
 /fr/fr/node/3	301	/fr/node/3	2sauts
-/en/en/about	301	/en/about	2sauts
+/en/en/about	301	/en/about
 /fr/fr/retraites	301	/fr/retraites	2sauts
 /fr/node/999	410	-
 /en/node/61	410	-
@@ -53,21 +53,27 @@
 /content/x.json	403	-
 /.htaccess	403	-
 # Pages existantes : 200
-/fr/index.html	200	-
-/nl/index.html	200	-
-/en/index.html	200	-
-/fr/sejours.html	200	-
-/fr/conditions-generales.html	200	-
-/en/privacy-policy.html	200	-
-/en/confidentialite.html	301	/en/privacy-policy.html
-/nl/soins.html	301	/nl/sessies-en-begeleiding.html
-/nl/sessies-en-begeleiding	301	/nl/sessies-en-begeleiding.html
-/nl/sessies-en-begeleiding.html	200	-
-/nl/journaal	301	/nl/journaal.html
-/nl/journaal/de-eerste-detox.html	200	-
-/nl/journal/la-premiere-detox.html	301	/nl/journaal/de-eerste-detox.html
-/en/retreats.html	200	-
-/en/sejours	301	/en/retreats.html
+/fr/index.html	301	/fr/
+/nl/index.html	301	/nl/
+/nl/	200	-
+/en/index.html	301	/en/
+/fr/sejours.html	301	/fr/sejours
+/fr/sejours	200	-
+/fr/conditions-generales.html	301	/fr/conditions-generales
+/fr/conditions-generales	200	-
+/en/privacy-policy.html	301	/en/privacy-policy
+/en/privacy-policy	200	-
+/en/confidentialite.html	301	/en/privacy-policy
+/nl/soins.html	301	/nl/sessies-en-begeleiding
+/nl/sessies-en-begeleiding	200	-
+/nl/sessies-en-begeleiding.html	301	/nl/sessies-en-begeleiding
+/nl/journaal	200	-
+/nl/journaal/de-eerste-detox.html	301	/nl/journaal/de-eerste-detox
+/nl/journaal/de-eerste-detox	200	-
+/nl/journal/la-premiere-detox.html	301	/nl/journaal/de-eerste-detox
+/en/retreats.html	301	/en/retreats
+/en/retreats	200	-
+/en/sejours	301	/en/retreats
 /sitemap.xml	200	-
 /robots.txt	200	-
 /llms.txt	200	-
@@ -80,3 +86,12 @@
 /nl/conditions-generales.html	404	-
 /meta.json	404	-
 /wp-login.php	404	-
+
+# Adresses propres (10 déc. 2026)
+/fr/journal	200	-
+/en/journal/the-microbiome	200	-
+/en/about	200	-
+/en/about/	301	/en/about
+/fr/a-propos	200	-
+/fr/sejours.html?utm_source=test	301	/fr/sejours?utm_source=test
+/fr/journal/index.html	404	-
