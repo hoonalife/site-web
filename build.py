@@ -49,6 +49,7 @@ import html as htmllib
 from html.parser import HTMLParser  # Lot 4 S1 : index de recherche
 import json
 import pathlib
+import posixpath
 import re
 import shutil
 import sys
@@ -1410,6 +1411,99 @@ def write_search_index(langs):
             encoding="utf-8")
 
 
+
+# ---- 10 déc. 2026 : adresses traduites des pages NL et EN ----
+# Les sources gardent les noms français (identifiants internes). Une fois tout généré, on renomme les fichiers
+# NL et EN selon src/i18n/slugs.json et on réécrit, dans toutes les langues, les liens relatifs et absolus,
+# les ancres, les hreflang, le sitemap, le flux RSS et l'index de recherche.
+SLUGS_PATH = SRC / "i18n" / "slugs.json"
+
+
+def _slugs():
+    return json.loads(SLUGS_PATH.read_text(encoding="utf-8")) if SLUGS_PATH.exists() else {}
+
+
+def slug_of(slugs, lang, page):
+    return slugs.get(lang, {}).get("pages", {}).get(page, page)
+
+
+def anchor_of(slugs, lang, frag):
+    m = slugs.get(lang, {})
+    if frag in m.get("anchors", {}):
+        return m["anchors"][frag]
+    for a, b in m.get("anchor_prefixes", {}).items():
+        if frag.startswith(a):
+            return b + frag[len(a):]
+    return frag
+
+
+def localize_urls(langs):
+    slugs = {k: v for k, v in _slugs().items() if not k.startswith("_")}
+    if not slugs:
+        return
+    url_re = re.compile(r"%s/(%s)/([a-z0-9/-]+)\.html(#[a-z0-9-]+)?" % (re.escape(SITE_URL), "|".join(slugs)))
+
+    def abs_sub(m):
+        l, p, f = m.group(1), m.group(2), m.group(3)
+        return "%s/%s/%s.html%s" % (SITE_URL, l, slug_of(slugs, l, p), ("#" + anchor_of(slugs, l, f[1:])) if f else "")
+
+    def new_path(rel):
+        lang = rel.split("/", 1)[0]
+        if lang not in slugs or not rel.endswith(".html"):
+            return rel
+        return "%s/%s.html" % (lang, slug_of(slugs, lang, rel[len(lang) + 1:-5]))
+
+    href_re = re.compile(r'(href=")([^"#?:]*?\.html)((?:\?[^"#]*)?)(#[^"]*)?(")')
+    renames = []
+    for lang in langs:
+        for f in sorted((ROOT / lang).rglob("*.html")):
+            rel = f.relative_to(ROOT).as_posix()
+            new_rel = new_path(rel)
+            html = url_re.sub(abs_sub, f.read_text(encoding="utf-8"))
+
+            def h(m):
+                tgt = posixpath.normpath(posixpath.join(posixpath.dirname(rel), m.group(2)))
+                tl = tgt.split("/", 1)[0]
+                frag = m.group(4) or ""
+                if tl in slugs and frag:
+                    frag = "#" + anchor_of(slugs, tl, frag[1:])
+                href = posixpath.relpath(new_path(tgt), posixpath.dirname(new_rel))
+                return m.group(1) + href + m.group(3) + frag + m.group(5)
+
+            html = href_re.sub(h, html)
+            if lang in slugs:
+                html = re.sub(r'(href="#)([a-z0-9-]+)(")', lambda m: m.group(1) + anchor_of(slugs, lang, m.group(2)) + m.group(3), html)
+                html = re.sub(r'(\s(?:id|for|aria-controls|aria-labelledby|aria-describedby)=")([a-z0-9-]+)(")',
+                              lambda m: m.group(1) + anchor_of(slugs, lang, m.group(2)) + m.group(3), html)
+            f.write_text(html, encoding="utf-8")
+            if new_rel != rel:
+                renames.append((f, ROOT / new_rel))
+    for a, b in renames:
+        b.parent.mkdir(parents=True, exist_ok=True)
+        a.rename(b)
+    for lang in langs:
+        for d_ in sorted((ROOT / lang).glob("*/"), reverse=True):
+            if d_.is_dir() and not any(d_.iterdir()):
+                d_.rmdir()
+    # Flux RSS et sitemap : adresses absolues.
+    for x in [ROOT / "sitemap.xml"] + [ROOT / l / "journal.xml" for l in langs]:
+        if x.exists():
+            x.write_text(url_re.sub(abs_sub, x.read_text(encoding="utf-8")), encoding="utf-8")
+    # Index de recherche : adresses relatives à la racine de la langue.
+    for lang in slugs:
+        for ext in ("json", "js"):
+            x = ROOT / "assets" / ("search-%s.%s" % (lang, ext))
+            if not x.exists():
+                continue
+
+            def u(m):
+                path, frag = (m.group(2).split("#", 1) + [""])[:2]
+                tgt = new_path("%s/%s" % (lang, path))[len(lang) + 1:]
+                return m.group(1) + tgt + (("#" + anchor_of(slugs, lang, frag)) if frag else "") + m.group(3)
+
+            x.write_text(re.sub(r'("url":")([^"]+\.html(?:#[a-z0-9-]+)?)(")', u, x.read_text(encoding="utf-8")), encoding="utf-8")
+
+
 def build():
     today = dt.date.today()
     articles = {l: load_articles(l, today) for l in LANGS}
@@ -1514,6 +1608,7 @@ location.replace("%(d)s/index.html");})();</script>
     )
 
     write_search_index(langs_live)  # Lot 4 S1 : recherche globale, avant la copie vers dist/
+    localize_urls(langs_live)  # 10 déc. 2026 : adresses NL et EN traduites (src/i18n/slugs.json)
 
     print("Généré : " + ", ".join(built))
     if warnings:

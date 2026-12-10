@@ -1334,7 +1334,7 @@ body.search-open { overflow: hidden; }
 /* La maison d'hôtes : titre et chapeau d'abord, puis le carrousel, puis les deux cartes et les boutons */
 .ap-maison-head { max-width: var(--measure); margin-bottom: var(--space-xl); }
 .ap-maison-head .chapeau { font-size: var(--text-lg); }
-#maison .lieu-gallery { padding-bottom: var(--space-xl); }
+#maison .lieu-gallery, #gastenhuis .lieu-gallery, #guesthouse .lieu-gallery { padding-bottom: var(--space-xl); }
 .ap-maison-body .actions { margin-top: var(--space-xl); }
 /* Sur fond profond, le survol des flèches du carrousel passe au papier clair */
 .section--deep .carousel__nav button:hover:not([aria-disabled="true"]) { background: var(--color-paper); }

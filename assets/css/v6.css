@@ -1039,7 +1039,7 @@ ul.dates--fold:not(.is-open) > li:nth-child(n+7),
   /* 17. Papimi : une colonne */
   .proof-duo { grid-template-columns: minmax(0, 1fr); }
   /* 18. Contact : les coordonnées avant le formulaire */
-  #reserver .retreat { display: flex; flex-direction: column-reverse; }
+  #reserver .retreat, #reserveren .retreat, #book .retreat { display: flex; flex-direction: column-reverse; }
 }
 /* ---------- fin Lot 6 : check global ---------- */
 

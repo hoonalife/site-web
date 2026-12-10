@@ -58,7 +58,16 @@
 /en/index.html	200	-
 /fr/sejours.html	200	-
 /fr/conditions-generales.html	200	-
-/en/confidentialite.html	200	-
+/en/privacy-policy.html	200	-
+/en/confidentialite.html	301	/en/privacy-policy.html
+/nl/soins.html	301	/nl/sessies-en-begeleiding.html
+/nl/sessies-en-begeleiding	301	/nl/sessies-en-begeleiding.html
+/nl/sessies-en-begeleiding.html	200	-
+/nl/journaal	301	/nl/journaal.html
+/nl/journaal/de-eerste-detox.html	200	-
+/nl/journal/la-premiere-detox.html	301	/nl/journaal/de-eerste-detox.html
+/en/retreats.html	200	-
+/en/sejours	301	/en/retreats.html
 /sitemap.xml	200	-
 /robots.txt	200	-
 /llms.txt	200	-
