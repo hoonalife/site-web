@@ -619,6 +619,13 @@
         btn.removeAttribute("data-state"); btn.disabled = false;
         var next = form.getAttribute("data-thanks");
         if (next) { window.location.href = next; return; }
+        /* Mesure : demande envoyée (les formulaires à page de remerciement poussent leur propre événement) */
+        if (live) {
+          var sujet = form.querySelector("[name=sujet]");
+          var fn = form.querySelector("[name=form-name]");
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: "demande_contact", form_name: fn ? fn.value : "", sujet: sujet ? sujet.value : "" });
+        }
         form.reset();
         if (out) { out.setAttribute("data-state", "success"); out.textContent = form.getAttribute("data-success") || T.thanks; }
       };
@@ -636,6 +643,18 @@
         .catch(ko);
     });
   });
+
+  /* ---------- Mesure : clics vers l'agenda Acuity et les bons cadeaux ---------- */
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var h = a.href || "";
+    var ev = /^https:\/\/app\.acuityscheduling\.com\/catalog\.php/.test(h) ? "clic_bon_cadeau"
+      : /^https:\/\/(hoonalife\.as\.me|app\.acuityscheduling\.com)\//.test(h) ? "clic_agenda" : "";
+    if (!ev) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: ev, lien_agenda: h, langue: document.documentElement.lang || "" });
+  }, true);
 
   /* ---------- Révélation discrète, avec filet de sécurité ---------- */
   var reveals = document.querySelectorAll(".reveal");
