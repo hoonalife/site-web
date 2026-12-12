@@ -1,0 +1,174 @@
+<!--
+title: Book a retreat | hoona Tervuren
+description: Choose your dates, your room and the number of guests. The retreat is paid in one go, through a payment link sent after confirmation.
+nav: SEJOURS
+-->
+
+<header class="wrap page-head page-head--compact">
+  <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li><a href="sejours.html">Retreats</a></li><li><span aria-current="page">Book</span></li></ol>
+  <h1>Book my retreat</h1>
+  <p class="chapeau">Five days and four nights, Monday to Friday, in a small group. Choose a date, the number of guests and your room: we come back to you with the payment link for the retreat.</p>
+</header>
+
+<section class="section section--tight" aria-label="Booking form">
+  <div class="wrap">
+    <form class="rsv" id="rsv-form" name="reservation-sejour" method="post" action="merci-sejour.html"
+          data-rsv data-endpoint="/envoi.php" novalidate
+          data-deposit="100" data-max-people="8">
+      <input type="hidden" name="form-name" value="reservation-sejour">
+      <p class="visually-hidden" aria-hidden="true"><label>Leave this field empty <input name="site" tabindex="-1" autocomplete="off"></label></p>
+
+      <div class="rsv__steps">
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">1</span>The retreat date</legend>
+          <div class="rsv__dates dates--fold" data-dates>
+{{SEJOURS_OPTIONS}}
+          </div>
+          <button type="button" class="link" data-dates-more>See all dates</button>
+          <p class="rsv__none muted" data-none hidden>The next dates are being prepared. Write to us at <a href="mailto:hello@hoona.life">hello@hoona.life</a> to receive the upcoming dates.</p>
+          <p class="error" data-err="sejour"></p>
+        </fieldset>
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">2</span>The number of guests</legend>
+          <div class="rsv__people">
+            <div class="stepper" data-stepper>
+              <button class="stepper__btn" type="button" data-step="-1" aria-label="One person fewer">−</button>
+              <label class="visually-hidden" for="rsv-personnes">Number of guests</label>
+              <input class="stepper__value" id="rsv-personnes" name="personnes" type="number" inputmode="numeric" min="1" max="8" value="1" required>
+              <button class="stepper__btn" type="button" data-step="1" aria-label="One person more">+</button>
+            </div>
+            <p class="hint">The shared room is available from two guests travelling together.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">3</span>The room</legend>
+          <div class="rsv__rooms" data-rooms>
+            <label class="rsv__room">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="Enlarge the photo of the comfort room"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="A bedroom with a double bed, a slatted wooden headboard, a navy bedspread and a window onto the trees" width="1800" height="1200" loading="lazy" decoding="async"></button>
+              <input type="radio" name="chambre" value="confort" data-price="2950" data-label="Comfort room" required>
+              <span class="rsv__room-name">Comfort room</span>
+              <span class="rsv__room-desc">A simple, bright cocoon of 18 to 21 m², with a large double bed, a light wooden headboard and your own private bathroom with shower. In the evening, the calm of the house does the rest.</span>
+              <span class="rsv__room-price">2.950 € <small>per person</small></span>
+            </label>
+            <label class="rsv__room">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="Enlarge the photo of the premium room"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="A bedroom with a double bed, a slatted wooden headboard, a navy bedspread and a window onto the trees" width="1800" height="1200" loading="lazy" decoding="async"></button>
+              <input type="radio" name="chambre" value="premium" data-price="3350" data-label="Premium room">
+              <span class="rsv__room-name">Premium room</span>
+              <span class="rsv__room-desc">More space and a window onto the garden. In this room of 23 to 38 m², you find a large double bed, a corner for reading or writing and your own private bathroom with shower. A way to extend the gentleness of the day.</span>
+              <span class="rsv__room-price">3.350 € <small>per person</small></span>
+            </label>
+            <label class="rsv__room" data-min-people="2">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="Enlarge the photo of the shared room"><img class="rsv__room-img" src="assets/img/maison-chambre-twin.webp" alt="A room under the eaves with two wooden single beds, navy bedspreads and a desk by the window" width="1772" height="1181" loading="lazy" decoding="async"></button>
+              <input type="radio" name="chambre" value="partagee" data-price="2650" data-label="Shared room">
+              <span class="rsv__room-name">Shared room</span>
+              <span class="rsv__room-desc">Coming as two? You share one of our large rooms of 23 to 38 m², with two single beds, a view of the garden and a private bathroom with shower. Each has their own bed, and you live the retreat together.</span>
+              <span class="rsv__room-price">2.650 € <small>per person</small></span>
+            </label>
+          </div>
+          <p class="muted" style="font-size:var(--text-sm)">Each room comes with a bathrobe, bath linen, a hairdryer, soap, shampoo and conditioner, as well as an e-reader for reading in bed.</p>
+          <p class="error" data-err="chambre"></p>
+        </fieldset>
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">4</span>Your details</legend>
+          <div class="form">
+            <div class="form__row">
+              <div>
+                <label for="rsv-prenom">First name</label>
+                <input class="field" id="rsv-prenom" name="prenom" autocomplete="given-name" required aria-describedby="rsv-prenom-err">
+                <p class="error" id="rsv-prenom-err"></p>
+              </div>
+              <div>
+                <label for="rsv-nom">Last name</label>
+                <input class="field" id="rsv-nom" name="nom" autocomplete="family-name" required aria-describedby="rsv-nom-err">
+                <p class="error" id="rsv-nom-err"></p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div>
+                <label for="rsv-email">Email</label>
+                <input class="field" id="rsv-email" name="email" type="email" autocomplete="email" required aria-describedby="rsv-email-err">
+                <p class="error" id="rsv-email-err"></p>
+              </div>
+              <div>
+                <label for="rsv-tel">Phone <span class="muted" style="font-weight:var(--weight-body)">(optional)</span></label>
+                <input class="field" id="rsv-tel" name="tel" type="tel" autocomplete="tel">
+                <p class="hint">For a quick chat before we confirm.</p>
+              </div>
+            </div>
+            <div>
+              <label for="rsv-message">Special needs <span class="muted" style="font-weight:var(--weight-body)">(optional)</span></label>
+              <textarea class="field" id="rsv-message" name="message" placeholder="Diet, mobility, a health situation we should know about, the person coming with you…"></textarea>
+            </div>
+            <label class="check" for="rsv-cg" style="font-weight:var(--weight-body)">
+              <input id="rsv-cg" type="checkbox" name="conditions" value="oui" required aria-describedby="rsv-cg-err">
+              <span>I have read the <a href="conditions-generales.html" target="_blank" rel="noopener">terms and conditions</a> and understand that some sessions and devices have specific contraindications, communicated before each session and on simple request.</span>
+            </label>
+            <p class="error" id="rsv-cg-err"></p>
+            <label class="check" for="rsv-lettre" style="font-weight:var(--weight-body)">
+              <input id="rsv-lettre" type="checkbox" name="lettre" value="oui">
+              <span>I would also like to receive the hoona newsletter.</span>
+            </label>
+          </div>
+        </fieldset>
+
+      </div>
+
+      <aside class="rsv__recap" aria-labelledby="recap-title">
+        <p class="insert" id="recap-title">Summary</p>
+        <dl class="rsv__lines">
+          <div><dt>Retreat</dt><dd data-recap="sejour">to be chosen</dd></div>
+          <div><dt>Guests</dt><dd data-recap="personnes">1 person</dd></div>
+          <div><dt>Room</dt><dd data-recap="chambre">to be chosen</dd></div>
+          <div><dt>Per person</dt><dd data-recap="unit">depends on the room</dd></div>
+        </dl>
+        <p class="rsv__total"><span>Total</span><strong data-recap="total">depends on the room</strong></p>
+        <p class="rsv__deposit muted" data-recap="deposit">The retreat is paid in one go, through the payment link sent after confirmation.</p>
+
+        <input type="hidden" name="sejour_libelle" data-h="sejour_libelle">
+        <input type="hidden" name="chambre_libelle" data-h="chambre_libelle">
+        <input type="hidden" name="prix_par_personne" data-h="prix_par_personne">
+        <input type="hidden" name="total" data-h="total">
+        <input type="hidden" name="acompte" data-h="acompte">
+        <input type="hidden" name="solde" data-h="solde">
+        <input type="hidden" name="langue" value="en">
+        <input type="hidden" name="page" data-h="page">
+        <input type="hidden" name="utm_source" data-h="utm_source">
+        <input type="hidden" name="utm_medium" data-h="utm_medium">
+        <input type="hidden" name="utm_campaign" data-h="utm_campaign">
+        <input type="hidden" name="utm_content" data-h="utm_content">
+        <input type="hidden" name="gclid" data-h="gclid">
+        <input type="hidden" name="fbclid" data-h="fbclid">
+
+        <div class="actions">
+          <button class="btn" type="submit" data-submit>Send my booking request</button>
+        </div>
+        <p class="form__status" role="status" aria-live="polite" data-status></p>
+        <p class="rsv__note muted">No commitment until payment is made. We reply within two working days, by email or by phone.</p>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="section section--deep" aria-labelledby="inclus-title">
+  <div class="wrap doc">
+    <div>
+      <h2 id="inclus-title" style="font-size:var(--text-xl)">What the retreat includes</h2>
+    </div>
+    <div class="stack">
+      <div class="rows rows--compact">
+        <div class="row row--3"><span class="row__title">Accommodation</span><span class="row__desc">5 days and 4 nights in our dedicated guesthouse, in a comfort, premium or shared room.</span><span class="row__meta">4 nights</span></div>
+        <div class="row row--3"><span class="row__title">One-to-one guidance</span><span class="row__desc">Three guidance sessions support you, one before, one during and one after your retreat.</span><span class="row__meta">3 guidance sessions</span></div>
+        <div class="row row--3"><span class="row__title">Personalised sessions</span><span class="row__desc">Massages and well-being technologies, chosen according to your needs.</span><span class="row__meta">around fifteen</span></div>
+        <div class="row row--3"><span class="row__title">Group sessions</span><span class="row__desc">Yoga, sound relaxation, Nordic walking and sharing circles, in a small group.</span><span class="row__meta">around fifteen</span></div>
+        <div class="row row--3"><span class="row__title">Food</span><span class="row__desc">Healthy, delicious and balanced cooking, approved by our team to support your microbiome.</span><span class="row__meta">full board</span></div>
+      </div>
+      <p class="muted" style="font-size:var(--text-sm)">A question before booking? <a href="echange-decouverte.html">A 20-minute discovery call</a> with the team, or call <a href="tel:+32471250922" style="white-space:nowrap">+32 471 25 09 22</a>.</p>
+    </div>
+  </div>
+</section>
+
+<script src="assets/js/reserver.js?v=15" defer></script>

@@ -17,7 +17,28 @@
   var hidden = {};
   [].forEach.call(form.querySelectorAll("[data-h]"), function (el) { hidden[el.getAttribute("data-h")] = el; });
 
-  function eur(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €"; }
+  /* Textes et formats par langue : window.HOONA_I18N (clés rsv_*), repli sur le français */
+  var T = window.HOONA_I18N || {};
+  var LOCALE = { fr: "fr-BE", nl: "nl-BE", en: "en-GB" }[T.lang] || "fr-BE";
+  var FR = {
+    choose: "à choisir", person: "personne", people: "personnes",
+    dep_room: "Acompte de {pct} % à la réservation : {deposit}. Solde de {balance} avant le séjour.",
+    full_room: "Montant à régler à la réservation : {total}, par le lien de paiement envoyé après confirmation.",
+    dep_idle: "Un acompte de {pct} % confirme la réservation. Le solde se règle avant le séjour.",
+    full_idle: "Le séjour se règle en une fois, par le lien de paiement envoyé après confirmation.",
+    err_stay: tx("err_stay"), err_room: tx("err_room"),
+    err_email: "Vérifiez l'adresse e-mail.", err_terms: "Merci de confirmer avoir lu les conditions.",
+    err_required: "Ce champ est nécessaire.", sending: tx("sending"),
+    fail: tx("fail")
+  };
+  function tx(key, vars) {
+    var s = T["rsv_" + key] || FR[key] || "";
+    return s.replace(/\{(\w+)\}/g, function (m, k) { return vars && vars[k] !== undefined ? vars[k] : m; });
+  }
+  var nf = null;
+  /* En français, le site écrit « 2.950 € » partout : on garde ce format ; NL et EN suivent leur locale. */
+  if (LOCALE !== "fr-BE") { try { nf = new Intl.NumberFormat(LOCALE, { style: "currency", currency: "EUR", maximumFractionDigits: 0 }); } catch (e) {} }
+  function eur(n) { return nf ? nf.format(n) : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €"; }
   function count() { return Math.min(MAX, Math.max(1, parseInt(people.value, 10) || 1)); }
   function checked(name) { return form.querySelector('input[name="' + name + '"]:checked'); }
   function setError(key, msg) {
@@ -71,18 +92,16 @@
     var total = unit * n;
     var deposit = Math.round(total * DEPOSIT / 100);
 
-    recap.sejour.textContent = stay ? stay.getAttribute("data-label") : "à choisir";
-    recap.personnes.textContent = n + (n > 1 ? " personnes" : " personne");
-    recap.chambre.textContent = room ? room.getAttribute("data-label") : "à choisir";
+    recap.sejour.textContent = stay ? stay.getAttribute("data-label") : tx("choose");
+    recap.personnes.textContent = n + " " + tx(n > 1 ? "people" : "person");
+    recap.chambre.textContent = room ? room.getAttribute("data-label") : tx("choose");
     recap.unit.textContent = room ? eur(unit) : "·";
     recap.total.textContent = room ? eur(total) : "·";
     recap.deposit.textContent = room
       ? (DEPOSIT < 100
-          ? "Acompte de " + DEPOSIT + " % à la réservation : " + eur(deposit) + ". Solde de " + eur(total - deposit) + " avant le séjour."
-          : "Montant à régler à la réservation : " + eur(total) + ", par le lien de paiement envoyé après confirmation.")
-      : (DEPOSIT < 100
-          ? "Un acompte de " + DEPOSIT + " % confirme la réservation. Le solde se règle avant le séjour."
-          : "Le séjour se règle en une fois, par le lien de paiement envoyé après confirmation.");
+          ? tx("dep_room", { pct: DEPOSIT, deposit: eur(deposit), balance: eur(total - deposit) })
+          : tx("full_room", { total: eur(total) }))
+      : tx(DEPOSIT < 100 ? "dep_idle" : "full_idle", { pct: DEPOSIT });
 
     hidden.sejour_libelle.value = stay ? stay.getAttribute("data-label") : "";
     hidden.chambre_libelle.value = room ? room.getAttribute("data-label") : "";
@@ -113,7 +132,7 @@
       var bad = !f.checkValidity();
       f.setAttribute("aria-invalid", String(bad));
       setError(f.id.replace(/^rsv-/, ""), bad
-        ? (f.type === "email" ? "Vérifiez l'adresse e-mail." : f.type === "checkbox" ? "Merci de confirmer avoir lu les conditions." : "Ce champ est nécessaire.")
+        ? (f.type === "email" ? tx("err_email") : f.type === "checkbox" ? tx("err_terms") : tx("err_required"))
         : "");
       if (bad) { ok = false; first = first || f; }
     });

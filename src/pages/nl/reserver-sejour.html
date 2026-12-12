@@ -1,0 +1,174 @@
+<!--
+title: Een retreat boeken | hoona Tervuren
+description: Kies je data, je kamer en het aantal deelnemers. De retreat betaal je in één keer, via een betaallink die je na bevestiging ontvangt.
+nav: SEJOURS
+-->
+
+<header class="wrap page-head page-head--compact">
+  <ol class="crumbs" aria-label="Kruimelpad"><li><a href="index.html">Home</a></li><li><a href="sejours.html">Retreats</a></li><li><span aria-current="page">Boeken</span></li></ol>
+  <h1>Mijn retreat boeken</h1>
+  <p class="chapeau">Vijf dagen en vier nachten, van maandag tot vrijdag, in een kleine groep. Kies een datum, het aantal deelnemers en je kamer: wij komen bij je terug met de betaallink voor de retreat.</p>
+</header>
+
+<section class="section section--tight" aria-label="Boekingsformulier">
+  <div class="wrap">
+    <form class="rsv" id="rsv-form" name="reservation-sejour" method="post" action="merci-sejour.html"
+          data-rsv data-endpoint="/envoi.php" novalidate
+          data-deposit="100" data-max-people="8">
+      <input type="hidden" name="form-name" value="reservation-sejour">
+      <p class="visually-hidden" aria-hidden="true"><label>Laat dit veld leeg <input name="site" tabindex="-1" autocomplete="off"></label></p>
+
+      <div class="rsv__steps">
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">1</span>De datum van de retreat</legend>
+          <div class="rsv__dates dates--fold" data-dates>
+{{SEJOURS_OPTIONS}}
+          </div>
+          <button type="button" class="link" data-dates-more>Alle data bekijken</button>
+          <p class="rsv__none muted" data-none hidden>De volgende data zijn in voorbereiding. Schrijf ons op <a href="mailto:hello@hoona.life">hello@hoona.life</a> om de volgende data te ontvangen.</p>
+          <p class="error" data-err="sejour"></p>
+        </fieldset>
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">2</span>Het aantal deelnemers</legend>
+          <div class="rsv__people">
+            <div class="stepper" data-stepper>
+              <button class="stepper__btn" type="button" data-step="-1" aria-label="Eén persoon minder">−</button>
+              <label class="visually-hidden" for="rsv-personnes">Aantal deelnemers</label>
+              <input class="stepper__value" id="rsv-personnes" name="personnes" type="number" inputmode="numeric" min="1" max="8" value="1" required>
+              <button class="stepper__btn" type="button" data-step="1" aria-label="Eén persoon meer">+</button>
+            </div>
+            <p class="hint">De gedeelde kamer is beschikbaar vanaf twee deelnemers die samen komen.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">3</span>De kamer</legend>
+          <div class="rsv__rooms" data-rooms>
+            <label class="rsv__room">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="De foto van de standaardkamer vergroten"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="Een kamer met tweepersoonsbed, een hoofdbord van houten latten, een marineblauwe sprei en een raam met uitzicht op de bomen" width="1800" height="1200" loading="lazy" decoding="async"></button>
+              <input type="radio" name="chambre" value="confort" data-price="2950" data-label="Standaardkamer" required>
+              <span class="rsv__room-name">Standaardkamer</span>
+              <span class="rsv__room-desc">Een eenvoudig en lichtrijk cocon van 18 tot 21 m², met een groot tweepersoonsbed, een hoofdbord in licht hout en je eigen badkamer met douche. 's Avonds doet de rust van het huis de rest.</span>
+              <span class="rsv__room-price">2.950 € <small>per persoon</small></span>
+            </label>
+            <label class="rsv__room">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="De foto van de premiumkamer vergroten"><img class="rsv__room-img" src="assets/img/maison-chambre-double.webp" alt="Een kamer met tweepersoonsbed, een hoofdbord van houten latten, een marineblauwe sprei en een raam met uitzicht op de bomen" width="1800" height="1200" loading="lazy" decoding="async"></button>
+              <input type="radio" name="chambre" value="premium" data-price="3350" data-label="Premiumkamer">
+              <span class="rsv__room-name">Premiumkamer</span>
+              <span class="rsv__room-desc">Meer ruimte en een raam met uitzicht op de tuin. In deze kamer van 23 tot 38 m² vind je een groot tweepersoonsbed, een hoekje om te lezen of te schrijven en je eigen badkamer met douche. Zo gaat de zachtheid van de dag nog even door.</span>
+              <span class="rsv__room-price">3.350 € <small>per persoon</small></span>
+            </label>
+            <label class="rsv__room" data-min-people="2">
+              <button class="rsv__zoom" type="button" data-zoom aria-label="De foto van de gedeelde kamer vergroten"><img class="rsv__room-img" src="assets/img/maison-chambre-twin.webp" alt="Een kamer onder het dak met twee houten eenpersoonsbedden, marineblauwe sprei en een bureau bij het raam" width="1772" height="1181" loading="lazy" decoding="async"></button>
+              <input type="radio" name="chambre" value="partagee" data-price="2650" data-label="Gedeelde kamer">
+              <span class="rsv__room-name">Gedeelde kamer</span>
+              <span class="rsv__room-desc">Kom je met z'n tweeën? Dan delen jullie een van onze grote kamers van 23 tot 38 m², met twee eenpersoonsbedden, uitzicht op de tuin en een eigen badkamer met douche. Ieder zijn eigen bed, de retreat beleven jullie samen.</span>
+              <span class="rsv__room-price">2.650 € <small>per persoon</small></span>
+            </label>
+          </div>
+          <p class="muted" style="font-size:var(--text-sm)">In elke kamer liggen een badjas, badlinnen, een haardroger, zeep, shampoo en conditioner voor je klaar, evenals een e-reader om in bed te lezen.</p>
+          <p class="error" data-err="chambre"></p>
+        </fieldset>
+
+        <fieldset class="rsv__step">
+          <legend><span class="rsv__num">4</span>Je gegevens</legend>
+          <div class="form">
+            <div class="form__row">
+              <div>
+                <label for="rsv-prenom">Voornaam</label>
+                <input class="field" id="rsv-prenom" name="prenom" autocomplete="given-name" required aria-describedby="rsv-prenom-err">
+                <p class="error" id="rsv-prenom-err"></p>
+              </div>
+              <div>
+                <label for="rsv-nom">Achternaam</label>
+                <input class="field" id="rsv-nom" name="nom" autocomplete="family-name" required aria-describedby="rsv-nom-err">
+                <p class="error" id="rsv-nom-err"></p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div>
+                <label for="rsv-email">E-mail</label>
+                <input class="field" id="rsv-email" name="email" type="email" autocomplete="email" required aria-describedby="rsv-email-err">
+                <p class="error" id="rsv-email-err"></p>
+              </div>
+              <div>
+                <label for="rsv-tel">Telefoon <span class="muted" style="font-weight:var(--weight-body)">(facultatief)</span></label>
+                <input class="field" id="rsv-tel" name="tel" type="tel" autocomplete="tel">
+                <p class="hint">Voor een snel gesprek voordat we bevestigen.</p>
+              </div>
+            </div>
+            <div>
+              <label for="rsv-message">Bijzondere behoeften <span class="muted" style="font-weight:var(--weight-body)">(facultatief)</span></label>
+              <textarea class="field" id="rsv-message" name="message" placeholder="Voeding, mobiliteit, een gezondheidssituatie die we moeten kennen, de persoon die met je meekomt…"></textarea>
+            </div>
+            <label class="check" for="rsv-cg" style="font-weight:var(--weight-body)">
+              <input id="rsv-cg" type="checkbox" name="conditions" value="oui" required aria-describedby="rsv-cg-err">
+              <span>Ik heb kennisgenomen van de <a href="conditions-generales.html" target="_blank" rel="noopener">algemene voorwaarden</a> en ervan dat sommige sessies en toestellen specifieke contra-indicaties hebben, die vóór elke sessie en op eenvoudig verzoek worden meegedeeld.</span>
+            </label>
+            <p class="error" id="rsv-cg-err"></p>
+            <label class="check" for="rsv-lettre" style="font-weight:var(--weight-body)">
+              <input id="rsv-lettre" type="checkbox" name="lettre" value="oui">
+              <span>Ik wil ook de hoona-nieuwsbrief ontvangen.</span>
+            </label>
+          </div>
+        </fieldset>
+
+      </div>
+
+      <aside class="rsv__recap" aria-labelledby="recap-title">
+        <p class="insert" id="recap-title">Overzicht</p>
+        <dl class="rsv__lines">
+          <div><dt>Retreat</dt><dd data-recap="sejour">te kiezen</dd></div>
+          <div><dt>Deelnemers</dt><dd data-recap="personnes">1 persoon</dd></div>
+          <div><dt>Kamer</dt><dd data-recap="chambre">te kiezen</dd></div>
+          <div><dt>Per persoon</dt><dd data-recap="unit">afhankelijk van de kamer</dd></div>
+        </dl>
+        <p class="rsv__total"><span>Totaal</span><strong data-recap="total">afhankelijk van de kamer</strong></p>
+        <p class="rsv__deposit muted" data-recap="deposit">De retreat betaal je in één keer, via de betaallink die je na bevestiging ontvangt.</p>
+
+        <input type="hidden" name="sejour_libelle" data-h="sejour_libelle">
+        <input type="hidden" name="chambre_libelle" data-h="chambre_libelle">
+        <input type="hidden" name="prix_par_personne" data-h="prix_par_personne">
+        <input type="hidden" name="total" data-h="total">
+        <input type="hidden" name="acompte" data-h="acompte">
+        <input type="hidden" name="solde" data-h="solde">
+        <input type="hidden" name="langue" value="nl">
+        <input type="hidden" name="page" data-h="page">
+        <input type="hidden" name="utm_source" data-h="utm_source">
+        <input type="hidden" name="utm_medium" data-h="utm_medium">
+        <input type="hidden" name="utm_campaign" data-h="utm_campaign">
+        <input type="hidden" name="utm_content" data-h="utm_content">
+        <input type="hidden" name="gclid" data-h="gclid">
+        <input type="hidden" name="fbclid" data-h="fbclid">
+
+        <div class="actions">
+          <button class="btn" type="submit" data-submit>Mijn boekingsaanvraag versturen</button>
+        </div>
+        <p class="form__status" role="status" aria-live="polite" data-status></p>
+        <p class="rsv__note muted">Vrijblijvend zolang de betaling niet is gedaan. Antwoord binnen twee werkdagen, per e-mail of telefonisch.</p>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="section section--deep" aria-labelledby="inclus-title">
+  <div class="wrap doc">
+    <div>
+      <h2 id="inclus-title" style="font-size:var(--text-xl)">Wat de retreat omvat</h2>
+    </div>
+    <div class="stack">
+      <div class="rows rows--compact">
+        <div class="row row--3"><span class="row__title">Verblijf</span><span class="row__desc">5 dagen en 4 nachten in ons eigen gastenhuis, in een standaard-, premium- of gedeelde kamer.</span><span class="row__meta">4 nachten</span></div>
+        <div class="row row--3"><span class="row__title">Individuele begeleidingen</span><span class="row__desc">Drie begeleidingen ondersteunen je, één voor, één tijdens en één na je retreat.</span><span class="row__meta">3 begeleidingen</span></div>
+        <div class="row row--3"><span class="row__title">Persoonlijke sessies</span><span class="row__desc">Massages en welzijnstechnologieën, gekozen naargelang je behoeften.</span><span class="row__meta">een vijftiental</span></div>
+        <div class="row row--3"><span class="row__title">Groepssessies</span><span class="row__desc">Yoga, klankrelaxatie, nordic walking en praatcirkels, in een kleine groep.</span><span class="row__meta">een vijftiental</span></div>
+        <div class="row row--3"><span class="row__title">Voeding</span><span class="row__desc">Een gezonde, smaakvolle en evenwichtige keuken, goedgekeurd door ons team om je microbioom te ondersteunen.</span><span class="row__meta">volpension</span></div>
+      </div>
+      <p class="muted" style="font-size:var(--text-sm)">Een vraag voordat je boekt? <a href="echange-decouverte.html">Een kennismakingsgesprek van 20 minuten</a> met het team, of bel <a href="tel:+32471250922" style="white-space:nowrap">+32 471 25 09 22</a>.</p>
+    </div>
+  </div>
+</section>
+
+<script src="assets/js/reserver.js?v=15" defer></script>

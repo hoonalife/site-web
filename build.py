@@ -1566,7 +1566,8 @@ def tag_acuity_links(langs):
         return tag
 
     # Boutons vers la demande de séjour : page Réserver en FR, formulaire de contact (sujet séjour) en NL et EN.
-    sejour_re = re.compile(r'<a\b[^>]*\bhref="(?:[^"]*/)?(?:reserver-sejour|contact\?sujet=sejour)[^"]*"[^>]*>')
+    names = {"reserver-sejour"} | {v["pages"]["reserver-sejour"] for k, v in _slugs().items() if not k.startswith("_") and "reserver-sejour" in v.get("pages", {})}
+    sejour_re = re.compile(r'<a\b[^>]*\bhref="(?:[^"]*/)?(?:%s|contact\?sujet=sejour)(?:[?#"][^"]*)?"[^>]*>' % "|".join(sorted(map(re.escape, names))))
 
     def sub_sejour(m):
         count["sejour"] += 1

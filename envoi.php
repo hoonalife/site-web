@@ -134,8 +134,9 @@ $hits[] = $now;
 $email = champ('email', 254);
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) repondre(false, 400);
 
-$lang = champ('langue', 5);
-if ($form === 'demande-entreprise' || $form === 'reservation-sejour' || !in_array($lang, LANGS, true)) $lang = 'fr';
+// Langue du visiteur. Dans demande-entreprise, le champ « langue » est celui de l'activité : la langue du site vient de « langue_site ».
+$lang = champ($form === 'demande-entreprise' ? 'langue_site' : 'langue', 5);
+if (!in_array($lang, LANGS, true)) $lang = 'fr';
 
 $hoteProd = in_array($_SERVER['HTTP_HOST'] ?? '', ['www.hoona.life', 'hoona.life'], true);
 $prefixe = $hoteProd ? '' : '[TEST ' . ($_SERVER['HTTP_HOST'] ?? '?') . '] ';
@@ -160,6 +161,11 @@ $signatures = [
     'fr' => $signature,
     'nl' => '<p>Het hoona-team<br>Elisabethlaan 6, 3080 Tervuren<br>+32 471 25 09 22 · <a href="mailto:hello@hoona.life">hello@hoona.life</a></p>',
     'en' => '<p>The hoona team<br>Elisabethlaan 6, 3080 Tervuren<br>+32 471 25 09 22 · <a href="mailto:hello@hoona.life">hello@hoona.life</a></p>',
+];
+// Pages de remerciement après un envoi sans JavaScript. Vide = retour à la page d'origine (pages NL/EN à renseigner une fois créées).
+$merci = [
+    'demande-entreprise' => ['fr' => '/fr/merci-entreprise', 'nl' => '/nl/bedankt-bedrijven', 'en' => '/en/thank-you-companies'],
+    'reservation-sejour' => ['fr' => '/fr/merci-sejour', 'nl' => '/nl/bedankt-retreat', 'en' => '/en/thank-you-retreat'],
 ];
 $admin = ['email' => $cfg['to']];
 $equipe = ['email' => $cfg['to'], 'name' => 'hoona'];
@@ -204,7 +210,7 @@ if ($form === 'demande-entreprise') {
     $nom = champ('nom', 120);
     $societe = champ('societe', 160);
     if ($nom === '' || $societe === '') repondre(false, 400);
-    $lignes = ['Entreprise' => $societe, 'Fonction' => champ('fonction', 120), 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40),
+    $lignes = ['Langue du visiteur' => strtoupper($lang), 'Entreprise' => $societe, 'Fonction' => champ('fonction', 120), 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40),
                'Participants' => champ('participants', 40), 'Format' => champ('format', 120), 'Période' => champ('periode', 120),
                'Objectifs' => champ('objectif', 400), "Langue de l'activité" => champ('langue', 40), 'Budget' => champ('budget', 120),
                'Message' => champ('message', 5000), 'Page' => champ('page', 200)];
@@ -212,10 +218,19 @@ if ($form === 'demande-entreprise') {
                   page_html('<p>Nouvelle demande reçue par le formulaire entreprises.</p>' . tableau($lignes)), ['email' => $email, 'name' => $nom])) {
         repondre(false, 502);
     }
-    courriel($cfg, ['email' => $email, 'name' => $nom], $prefixe . 'hoona : votre demande pour votre équipe',
-             page_html('<p>Bonjour ' . h($nom) . ',</p><p>Votre demande pour votre équipe est bien arrivée. Nous revenons vers vous par e-mail ou par téléphone pour fixer un premier échange.</p>'
-                       . tableau(array_intersect_key($lignes, array_flip(['Entreprise', 'Participants', 'Format', 'Période', 'Message']))) . $signature), $equipe);
-    repondre(true, 200, '/fr/merci-entreprise.html');
+    $accuse = [
+        'fr' => ['hoona : votre demande pour votre équipe', '<p>Bonjour %s,</p><p>Votre demande pour votre équipe est bien arrivée. Nous revenons vers vous par e-mail ou par téléphone pour fixer un premier échange.</p>',
+                 ['Entreprise' => 'Entreprise', 'Participants' => 'Participants', 'Format' => 'Format', 'Période' => 'Période', 'Message' => 'Message']],
+        'nl' => ['hoona: je aanvraag voor jouw team', '<p>Hallo %s,</p><p>Je aanvraag voor jouw team is goed aangekomen. We nemen per e-mail of telefoon contact met je op om een eerste gesprek te plannen.</p>',
+                 ['Entreprise' => 'Bedrijf', 'Participants' => 'Deelnemers', 'Format' => 'Formule', 'Période' => 'Periode', 'Message' => 'Bericht']],
+        'en' => ['hoona: your request for your team', '<p>Hello %s,</p><p>Your request for your team has reached us. We will get back to you by e-mail or phone to set up a first conversation.</p>',
+                 ['Entreprise' => 'Company', 'Participants' => 'Participants', 'Format' => 'Format', 'Période' => 'Period', 'Message' => 'Message']],
+    ][$lang];
+    $recapAccuse = [];
+    foreach ($accuse[2] as $cle => $libelle) $recapAccuse[$libelle] = $lignes[$cle] ?? '';
+    courriel($cfg, ['email' => $email, 'name' => $nom], $prefixe . $accuse[0],
+             page_html(sprintf($accuse[1], h($nom)) . tableau($recapAccuse) . $signatures[$lang]), $equipe);
+    repondre(true, 200, $merci['demande-entreprise'][$lang]);
 }
 
 /* ---------- Réservation de séjour ---------- */
@@ -228,7 +243,7 @@ if ($form === 'reservation-sejour') {
     $recap = ['Séjour' => champ('sejour_libelle', 200) ?: champ('sejour', 80), 'Chambre' => champ('chambre_libelle', 120) ?: champ('chambre', 40),
               'Personnes' => champ('personnes', 5), 'Prix par personne' => $eur('prix_par_personne'), 'Total' => $eur('total'),
               'Montant à régler à la réservation' => $eur('acompte'), 'Solde' => in_array(champ('solde', 20), ['', '0'], true) ? '' : $eur('solde')];
-    $lignes = $recap + ['Prénom' => $prenom, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Message' => champ('message', 5000),
+    $lignes = $recap + ['Langue' => strtoupper($lang), 'Prénom' => $prenom, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Message' => champ('message', 5000),
               'Conditions acceptées' => 'oui', 'Lettre hoona' => $lettre ? 'oui' : 'non', 'Page' => champ('page', 200),
               'utm_source' => champ('utm_source', 100), 'utm_medium' => champ('utm_medium', 100), 'utm_campaign' => champ('utm_campaign', 100),
               'utm_content' => champ('utm_content', 100), 'gclid' => champ('gclid', 200), 'fbclid' => champ('fbclid', 200)];
@@ -236,11 +251,23 @@ if ($form === 'reservation-sejour') {
                   page_html('<p>Nouvelle demande de réservation de séjour.</p>' . tableau($lignes)), ['email' => $email, 'name' => "$prenom $nom"])) {
         repondre(false, 502);
     }
-    courriel($cfg, ['email' => $email, 'name' => "$prenom $nom"], $prefixe . 'hoona : votre demande de réservation',
-             page_html('<p>Bonjour ' . h($prenom) . ',</p><p>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement du séjour.</p>'
-                       . tableau($recap) . $signature), $equipe);
-    if ($lettre) inscrire($cfg, $email, 'fr');
-    repondre(true, 200, '/fr/merci-sejour.html');
+    $accuse = [
+        'fr' => ['hoona : votre demande de réservation', '<p>Bonjour %s,</p><p>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement du séjour.</p>',
+                 ['Séjour' => 'Séjour', 'Chambre' => 'Chambre', 'Personnes' => 'Personnes', 'Prix par personne' => 'Prix par personne', 'Total' => 'Total',
+                  'Montant à régler à la réservation' => 'Montant à régler à la réservation', 'Solde' => 'Solde']],
+        'nl' => ['hoona: je reserveringsaanvraag', '<p>Hallo %s,</p><p>Je reserveringsaanvraag is goed aangekomen. Binnen twee werkdagen nemen we per e-mail of telefoon contact met je op, met de betaallink voor de retreat.</p>',
+                 ['Séjour' => 'Retreat', 'Chambre' => 'Kamer', 'Personnes' => 'Personen', 'Prix par personne' => 'Prijs per persoon', 'Total' => 'Totaal',
+                  'Montant à régler à la réservation' => 'Te betalen bij de reservatie', 'Solde' => 'Saldo']],
+        'en' => ['hoona: your booking request', '<p>Hello %s,</p><p>Your booking request has reached us. We will get back to you within two working days, by e-mail or phone, with the payment link for the retreat.</p>',
+                 ['Séjour' => 'Retreat', 'Chambre' => 'Room', 'Personnes' => 'Guests', 'Prix par personne' => 'Price per person', 'Total' => 'Total',
+                  'Montant à régler à la réservation' => 'Amount due at booking', 'Solde' => 'Balance']],
+    ][$lang];
+    $recapAccuse = [];
+    foreach ($accuse[2] as $cle => $libelle) $recapAccuse[$libelle] = $recap[$cle] ?? '';
+    courriel($cfg, ['email' => $email, 'name' => "$prenom $nom"], $prefixe . $accuse[0],
+             page_html(sprintf($accuse[1], h($prenom)) . tableau($recapAccuse) . $signatures[$lang]), $equipe);
+    if ($lettre) inscrire($cfg, $email, $lang);
+    repondre(true, 200, $merci['reservation-sejour'][$lang]);
 }
 
 repondre(false, 400);

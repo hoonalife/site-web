@@ -22,7 +22,17 @@
       "journal/le-microbiote-socle-discret": "journaal/het-microbioom",
       "journal/le-sommeil-commence-le-matin": "journaal/slaap-begint-s-ochtends",
       "journal/marche-nordique-foret-de-soignes": "journaal/wandelen-met-stokken-zonienwoud",
-      "journal/prendre-soin-de-soi-quand-tout-le-monde-compte-sur-vous": "journaal/voor-jezelf-zorgen"
+      "journal/prendre-soin-de-soi-quand-tout-le-monde-compte-sur-vous": "journaal/voor-jezelf-zorgen",
+      "bain-de-gongs": "gongbad",
+      "entreprises": "bedrijven",
+      "hoona-soutien": "hoona-steunt",
+      "merci-entreprise": "bedankt-bedrijven",
+      "merci-sejour": "bedankt-retreat",
+      "reserver-sejour": "retreat-reserveren",
+      "conditions-generales": "algemene-voorwaarden",
+      "confidentialite": "privacybeleid",
+      "cookies": "cookies",
+      "non-responsabilite": "disclaimer"
     },
     "anchors": {
       "acces": "route",
@@ -45,7 +55,10 @@
       "technologies": "technologieen",
       "themes": "themas"
     },
-    "anchor_prefixes": {"journee-": "dag-", "demi-": "halve-dag-"}
+    "anchor_prefixes": {
+      "journee-": "dag-",
+      "demi-": "halve-dag-"
+    }
   },
   "en": {
     "pages": {
@@ -73,7 +86,13 @@
       "journal/le-microbiote-socle-discret": "journal/the-microbiome",
       "journal/le-sommeil-commence-le-matin": "journal/sleep-begins-in-the-morning",
       "journal/marche-nordique-foret-de-soignes": "journal/nordic-walking-sonian-forest",
-      "journal/prendre-soin-de-soi-quand-tout-le-monde-compte-sur-vous": "journal/taking-care-of-yourself"
+      "journal/prendre-soin-de-soi-quand-tout-le-monde-compte-sur-vous": "journal/taking-care-of-yourself",
+      "bain-de-gongs": "gong-bath",
+      "entreprises": "companies",
+      "hoona-soutien": "hoona-supports",
+      "merci-entreprise": "thank-you-companies",
+      "merci-sejour": "thank-you-retreat",
+      "reserver-sejour": "book-a-retreat"
     },
     "anchors": {
       "acces": "directions",
@@ -96,6 +115,9 @@
       "technologies": "technologies",
       "themes": "themes"
     },
-    "anchor_prefixes": {"journee-": "day-", "demi-": "half-day-"}
+    "anchor_prefixes": {
+      "journee-": "day-",
+      "demi-": "half-day-"
+    }
   }
 }
