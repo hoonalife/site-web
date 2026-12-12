@@ -11,8 +11,9 @@ Ces fichiers ne sont pas copiés par `build.py` dans `dist/` : ils sont posés �
 | `htaccess-bascule` | Fichier posé sur `hoonasite/prod/` le 10 décembre 2026, avant le changement de dossier racine : `htaccess-prod` précédé d'un bloc qui limite le mot de passe et le noindex à new.hoona.life et répond 404 pour `/publish/` sur www. Aucune fenêtre 401 sur www pendant la propagation d'OVH, new reste protégé après la bascule. Régénéré par `make-htaccess-bascule.sh` : ne pas éditer son corps. |
 | `make-htaccess-bascule.sh` | Reconstruit `htaccess-bascule` depuis `htaccess-prod` (le bloc de tête est conservé jusqu'au repère « fin du bloc de bascule »). |
 | `test-redirections.sh` | Rejoue par curl les cas de `test-redirections.tsv` contre une adresse (`--netrc` par défaut, `-n` sans, `-H` en-têtes, `-q` échecs seulement). |
-| `test-redirections.tsv` | 429 cas : générés depuis `htaccess-prod` par `genere-tests.py`, puis les cas manuels. Ne pas éditer à la main. |
+| `test-redirections.tsv` | 557 cas : générés depuis `htaccess-prod` par `genere-tests.py`, puis les cas manuels. Ne pas éditer à la main. |
 | `test-cas-manuels.tsv` | Cas écrits à la main (racine, URL sans `.html`, accents, paramètres, 403, 404, 200, deux sauts). |
+| `redirections-slugs.py` | Génère la section 6j (anciens noms français → slugs NL et EN actuels) et réécrit les cibles de `htaccess-prod`. Table `OLD_SLUGS` : anciens slugs traduits déjà en ligne (`/nl/retreats` et `/en/retreats` → `immersieve-verblijven` et `immersive-stays`, 12 déc. 2026). Ordre : `redirections-slugs.py`, `urls-propres.py`, `make-htaccess-bascule.sh`, `genere-tests.py`. |
 | `genere-tests.py` | Génère `test-redirections.tsv`. À relancer après toute modification de `htaccess-prod`. |
 
 ## Avant la bascule : test sur new.hoona.life (sur demande de Romuald seulement)

@@ -71,9 +71,36 @@
 /nl/journaal/de-eerste-detox.html	301	/nl/journaal/de-eerste-detox
 /nl/journaal/de-eerste-detox	200	-
 /nl/journal/la-premiere-detox.html	301	/nl/journaal/de-eerste-detox
-/en/retreats.html	301	/en/retreats
-/en/retreats	200	-
-/en/sejours	301	/en/retreats
+/en/immersive-stays.html	301	/en/immersive-stays
+/en/immersive-stays	200	-
+/nl/immersieve-verblijven.html	301	/nl/immersieve-verblijven
+/nl/immersieve-verblijven	200	-
+/en/sejours	301	/en/immersive-stays
+/nl/sejours	301	/nl/immersieve-verblijven
+
+# Anciens slugs /nl/retreats et /en/retreats (en ligne du 10 au 12 déc. 2026) : un seul saut vers la nouvelle adresse propre,
+# avec ou sans .html, avec ou sans barre finale, casse libre, chaîne de requête conservée
+/en/retreats	301	/en/immersive-stays
+/en/retreats.html	301	/en/immersive-stays
+/en/retreats/	301	/en/immersive-stays
+/en/Retreats.HTML	301	/en/immersive-stays
+/EN/retreats	301	/en/immersive-stays
+/en/retreats?utm_source=test&utm_campaign=x	301	/en/immersive-stays?utm_source=test&utm_campaign=x
+/en/retreats.html?utm_source=test	301	/en/immersive-stays?utm_source=test
+/nl/retreats	301	/nl/immersieve-verblijven
+/nl/retreats.html	301	/nl/immersieve-verblijven
+/nl/retreats/	301	/nl/immersieve-verblijven
+/nl/Retreats.html	301	/nl/immersieve-verblijven
+/nl/retreats?utm_source=test	301	/nl/immersieve-verblijven?utm_source=test
+# Anciennes adresses Drupal qui menaient à /en/retreats : toujours un seul saut, directement vers la nouvelle adresse
+/en/detox-retreat	301	/en/immersive-stays
+/en/detox-retreat/	301	/en/immersive-stays
+/en/retreats2	301	/en/immersive-stays
+/retreat	301	/en/immersive-stays
+/retreat/	301	/en/immersive-stays
+/stays	301	/en/immersive-stays
+/en/node/3	301	/en/immersive-stays
+/en/stays-experiences	301	/en/immersive-stays
 /sitemap.xml	200	-
 /robots.txt	200	-
 /llms.txt	200	-

@@ -1,6 +1,6 @@
 <!--
 title: Aanvraag ontvangen | hoona
-description: Je boekingsaanvraag voor een retreat is goed aangekomen bij hoona.
+description: Je boekingsaanvraag voor een immersief verblijf is goed aangekomen bij hoona.
 nav: SEJOURS
 noindex: true
 -->
@@ -8,7 +8,7 @@ noindex: true
 <header class="wrap page-head">
   <p class="cartouche" style="margin-bottom:var(--space-lg)">Aanvraag ontvangen</p>
   <h1>Bedankt, we hebben het genoteerd.</h1>
-  <p class="chapeau" data-merci-recap>Je boekingsaanvraag is goed aangekomen. Binnen twee werkdagen komen we bij je terug, per e-mail of telefonisch, met de betaallink voor de retreat.</p>
+  <p class="chapeau" data-merci-recap>Je boekingsaanvraag is goed aangekomen. Binnen twee werkdagen komen we bij je terug, per e-mail of telefonisch, met de betaallink voor het verblijf.</p>
 </header>
 
 <section class="section section--tight" aria-labelledby="suite-title">
@@ -19,12 +19,12 @@ noindex: true
     <div class="stack-lg">
       <ol class="steps-list">
         <li><strong>Wij controleren de beschikbaarheid</strong> van de gekozen datum en kamer en schrijven je daarna.</li>
-        <li><strong>Jij betaalt de retreat</strong> via de betaallink die je ontvangt. Daarmee is je boeking bevestigd.</li>
-        <li><strong>Vóór de retreat</strong> bereidt een online begeleiding je programma voor, en ontvang je de lijst met essentiële spullen om mee te nemen.</li>
+        <li><strong>Jij betaalt het verblijf</strong> via de betaallink die je ontvangt. Daarmee is je boeking bevestigd.</li>
+        <li><strong>Vóór het verblijf</strong> bereidt een online begeleiding je programma voor, en ontvang je de lijst met essentiële spullen om mee te nemen.</li>
       </ol>
       <p class="muted">Niets ontvangen binnen twee dagen? Kijk in je spammap, of bel ons: <a href="tel:+32471250922" style="white-space:nowrap">+32 471 25 09 22</a>.</p>
       <div class="actions">
-        <a class="btn btn--line" href="sejours.html">Het programma van de retreat herlezen</a>
+        <a class="btn btn--line" href="sejours.html">Het programma van het verblijf herlezen</a>
         <a class="link" href="index.html">Terug naar de homepage</a>
       </div>
     </div>
@@ -48,8 +48,8 @@ noindex: true
   if (el && d && /^\d{4}-\d{2}-\d{2}$/.test(d)) {
     var when = new Date(d + "T00:00:00").toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric" });
     var n = parseInt(p.get("personnes"), 10) || 1;
-    el.textContent = "Je aanvraag voor de retreat van " + when + (n > 1 ? ", voor " + n + " personen," : "") +
-      " is goed aangekomen. Binnen twee werkdagen komen we bij je terug, per e-mail of telefonisch, met de betaallink voor de retreat" +
+    el.textContent = "Je aanvraag voor het verblijf van " + when + (n > 1 ? ", voor " + n + " personen," : "") +
+      " is goed aangekomen. Binnen twee werkdagen komen we bij je terug, per e-mail of telefonisch, met de betaallink voor het verblijf" +
       (acompte ? " (" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €)" : "") + ".";
   }
 })();

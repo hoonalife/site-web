@@ -7,7 +7,7 @@
       "fichier": "assets/video/temoignages/jean-sejour.mp4",
       "affiche": "assets/video/temoignages/jean-sejour.jpg",
       "auteur": "Jean",
-      "format": "immersieve retreat",
+      "format": "immersief verblijf",
       "sejour": true,
       "accueil": true,
       "duree": "1 min"
@@ -16,7 +16,7 @@
       "fichier": "assets/video/temoignages/marie-estelle-sejour.mp4",
       "affiche": "assets/video/temoignages/marie-estelle-sejour.jpg",
       "auteur": "Marie-Estelle",
-      "format": "immersieve retreat",
+      "format": "immersief verblijf",
       "sejour": true,
       "accueil": true,
       "duree": "1 min 55"
@@ -25,7 +25,7 @@
       "fichier": "assets/video/temoignages/nadia-sejour.mp4",
       "affiche": "assets/video/temoignages/nadia-sejour.jpg",
       "auteur": "Nadia",
-      "format": "immersieve retreat",
+      "format": "immersief verblijf",
       "sejour": true,
       "accueil": true,
       "duree": "1 min 21"
@@ -34,7 +34,7 @@
       "fichier": "assets/video/temoignages/maurice-sejour.mp4",
       "affiche": "assets/video/temoignages/maurice-sejour.jpg",
       "auteur": "Maurice",
-      "format": "immersieve retreat",
+      "format": "immersief verblijf",
       "sejour": true,
       "accueil": true,
       "duree": "45 s"
@@ -45,7 +45,7 @@
     {
       "texte": "Sinds mijn terugkeer blijven de inzichten die ik heb meegekregen mij elke dag begeleiden, ondanks de uitdagingen van het dagelijks leven, dankzij de zeven assen van de vitaliteit die ons zijn overgedragen. Een rijke en inspirerende ervaring die ik zonder aarzelen aanbeveel.",
       "auteur": "Christine K.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkcGJXSjZka3RWWWsxelRFbGZVVGRLYW14MFRFRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOldpbWJ6dktVYk1zTElfUTdKamx0TEE||",
       "photo": "assets/img/avis/christine-k.webp"
@@ -61,7 +61,7 @@
     {
       "texte": "Vanaf mijn aankomst was ik geraakt door de kwaliteit van het onthaal, de aandacht voor elk detail en de voortdurende welwillendheid van alle professionals. Ik vertrek dankbaar, opgeladen en diep geïnspireerd.",
       "auteur": "Maurice M.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CSVRGSktSWFU0TldwbmJFVjBiV1p2YkhoUmJXYxAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOnBITFJKRXU4NWpnbEV0bWZvbHhRbWc||",
       "photo": "assets/img/avis/maurice-m.webp"
@@ -77,7 +77,7 @@
     {
       "texte": "Een unieke, transformerende pauze. Beetje bij beetje keert een eenvoudige vreugde terug, alsof elk moment het mogelijk maakt iets meer naar jezelf terug te keren.",
       "auteur": "Delphine C.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twcmVHc3dYMDVyTVdoTWJuTXhSMjgwWDNSbVlWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOkpreGswX05rMWhMbnMxR280X3RmYVE||",
       "photo": "assets/img/avis/delphine-c.webp"
@@ -85,7 +85,7 @@
     {
       "texte": "Vijf dagen en vier nachten voor een subtiele opeenvolging van consulten, traditionele en innovatieve verzorging en ook momenten van uitwisseling. Ik kwam uitgeput aan en ging rechtop weer weg, gedreven door een enorme zin om weer in vitaliteitsmodus te schakelen.",
       "auteur": "Carine d. S.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKT1MyVkxVSHBUVGtSMlNuWm5RazF5WXpCdFprRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOlJOS2VLUHpTTkR2SnZnQk1yYzBtZkE||",
       "photo": "assets/img/avis/carine-ds.webp"
@@ -101,7 +101,7 @@
     {
       "texte": "Ondanks de nabijheid van de plek had ik het gevoel ver van huis te zijn. In een prachtige, groene omgeving was ik geraakt door de vriendelijkheid en de goedheid van de therapeuten. De verzorging die ik er kreeg is van grote kwaliteit.",
       "auteur": "Evelyne V. L.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kbFQwYzROVmswVEhScE5IbGpSblp6WjBsUmJtYxAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOndlT0c4NVk0THRpNHljRnZzZ0lRbmc||",
       "photo": "assets/img/avis/evelyne-vl.webp"
@@ -115,9 +115,9 @@
       "photo": "assets/img/avis/claire-b.webp"
     },
     {
-      "texte": "Ik had het geluk deel te nemen aan een retreat bij hoona en ik was echt dol op dit moment buiten de tijd. Een fantastisch team, verzorging die gewoonweg magisch is, een idyllische omgeving: alles draagt bij aan een volledige herbronning.",
+      "texte": "Ik had het geluk deel te nemen aan een immersief verblijf bij hoona en ik was echt dol op dit moment buiten de tijd. Een fantastisch team, verzorging die gewoonweg magisch is, een idyllische omgeving: alles draagt bij aan een volledige herbronning.",
       "auteur": "Louis d. B.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsbmRuY3hhRjkzU0Y4d2NtOUtUbkUzWms5VmNWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOllndncxaF93SF8wcm9KTnE3Zk9VcVE||",
       "photo": "assets/img/avis/louis-db.webp"
@@ -131,9 +131,9 @@
       "photo": "assets/img/avis/basile-m.webp"
     },
     {
-      "texte": "Ik had de enorme vreugde om een retreat bij hoona te volgen, in een natuurlijke en harmonieuze omgeving, in de deskundige handen van een zeer welwillend team, met een aanbod van geavanceerde technologie.",
+      "texte": "Ik had de enorme vreugde om een immersief verblijf bij hoona te volgen, in een natuurlijke en harmonieuze omgeving, in de deskundige handen van een zeer welwillend team, met een aanbod van geavanceerde technologie.",
       "auteur": "Annie H.",
-      "format": "immersieve retreat van vijf dagen",
+      "format": "immersief verblijf van vijf dagen",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OU1UycGlPREpSTUZObE5pMWhNM0YzTm1GcVNuYxAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOmNSU2piODJRMFNlNi1hM3F3NmFqSnc||",
       "photo": "assets/img/avis/annie-h.webp"

@@ -36,7 +36,7 @@ Enkele rituelen die we graag hebben: een vast uur waarop de telefoon gaat slapen
 
 ## De klok gelijkzetten met licht
 
-Als het ritme ontregeld is, is licht vaak de eenvoudigste hefboom. Dit zijn de tips die we tijdens onze retreats delen, en die je drie weken kunt uitproberen:
+Als het ritme ontregeld is, is licht vaak de eenvoudigste hefboom. Dit zijn de tips die we tijdens onze immersieve verblijven delen, en die je drie weken kunt uitproberen:
 
 - Sta op een vast uur op en neem binnen het uur zo veel mogelijk licht op via je ogen: buiten, minstens twintig minuten, ook onder een Belgische hemel. In de winter alle lampen aan in afwachting van het daglicht.
 - Ontbijt binnen de twintig minuten na het ontwaken, zonder haast en zonder inspanning voor je gegeten hebt.

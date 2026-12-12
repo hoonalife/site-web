@@ -165,7 +165,7 @@ $signatures = [
 // Pages de remerciement après un envoi sans JavaScript. Vide = retour à la page d'origine (pages NL/EN à renseigner une fois créées).
 $merci = [
     'demande-entreprise' => ['fr' => '/fr/merci-entreprise', 'nl' => '/nl/bedankt-bedrijven', 'en' => '/en/thank-you-companies'],
-    'reservation-sejour' => ['fr' => '/fr/merci-sejour', 'nl' => '/nl/bedankt-retreat', 'en' => '/en/thank-you-retreat'],
+    'reservation-sejour' => ['fr' => '/fr/merci-sejour', 'nl' => '/nl/bedankt-verblijf', 'en' => '/en/thank-you-stay'],
 ];
 $admin = ['email' => $cfg['to']];
 $equipe = ['email' => $cfg['to'], 'name' => 'hoona'];
@@ -255,11 +255,11 @@ if ($form === 'reservation-sejour') {
         'fr' => ['hoona : votre demande de réservation', '<p>Bonjour %s,</p><p>Votre demande de réservation est bien arrivée. Nous revenons vers vous sous deux jours ouvrés, par e-mail ou par téléphone, avec le lien de paiement du séjour.</p>',
                  ['Séjour' => 'Séjour', 'Chambre' => 'Chambre', 'Personnes' => 'Personnes', 'Prix par personne' => 'Prix par personne', 'Total' => 'Total',
                   'Montant à régler à la réservation' => 'Montant à régler à la réservation', 'Solde' => 'Solde']],
-        'nl' => ['hoona: je reserveringsaanvraag', '<p>Hallo %s,</p><p>Je reserveringsaanvraag is goed aangekomen. Binnen twee werkdagen nemen we per e-mail of telefoon contact met je op, met de betaallink voor de retreat.</p>',
-                 ['Séjour' => 'Retreat', 'Chambre' => 'Kamer', 'Personnes' => 'Personen', 'Prix par personne' => 'Prijs per persoon', 'Total' => 'Totaal',
+        'nl' => ['hoona: je reserveringsaanvraag', '<p>Hallo %s,</p><p>Je reserveringsaanvraag is goed aangekomen. Binnen twee werkdagen nemen we per e-mail of telefoon contact met je op, met de betaallink voor het immersieve verblijf.</p>',
+                 ['Séjour' => 'Immersief verblijf', 'Chambre' => 'Kamer', 'Personnes' => 'Personen', 'Prix par personne' => 'Prijs per persoon', 'Total' => 'Totaal',
                   'Montant à régler à la réservation' => 'Te betalen bij de reservatie', 'Solde' => 'Saldo']],
-        'en' => ['hoona: your booking request', '<p>Hello %s,</p><p>Your booking request has reached us. We will get back to you within two working days, by e-mail or phone, with the payment link for the retreat.</p>',
-                 ['Séjour' => 'Retreat', 'Chambre' => 'Room', 'Personnes' => 'Guests', 'Prix par personne' => 'Price per person', 'Total' => 'Total',
+        'en' => ['hoona: your booking request', '<p>Hello %s,</p><p>Your booking request has reached us. We will get back to you within two working days, by e-mail or phone, with the payment link for your immersive stay.</p>',
+                 ['Séjour' => 'Immersive stay', 'Chambre' => 'Room', 'Personnes' => 'Guests', 'Prix par personne' => 'Price per person', 'Total' => 'Total',
                   'Montant à régler à la réservation' => 'Amount due at booking', 'Solde' => 'Balance']],
     ][$lang];
     $recapAccuse = [];

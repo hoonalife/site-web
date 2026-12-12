@@ -7,7 +7,7 @@
       "fichier": "assets/video/temoignages/jean-sejour.mp4",
       "affiche": "assets/video/temoignages/jean-sejour.jpg",
       "auteur": "Jean",
-      "format": "immersive retreat",
+      "format": "immersive stay",
       "sejour": true,
       "accueil": true,
       "duree": "1 min"
@@ -16,7 +16,7 @@
       "fichier": "assets/video/temoignages/marie-estelle-sejour.mp4",
       "affiche": "assets/video/temoignages/marie-estelle-sejour.jpg",
       "auteur": "Marie-Estelle",
-      "format": "immersive retreat",
+      "format": "immersive stay",
       "sejour": true,
       "accueil": true,
       "duree": "1 min 55"
@@ -25,7 +25,7 @@
       "fichier": "assets/video/temoignages/nadia-sejour.mp4",
       "affiche": "assets/video/temoignages/nadia-sejour.jpg",
       "auteur": "Nadia",
-      "format": "immersive retreat",
+      "format": "immersive stay",
       "sejour": true,
       "accueil": true,
       "duree": "1 min 21"
@@ -34,7 +34,7 @@
       "fichier": "assets/video/temoignages/maurice-sejour.mp4",
       "affiche": "assets/video/temoignages/maurice-sejour.jpg",
       "auteur": "Maurice",
-      "format": "immersive retreat",
+      "format": "immersive stay",
       "sejour": true,
       "accueil": true,
       "duree": "45 s"
@@ -45,7 +45,7 @@
     {
       "texte": "Since my return, and despite the challenges of daily life, the teachings I received keep supporting me every day, thanks to the seven axes of vitality that were shared with us. A rich and inspiring experience that I recommend without hesitation.",
       "auteur": "Christine K.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkcGJXSjZka3RWWWsxelRFbGZVVGRLYW14MFRFRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOldpbWJ6dktVYk1zTElfUTdKamx0TEE||",
       "photo": "assets/img/avis/christine-k.webp"
@@ -61,7 +61,7 @@
     {
       "texte": "From the moment I arrived, I was touched by the quality of the welcome, the attention paid to every detail and the constant kindness of all the professionals. I leave grateful, restored and deeply inspired.",
       "auteur": "Maurice M.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CSVRGSktSWFU0TldwbmJFVjBiV1p2YkhoUmJXYxAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOnBITFJKRXU4NWpnbEV0bWZvbHhRbWc||",
       "photo": "assets/img/avis/maurice-m.webp"
@@ -77,7 +77,7 @@
     {
       "texte": "A unique, transformative pause. Little by little, a simple joy returns, as if every moment let you come back a little more to yourself.",
       "auteur": "Delphine C.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twcmVHc3dYMDVyTVdoTWJuTXhSMjgwWDNSbVlWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOkpreGswX05rMWhMbnMxR280X3RmYVE||",
       "photo": "assets/img/avis/delphine-c.webp"
@@ -85,7 +85,7 @@
     {
       "texte": "Five days, four nights for a subtle succession of consultations, traditional and innovative care, and moments of sharing too. I arrived exhausted and left standing tall, driven by a burning wish to switch back to vitality mode.",
       "auteur": "Carine d. S.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKT1MyVkxVSHBUVGtSMlNuWm5RazF5WXpCdFprRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOlJOS2VLUHpTTkR2SnZnQk1yYzBtZkE||",
       "photo": "assets/img/avis/carine-ds.webp"
@@ -101,7 +101,7 @@
     {
       "texte": "Despite how close it is, I felt as though I had gone far away from home. In a beautiful, green setting, I was touched by the kindness and warmth of the therapists. The care I received there is of very high quality.",
       "auteur": "Evelyne V. L.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kbFQwYzROVmswVEhScE5IbGpSblp6WjBsUmJtYxAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOndlT0c4NVk0THRpNHljRnZzZ0lRbmc||",
       "photo": "assets/img/avis/evelyne-vl.webp"
@@ -115,9 +115,9 @@
       "photo": "assets/img/avis/claire-b.webp"
     },
     {
-      "texte": "I was lucky enough to take part in a retreat at hoona and I truly loved this moment out of time. A fantastic team, simply magical care, an idyllic setting: everything contributes to a complete recharge.",
+      "texte": "I was lucky enough to take part in an immersive stay at hoona and I truly loved this moment out of time. A fantastic team, simply magical care, an idyllic setting: everything contributes to a complete recharge.",
       "auteur": "Louis d. B.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsbmRuY3hhRjkzU0Y4d2NtOUtUbkUzWms5VmNWRRAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOllndncxaF93SF8wcm9KTnE3Zk9VcVE||",
       "photo": "assets/img/avis/louis-db.webp"
@@ -131,9 +131,9 @@
       "photo": "assets/img/avis/basile-m.webp"
     },
     {
-      "texte": "I had the immense joy of going on a retreat at hoona, in a natural and harmonious setting, in the expert hands of a very kind team, with advanced technology on offer.",
+      "texte": "I had the immense joy of going on an immersive stay at hoona, in a natural and harmonious setting, in the expert hands of a very kind team, with advanced technology on offer.",
       "auteur": "Annie H.",
-      "format": "five-day immersive retreat",
+      "format": "five-day immersive stay",
       "sejour": true,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OU1UycGlPREpSTUZObE5pMWhNM0YzTm1GcVNuYxAB!2m1!1s0x0:0x1e445bc87bc55351!3m1!1s2@1:CAIQACodChtycF9oOmNSU2piODJRMFNlNi1hM3F3NmFqSnc||",
       "photo": "assets/img/avis/annie-h.webp"

@@ -7,9 +7,9 @@ image: assets/img/olivia.webp
 image_alt: Olivia De Stoop, founder of hoona, sitting on a trunk in the Sonian Forest
 image_caption: The Sonian Forest · hoona
 author: The hoona team
-cta_label: Discover the retreats
+cta_label: Discover the immersive stays
 cta_url: sejours.html
-cta_text: Do you often put yourself after everyone else? The immersive retreat gives you five days just for you, to support your vital energy, away from everything that pulls at you. If you would rather go step by step, naturopathy guidance first takes stock of your seven axes of vitality.
+cta_text: Do you often put yourself after everyone else? The immersive stay gives you five days just for you, to support your vital energy, away from everything that pulls at you. If you would rather go step by step, naturopathy guidance first takes stock of your seven axes of vitality.
 cta2_label: Book my session
 cta2_url: consultation.html
 ---
@@ -39,6 +39,6 @@ We suggest another reading. Taking care of yourself is not a break stolen from o
 
 ## And when the fatigue has settled in
 
-When the basics are no longer enough, you can take stock of your lifestyle habits: sleep, mental load, nutrition. The immersive retreat is one opportunity for it: five days where, for once, someone takes care of you. There is nothing to organise. You leave with a few simple reference points and perhaps fresh momentum. We stay around afterwards, because change needs room to last.
+When the basics are no longer enough, you can take stock of your lifestyle habits: sleep, mental load, nutrition. The immersive stay is one opportunity for it: five days where, for once, someone takes care of you. There is nothing to organise. You leave with a few simple reference points and perhaps fresh momentum. We stay around afterwards, because change needs room to last.
 
 Taking care of yourself is how you keep taking care of others. In that order.

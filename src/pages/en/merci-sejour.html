@@ -1,6 +1,6 @@
 <!--
 title: Request received | hoona
-description: Your retreat booking request has reached hoona.
+description: Your immersive stay booking request has reached hoona.
 nav: SEJOURS
 noindex: true
 -->
@@ -8,7 +8,7 @@ noindex: true
 <header class="wrap page-head">
   <p class="cartouche" style="margin-bottom:var(--space-lg)">Request received</p>
   <h1>Thank you, it's noted.</h1>
-  <p class="chapeau" data-merci-recap>Your booking request has reached us. We come back to you within two working days, by email or by phone, with the payment link for the retreat.</p>
+  <p class="chapeau" data-merci-recap>Your booking request has reached us. We come back to you within two working days, by email or by phone, with the payment link for the stay.</p>
 </header>
 
 <section class="section section--tight" aria-labelledby="suite-title">
@@ -19,12 +19,12 @@ noindex: true
     <div class="stack-lg">
       <ol class="steps-list">
         <li><strong>We check availability</strong> for the date and room you chose, then we write to you.</li>
-        <li><strong>You pay for the retreat</strong> through the payment link you receive. Your booking is then confirmed.</li>
-        <li><strong>Before the retreat,</strong> an online guidance session prepares your programme, and you receive the list of essentials to bring.</li>
+        <li><strong>You pay for the stay</strong> through the payment link you receive. Your booking is then confirmed.</li>
+        <li><strong>Before the stay,</strong> an online guidance session prepares your programme, and you receive the list of essentials to bring.</li>
       </ol>
       <p class="muted">Nothing received within two days? Check your spam folder, or call us: <a href="tel:+32471250922" style="white-space:nowrap">+32 471 25 09 22</a>.</p>
       <div class="actions">
-        <a class="btn btn--line" href="sejours.html">Read the retreat programme again</a>
+        <a class="btn btn--line" href="sejours.html">Read the immersive stay programme again</a>
         <a class="link" href="index.html">Back to the homepage</a>
       </div>
     </div>
@@ -48,8 +48,8 @@ noindex: true
   if (el && d && /^\d{4}-\d{2}-\d{2}$/.test(d)) {
     var when = new Date(d + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
     var n = parseInt(p.get("personnes"), 10) || 1;
-    el.textContent = "Your request for the retreat starting on " + when + (n > 1 ? ", for " + n + " people," : "") +
-      " has reached us. We come back to you within two working days, by email or by phone, with the payment link for the retreat" +
+    el.textContent = "Your request for the stay starting on " + when + (n > 1 ? ", for " + n + " people," : "") +
+      " has reached us. We come back to you within two working days, by email or by phone, with the payment link for the stay" +
       (acompte ? " (" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + " €)" : "") + ".";
   }
 })();

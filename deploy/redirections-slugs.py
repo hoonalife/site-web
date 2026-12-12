@@ -5,6 +5,18 @@
    (un seul saut depuis les adresses de l'ancien site Drupal).
 2. La section 6j, entre les repères BEGIN et END, est régénérée : chaque ancienne adresse NL ou EN
    (avec ou sans .html, avec ou sans barre finale) mène en un saut à la nouvelle.
+3. Anciens slugs (table OLD_SLUGS ci-dessous) : quand une page traduite est renommée une seconde fois
+   (12 déc. 2026 : /nl/retreats et /en/retreats deviennent /nl/immersieve-verblijven et /en/immersive-stays),
+   l'ancien slug traduit, qui a été en ligne, est ajouté à OLD_SLUGS[langue][nom français]. Le script
+   a) réécrit toutes les cibles « /<langue>/<ancien slug> » (avec ou sans .html) vers le nouveau slug : un seul saut,
+      jamais de chaîne ancien slug → nouveau slug ;
+   b) retire les garde-fous « RewriteCond %{REQUEST_URI} !^/<langue>/<ancien slug>$ » devenus faux (l'ancien slug
+      est désormais une adresse à rediriger) ;
+   c) ajoute à la section 6j une règle « ancien slug → nouveau slug » (avec ou sans .html, avec ou sans barre finale,
+      sans tenir compte de la casse ; la chaîne de requête est conservée par Apache).
+   Un ancien slug dont le nom actuel change encore doit rester dans la liste : on ajoute le nouveau slug à la suite.
+4. NEVER_ONLINE : pages NL et EN ajoutées au site après le 10 déc. 2026 (jamais en ligne sous leur nom français) :
+   aucune redirection n'est générée pour elles.
 Ensuite : deploy/make-htaccess-bascule.sh puis deploy/genere-tests.py.
 Usage : /usr/bin/python3 deploy/redirections-slugs.py   (depuis la racine du dépôt)
 """
@@ -18,6 +30,18 @@ SLUGS = json.loads((HERE.parent / "src" / "i18n" / "slugs.json").read_text(encod
 BEGIN = "# 6j. Adresses NL et EN traduites (10 déc. 2026) : BEGIN, bloc généré par deploy/redirections-slugs.py"
 END = "# 6j. END"
 
+# Anciens slugs traduits qui ont été en ligne : langue → nom français de la page → liste des anciens slugs.
+OLD_SLUGS = {
+    "nl": {"sejours": ["retreats"]},   # en ligne du 10 au 12 déc. 2026 ; nouveau slug : immersieve-verblijven
+    "en": {"sejours": ["retreats"]},   # idem ; nouveau slug : immersive-stays
+}
+# Pages jamais en ligne en NL ou EN sous leur nom français (ajoutées le 12 déc. 2026) : pas de redirection.
+NEVER_ONLINE = {
+    "nl": {"bain-de-gongs", "entreprises", "hoona-soutien", "merci-entreprise", "merci-sejour", "reserver-sejour",
+           "conditions-generales", "confidentialite", "cookies", "non-responsabilite"},
+    "en": {"bain-de-gongs", "entreprises", "hoona-soutien", "merci-entreprise", "merci-sejour", "reserver-sejour"},
+}
+
 text = PROD.read_text(encoding="utf-8")
 
 # 1. Cibles existantes vers les anciens noms.
@@ -26,6 +50,16 @@ for lang in ("nl", "en"):
         if old != new:
             text = text.replace("https://%%{HTTP_HOST}/%s/%s.html " % (lang, old),
                                 "https://%%{HTTP_HOST}/%s/%s.html " % (lang, new))
+
+# 1 ter. Anciens slugs : cibles réécrites vers le slug actuel, garde-fous périmés retirés.
+for lang, table in OLD_SLUGS.items():
+    for fr, olds in table.items():
+        new = SLUGS[lang]["pages"][fr]
+        for old in olds:
+            assert old != new, "ancien slug identique au slug actuel : " + old
+            text = re.sub(r"(https://%%\{HTTP_HOST\}/%s/)%s(\.html)?(?=[ #?])" % (lang, re.escape(old)),
+                          lambda m: m.group(1) + new + (m.group(2) or ""), text)
+            text = re.sub(r"^RewriteCond %%\{REQUEST_URI\} !\^/%s/%s\$\n" % (lang, re.escape(old)), "", text, flags=re.M)
 
 # 1 bis. Nœuds Drupal « (fr|en)/node/… → $1/<page>.html » : une règle par langue quand le nom EN diffère,
 #        pour garder un seul saut.
@@ -47,10 +81,11 @@ lines = [BEGIN,
          "#    elles restent à la charge des liens du site, déjà réécrits par build.py."]
 for lang in ("nl", "en"):
     for old, new in SLUGS[lang]["pages"].items():
-        if old == new:
+        if old == new or old in NEVER_ONLINE[lang]:
             continue
-        lines.append("RewriteRule ^%s/%s(\\.html)?/?$ https://%%{HTTP_HOST}/%s/%s.html [R=301,L,NC]"
-                     % (lang, re.escape(old).replace("\\-", "-").replace("\\/", "/"), lang, new))
+        for src in [old] + OLD_SLUGS[lang].get(old, []):
+            lines.append("RewriteRule ^%s/%s(\\.html)?/?$ https://%%{HTTP_HOST}/%s/%s.html [R=301,L,NC]"
+                         % (lang, re.escape(src).replace("\\-", "-").replace("\\/", "/"), lang, new))
     # Page du Journal renommée : sans .html, l'adresse tomberait sur le dossier des articles (barre ajoutée par Apache).
     j = SLUGS[lang]["pages"].get("journal", "journal")
     if j != "journal":

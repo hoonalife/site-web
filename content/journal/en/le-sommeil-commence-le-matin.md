@@ -36,7 +36,7 @@ A few rituals we love: a set time when the phone goes to sleep, ideally an hour 
 
 ## Resetting the clock with light
 
-When the rhythm has slipped, light is often the simplest lever. Here are the ideas we share during our retreats, which you can try for three weeks:
+When the rhythm has slipped, light is often the simplest lever. Here are the ideas we share during our immersive stays, which you can try for three weeks:
 
 - Get up at a set time and take in as much light as possible through your eyes within the hour that follows: outside, at least twenty minutes, even under a Belgian sky. In winter, every lamp on while waiting for daylight.
 - Eat breakfast within twenty minutes of waking, without rushing and without exercise before eating.
