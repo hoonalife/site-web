@@ -113,6 +113,9 @@ if (!in_array($form, FORMS, true)) repondre(false, 400);
 // Robots : champ piège rempli ou formulaire rempli trop vite. On fait semblant d'accepter.
 if (champ('site') !== '') repondre(true);
 if (isset($_POST['ms']) && (int)$_POST['ms'] < MIN_MS) repondre(true);
+// Champ ms absent : envoi sans le JavaScript du site (navigateur sans JS ou robot qui poste directement).
+// La demande passe normalement, mais la case « lettre » n'inscrit personne automatiquement.
+$sansJs = !isset($_POST['ms']);
 
 $cfgFile = $PRIVE . '/config.php';
 $cfg = is_file($cfgFile) ? include $cfgFile : null;
@@ -188,8 +191,9 @@ if ($form === 'contact') {
     $message = champ('message', 5000);
     if ($nom === '' || $message === '') repondre(false, 400);
     $lettre = isset($_POST['lettre']);
+    $lettreTxt = $lettre ? ($sansJs ? 'oui (non inscrit automatiquement : envoi sans JavaScript)' : 'oui') : 'non';
     $lignes = ['Sujet' => $sujet, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Langue' => strtoupper($lang),
-               'Lettre hoona' => $lettre ? 'oui' : 'non', 'Message' => $message, 'Page' => champ('page', 200)];
+               'Lettre hoona' => $lettreTxt, 'Message' => $message, 'Page' => champ('page', 200)];
     if (!courriel($cfg, $admin, $prefixe . 'Site hoona : contact (' . $sujet . ') de ' . $nom,
                   page_html('<p>Nouvelle demande reçue par le formulaire de contact.</p>' . tableau($lignes)), ['email' => $email, 'name' => $nom])) {
         repondre(false, 502);
@@ -201,7 +205,7 @@ if ($form === 'contact') {
     ][$lang];
     courriel($cfg, ['email' => $email, 'name' => $nom], $prefixe . $accuse[0],
              page_html(sprintf($accuse[1], h($nom)) . '<blockquote style="border-left:3px solid #ccc;margin:0;padding-left:12px">' . nl2br(h($message)) . '</blockquote>' . $signatures[$lang]), $equipe);
-    if ($lettre) inscrire($cfg, $email, $lang);
+    if ($lettre && !$sansJs) inscrire($cfg, $email, $lang);
     repondre(true);
 }
 
@@ -252,6 +256,7 @@ if ($form === 'reservation-sejour') {
     $nom = champ('nom', 120);
     if ($prenom === '' || $nom === '' || !isset($_POST['conditions'])) repondre(false, 400);
     $lettre = isset($_POST['lettre']);
+    $lettreTxt = $lettre ? ($sansJs ? 'oui (non inscrit automatiquement : envoi sans JavaScript)' : 'oui') : 'non';
     /* Montants au format de la langue : FR « 2.950 € » (comme sur le site), NL « € 2.950 », EN « €2,950 ». */
     $montant = function (string $k, string $l): string {
         $v = champ($k, 20);
@@ -264,7 +269,7 @@ if ($form === 'reservation-sejour') {
               'Personnes' => champ('personnes', 5), 'Prix par personne' => $eur('prix_par_personne'), 'Total' => $eur('total'),
               'Montant à régler à la réservation' => $eur('acompte'), 'Solde' => in_array(champ('solde', 20), ['', '0'], true) ? '' : $eur('solde')];
     $lignes = $recap + ['Langue' => strtoupper($lang), 'Prénom' => $prenom, 'Nom' => $nom, 'E-mail' => $email, 'Téléphone' => champ('tel', 40), 'Message' => champ('message', 5000),
-              'Conditions acceptées' => 'oui', 'Lettre hoona' => $lettre ? 'oui' : 'non', 'Page' => champ('page', 200),
+              'Conditions acceptées' => 'oui', 'Lettre hoona' => $lettreTxt, 'Page' => champ('page', 200),
               'utm_source' => champ('utm_source', 100), 'utm_medium' => champ('utm_medium', 100), 'utm_campaign' => champ('utm_campaign', 100),
               'utm_content' => champ('utm_content', 100), 'gclid' => champ('gclid', 200), 'fbclid' => champ('fbclid', 200)];
     if (!courriel($cfg, $admin, $prefixe . 'Site hoona : demande de réservation de ' . $prenom . ' ' . $nom,
@@ -291,7 +296,7 @@ if ($form === 'reservation-sejour') {
     }
     courriel($cfg, ['email' => $email, 'name' => "$prenom $nom"], $prefixe . $accuse[0],
              page_html(sprintf($accuse[1], h($prenom)) . tableau($recapAccuse) . $signatures[$lang]), $equipe);
-    if ($lettre) inscrire($cfg, $email, $lang);
+    if ($lettre && !$sansJs) inscrire($cfg, $email, $lang);
     repondre(true, 200, $merci['reservation-sejour'][$lang]);
 }
 
