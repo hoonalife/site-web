@@ -294,6 +294,7 @@ try{if(localStorage.getItem("hoona-banner")==="closed"){d.className+=" is-banner
       <a href="{{t:legal_cgv_url}}">{{t:legal_cgv}}</a>
       <a href="{{t:legal_privacy_url}}">{{t:legal_privacy}}</a>
       <a href="{{t:legal_cookies_url}}">{{t:legal_cookies}}</a>
+      <a href="{{t:legal_cookies_url}}" onclick="if(window.Cookiebot&&Cookiebot.renew){Cookiebot.renew();return false}">{{t:legal_manage_cookies}}</a>
       <a href="{{t:legal_disclaimer_url}}">{{t:legal_disclaimer}}</a>
     </div>
   </div>
