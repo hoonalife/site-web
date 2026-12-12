@@ -227,7 +227,20 @@ if ($form === 'demande-entreprise') {
                  ['Entreprise' => 'Company', 'Participants' => 'Participants', 'Format' => 'Format', 'Période' => 'Period', 'Message' => 'Message']],
     ][$lang];
     $recapAccuse = [];
-    foreach ($accuse[2] as $cle => $libelle) $recapAccuse[$libelle] = $lignes[$cle] ?? '';
+    /* Les choix arrivent en français (valeurs des options) : l'e-mail interne les garde, l'accusé les traduit. */
+    $choix = [
+        'nl' => ['Moins de 8' => 'Minder dan 8', '8 à 15' => '8 tot 15', '16 à 30' => '16 tot 30', 'Plus de 30' => 'Meer dan 30',
+                 'Je ne sais pas encore' => 'Ik weet het nog niet', 'Demi-journée' => 'Halve dag', 'Journée' => 'Dag',
+                 'Plusieurs jours, avec hébergement' => 'Meerdere dagen, met overnachting', 'Atelier dans nos locaux' => 'Workshop in onze lokalen'],
+        'en' => ['Moins de 8' => 'Fewer than 8', '8 à 15' => '8 to 15', '16 à 30' => '16 to 30', 'Plus de 30' => 'More than 30',
+                 'Je ne sais pas encore' => "I don't know yet", 'Demi-journée' => 'Half-day', 'Journée' => 'Day',
+                 'Plusieurs jours, avec hébergement' => 'Several days, with accommodation', 'Atelier dans nos locaux' => 'Workshop at our premises'],
+    ];
+    foreach ($accuse[2] as $cle => $libelle) {
+        $val = $lignes[$cle] ?? '';
+        if (in_array($cle, ['Participants', 'Format'], true) && isset($choix[$lang][$val])) $val = $choix[$lang][$val];
+        $recapAccuse[$libelle] = $val;
+    }
     courriel($cfg, ['email' => $email, 'name' => $nom], $prefixe . $accuse[0],
              page_html(sprintf($accuse[1], h($nom)) . tableau($recapAccuse) . $signatures[$lang]), $equipe);
     repondre(true, 200, $merci['demande-entreprise'][$lang]);
