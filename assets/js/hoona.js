@@ -644,16 +644,45 @@
     });
   });
 
-  /* ---------- Mesure : clics vers l'agenda Acuity et les bons cadeaux ---------- */
+  /* ---------- Mesure : clics vers Acuity (12 déc. 2026) ----------
+     build.py pose data-acuity="<catégorie>" sur chaque lien Acuity (src/acuity-categories.json).
+     Au clic : événement clic_reservation pour GTM, qui l'envoie à Meta sous le nom clic_<catégorie>.
+     Si le consentement marketing est donné, le lien reçoit aussi fbclid (lu dans le cookie _fbc du pixel)
+     et les UTM de la visite (gardés en sessionStorage seulement après consentement), pour que la vente
+     faite sur Acuity soit rattachée à l'annonce. */
+  var UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  var marketingOk = function () {
+    try { return !!(window.Cookiebot && window.Cookiebot.consent && window.Cookiebot.consent.marketing); } catch (err) { return false; }
+  };
+  var keepUtm = function () {
+    if (!marketingOk()) return;
+    try {
+      var q = new URLSearchParams(window.location.search), got = {};
+      UTM.forEach(function (k) { if (q.get(k)) got[k] = q.get(k); });
+      if (Object.keys(got).length) sessionStorage.setItem("hoona_utm", JSON.stringify(got));
+    } catch (err) {}
+  };
+  keepUtm();
+  window.addEventListener("CookiebotOnAccept", keepUtm);
+  var withTracking = function (href) {
+    if (!marketingOk()) return href;
+    try {
+      var u = new URL(href);
+      var fbc = (document.cookie.match(/(?:^|;\s*)_fbc=fb\.\d+\.\d+\.([^;]+)/) || [])[1];
+      if (fbc && !u.searchParams.has("fbclid")) u.searchParams.set("fbclid", decodeURIComponent(fbc));
+      var utm = JSON.parse(sessionStorage.getItem("hoona_utm") || "{}");
+      Object.keys(utm).forEach(function (k) { if (!u.searchParams.has(k)) u.searchParams.set(k, utm[k]); });
+      return u.toString();
+    } catch (err) { return href; }
+  };
   document.addEventListener("click", function (e) {
     var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
-    if (!a) return;
-    var h = a.href || "";
-    var ev = /^https:\/\/app\.acuityscheduling\.com\/catalog\.php/.test(h) ? "clic_bon_cadeau"
-      : /^https:\/\/(hoonalife\.as\.me|app\.acuityscheduling\.com)\//.test(h) ? "clic_agenda" : "";
-    if (!ev) return;
+    if (!a || !/^https:\/\/(hoonalife\.as\.me|app\.acuityscheduling\.com)\//.test(a.href || "")) return;
+    var cat = a.getAttribute("data-acuity") || "autre";
+    var lien = a.href.replace(/[?&](fbclid|utm_[a-z]+)=[^&]*/g, "");
+    a.href = withTracking(a.href);
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: ev, lien_agenda: h, langue: document.documentElement.lang || "" });
+    window.dataLayer.push({ event: "clic_reservation", categorie: cat, lien_agenda: lien, langue: document.documentElement.lang || "" });
   }, true);
 
   /* ---------- Révélation discrète, avec filet de sécurité ---------- */

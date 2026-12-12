@@ -45,6 +45,7 @@ Contenus éditables dans Sveltia CMS (admin/) :
 """
 import datetime as dt
 from zoneinfo import ZoneInfo
+import collections
 import html as htmllib
 from html.parser import HTMLParser  # Lot 4 S1 : index de recherche
 import json
@@ -55,6 +56,7 @@ import shutil
 import sys
 import time
 import unicodedata
+import urllib.parse
 
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
@@ -1517,6 +1519,60 @@ def clean_href(path):
     return path[:-5] if path.endswith(".html") else path
 
 
+ACUITY_OWNER_KEY = "584843fc"
+
+
+def tag_acuity_links(langs):
+    """12 déc. 2026, mesure des campagnes.
+    1. Les liens de panier catalog.php?…&id=N deviennent catalog/<clé>/?productId=N&clearCart=true : la redirection
+       d'Acuity effaçait fbclid et les UTM que hoona.js ajoute au clic.
+    2. Chaque lien vers Acuity reçoit data-acuity="<catégorie>" (bon_cadeau, experience, collectif, decouverte, autre),
+       lu par hoona.js pour l'événement clic_reservation. Table : src/acuity-categories.json."""
+    cfg = json.loads((SRC / "acuity-categories.json").read_text(encoding="utf-8"))
+    prod = {i: c for c, ids in cfg["produits"].items() for i in ids}
+    rdv = {i: c for c, ids in cfg["rendez_vous"].items() for i in ids}
+    boutique = cfg["boutique_categories"]
+    tag_re = re.compile(r'<a\b[^>]*\bhref="(https://(?:app\.acuityscheduling\.com|hoonalife\.as\.me)[^"]*)"[^>]*>')
+    count = collections.Counter()
+
+    def category(url):
+        q = urllib.parse.urlparse(url)
+        args = urllib.parse.parse_qs(q.query)
+        pid = (args.get("id") or args.get("productId") or [None])[0]
+        if "/catalog" in q.path:
+            if pid:
+                return prod.get(pid, "autre")
+            for name, c in boutique.items():
+                if name in (args.get("categories") or [""])[0]:
+                    return c
+            return "autre"
+        m = re.search(r"/appointment/(\d+)", q.path)
+        tid = m.group(1) if m else (args.get("appointmentType") or [None])[0]
+        return rdv.get(tid, "autre") if tid else "autre"
+
+    def sub(m):
+        tag, url = m.group(0), htmllib.unescape(m.group(1))
+        q = urllib.parse.urlparse(url)
+        if q.path.endswith("/catalog.php"):
+            pid = (urllib.parse.parse_qs(q.query).get("id") or [None])[0]
+            if pid:
+                url = "https://app.acuityscheduling.com/catalog/%s/?productId=%s&clearCart=true" % (ACUITY_OWNER_KEY, pid)
+        c = category(url)
+        count[c] += 1
+        tag = tag.replace(m.group(1), htmllib.escape(url, quote=True), 1)
+        if "data-acuity=" not in tag:
+            tag = tag[:2] + ' data-acuity="%s"' % c + tag[2:]
+        return tag
+
+    for lang in langs:
+        for f in (ROOT / lang).rglob("*.html"):
+            html = f.read_text(encoding="utf-8")
+            new = tag_re.sub(sub, html)
+            if new != html:
+                f.write_text(new, encoding="utf-8")
+    print("Liens Acuity :", dict(count))
+
+
 def clean_urls(langs):
     abs_re = re.compile(r"(%s)?(/(?:%s)/)([a-z0-9/-]*?)(index)?\.html" % (re.escape(SITE_URL), "|".join(langs)))
 
@@ -1650,6 +1706,7 @@ location.replace("%(d)s/");})();</script>
     write_search_index(langs_live)  # Lot 4 S1 : recherche globale, avant la copie vers dist/
     localize_urls(langs_live)  # 10 déc. 2026 : adresses NL et EN traduites (src/i18n/slugs.json)
     clean_urls(langs_live)  # 10 déc. 2026 : adresses sans .html, accueil en /<langue>/
+    tag_acuity_links(langs_live)  # 12 déc. 2026 : liens de boutique directs et catégorie de mesure (src/acuity-categories.json)
 
     print("Généré : " + ", ".join(built))
     if warnings:

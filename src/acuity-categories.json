@@ -1,0 +1,15 @@
+{
+  "_note": "Catégorie de mesure de chaque lien vers Acuity (build.py, tag_acuity_links). Elle part vers GTM au clic (hoona.js, événement clic_reservation) puis vers Meta (clic_<catégorie>). Tout lien Acuity non listé vaut « autre ». Produits : identifiants de la boutique (catalog, productId). Rendez-vous : identifiants des types (appointment). Relevé du 12 décembre 2026.",
+  "produits": {
+    "bon_cadeau": ["2117945", "2119196", "2119197", "2119199", "2119200", "2119201", "2344026"],
+    "experience": ["2178228", "2342844", "2342849", "2342854", "2342860", "2342865", "2343058", "2343060"],
+    "collectif": ["2070402", "2070405", "2071092", "2071094", "2071105"]
+  },
+  "rendez_vous": {
+    "decouverte": ["92806347", "101290583", "101326883", "101326884", "101397765", "101397775"],
+    "collectif": ["79828223", "79685079", "79830674", "79830972", "79834946", "84799101", "91612122", "91612143", "98126631", "98393658"]
+  },
+  "boutique_categories": {
+    "Bons cadeaux": "bon_cadeau"
+  }
+}
