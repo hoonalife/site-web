@@ -26,10 +26,10 @@
     full_room: "Montant à régler à la réservation : {total}, par le lien de paiement envoyé après confirmation.",
     dep_idle: "Un acompte de {pct} % confirme la réservation. Le solde se règle avant le séjour.",
     full_idle: "Le séjour se règle en une fois, par le lien de paiement envoyé après confirmation.",
-    err_stay: tx("err_stay"), err_room: tx("err_room"),
+    err_stay: "Choisissez une date de séjour.", err_room: "Choisissez une chambre.",
     err_email: "Vérifiez l'adresse e-mail.", err_terms: "Merci de confirmer avoir lu les conditions.",
-    err_required: "Ce champ est nécessaire.", sending: tx("sending"),
-    fail: tx("fail")
+    err_required: "Ce champ est nécessaire.", sending: "Envoi en cours…",
+    fail: "L'envoi n'a pas abouti. Réessayez, ou écrivez-nous à hello@hoona.life."
   };
   function tx(key, vars) {
     var s = T["rsv_" + key] || FR[key] || "";
@@ -126,8 +126,8 @@
   /* ---------- Envoi ---------- */
   function validate() {
     var ok = true, first = null;
-    if (!checked("sejour")) { setError("sejour", "Choisissez une date de séjour."); ok = false; first = form.querySelector(".rsv__dates"); }
-    if (!checked("chambre")) { setError("chambre", "Choisissez une chambre."); ok = false; first = first || form.querySelector(".rsv__rooms"); }
+    if (!checked("sejour")) { setError("sejour", tx("err_stay")); ok = false; first = form.querySelector(".rsv__dates"); }
+    if (!checked("chambre")) { setError("chambre", tx("err_room")); ok = false; first = first || form.querySelector(".rsv__rooms"); }
     [].forEach.call(form.querySelectorAll(".field[required], #rsv-cg"), function (f) {
       var bad = !f.checkValidity();
       f.setAttribute("aria-invalid", String(bad));
@@ -158,12 +158,12 @@
     if (!endpoint && !local) return; /* envoi natif : l'hébergeur (Netlify Forms) reçoit le POST puis redirige vers `action` */
     e.preventDefault();
     submit.disabled = true; submit.setAttribute("data-state", "loading");
-    status.textContent = "Envoi en cours…";
+    status.textContent = tx("sending");
     var done = function () { window.location.href = thanks(); };
     var fail = function () {
       submit.disabled = false; submit.removeAttribute("data-state");
       status.setAttribute("data-state", "error");
-      status.textContent = "L'envoi n'a pas abouti. Réessayez, ou écrivez-nous à hello@hoona.life.";
+      status.textContent = tx("fail");
     };
     if (!endpoint) { window.setTimeout(done, 500); return; } /* aperçu local : aucun envoi */
     var fd = new FormData(form); fd.set("ms", String(Date.now() - started));
