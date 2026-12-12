@@ -1455,7 +1455,8 @@ def localize_urls(langs):
             return rel
         return "%s/%s.html" % (lang, slug_of(slugs, lang, rel[len(lang) + 1:-5]))
 
-    href_re = re.compile(r'(href=")([^"#?:]*?\.html)((?:\?[^"#]*)?)(#[^"]*)?(")')
+    # 12 déc. 2026 : action= et data-thanks= aussi (page de remerciement des formulaires séjour et entreprise en NL/EN).
+    href_re = re.compile(r'((?:href|action|data-thanks)=")([^"#?:]*?\.html)((?:\?[^"#]*)?)(#[^"]*)?(")')
     renames = []
     for lang in langs:
         for f in sorted((ROOT / lang).rglob("*.html")):
@@ -1592,7 +1593,7 @@ def clean_urls(langs):
             return site + root + path
         return site + root + path + (idx or "")
 
-    rel_re = re.compile(r'(href=")((?:\.\./)*[a-z0-9/-]*\.html)((?:[?#][^"]*)?")')
+    rel_re = re.compile(r'((?:href|action|data-thanks)=")((?:\.\./)*[a-z0-9/-]*\.html)((?:[?#][^"]*)?")')
     files = [f for l in langs for f in (ROOT / l).rglob("*.html")]
     for f in files:
         html = f.read_text(encoding="utf-8")
