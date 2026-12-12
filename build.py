@@ -1527,7 +1527,8 @@ def tag_acuity_links(langs):
     1. Les liens de panier catalog.php?…&id=N deviennent catalog/<clé>/?productId=N&clearCart=true : la redirection
        d'Acuity effaçait fbclid et les UTM que hoona.js ajoute au clic.
     2. Chaque lien vers Acuity reçoit data-acuity="<catégorie>" (bon_cadeau, experience, collectif, decouverte, autre),
-       lu par hoona.js pour l'événement clic_reservation. Table : src/acuity-categories.json."""
+       lu par hoona.js pour l’événement clic_reservation (AddToCart côté Meta). Les boutons vers la demande
+       de séjour reçoivent data-acuity="sejour". Table : src/acuity-categories.json."""
     cfg = json.loads((SRC / "acuity-categories.json").read_text(encoding="utf-8"))
     prod = {i: c for c, ids in cfg["produits"].items() for i in ids}
     rdv = {i: c for c, ids in cfg["rendez_vous"].items() for i in ids}
@@ -1564,13 +1565,21 @@ def tag_acuity_links(langs):
             tag = tag[:2] + ' data-acuity="%s"' % c + tag[2:]
         return tag
 
+    # Boutons vers la demande de séjour : page Réserver en FR, formulaire de contact (sujet séjour) en NL et EN.
+    sejour_re = re.compile(r'<a\b[^>]*\bhref="(?:[^"]*/)?(?:reserver-sejour|contact\?sujet=sejour)[^"]*"[^>]*>')
+
+    def sub_sejour(m):
+        count["sejour"] += 1
+        tag = m.group(0)
+        return tag if "data-acuity=" in tag else tag[:2] + ' data-acuity="sejour"' + tag[2:]
+
     for lang in langs:
         for f in (ROOT / lang).rglob("*.html"):
             html = f.read_text(encoding="utf-8")
-            new = tag_re.sub(sub, html)
+            new = sejour_re.sub(sub_sejour, tag_re.sub(sub, html))
             if new != html:
                 f.write_text(new, encoding="utf-8")
-    print("Liens Acuity :", dict(count))
+    print("Liens mesurés :", dict(count))
 
 
 def clean_urls(langs):

@@ -646,7 +646,7 @@
 
   /* ---------- Mesure : clics vers Acuity (12 déc. 2026) ----------
      build.py pose data-acuity="<catégorie>" sur chaque lien Acuity (src/acuity-categories.json).
-     Au clic : événement clic_reservation pour GTM, qui l'envoie à Meta sous le nom clic_<catégorie>.
+     Au clic : événement clic_reservation pour GTM, qui l’envoie à Meta en AddToCart avec content_category.
      Si le consentement marketing est donné, le lien reçoit aussi fbclid (lu dans le cookie _fbc du pixel)
      et les UTM de la visite (gardés en sessionStorage seulement après consentement), pour que la vente
      faite sur Acuity soit rattachée à l'annonce. */
@@ -677,10 +677,12 @@
   };
   document.addEventListener("click", function (e) {
     var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
-    if (!a || !/^https:\/\/(hoonalife\.as\.me|app\.acuityscheduling\.com)\//.test(a.href || "")) return;
+    if (!a) return;
+    var acuity = /^https:\/\/(hoonalife\.as\.me|app\.acuityscheduling\.com)\//.test(a.href || "");
+    if (!acuity && !a.hasAttribute("data-acuity")) return; /* data-acuity="sejour" : boutons vers la demande de séjour */
     var cat = a.getAttribute("data-acuity") || "autre";
     var lien = a.href.replace(/[?&](fbclid|utm_[a-z]+)=[^&]*/g, "");
-    a.href = withTracking(a.href);
+    if (acuity) a.href = withTracking(a.href);
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "clic_reservation", categorie: cat, lien_agenda: lien, langue: document.documentElement.lang || "" });
   }, true);
