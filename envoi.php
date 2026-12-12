@@ -239,7 +239,14 @@ if ($form === 'reservation-sejour') {
     $nom = champ('nom', 120);
     if ($prenom === '' || $nom === '' || !isset($_POST['conditions'])) repondre(false, 400);
     $lettre = isset($_POST['lettre']);
-    $eur = fn(string $k) => ($v = champ($k, 20)) === '' ? '' : $v . ' €';
+    /* Montants au format de la langue : FR « 2.950 € » (comme sur le site), NL « € 2.950 », EN « €2,950 ». */
+    $montant = function (string $k, string $l): string {
+        $v = champ($k, 20);
+        if ($v === '' || !is_numeric($v)) return $v === '' ? '' : $v . ' €';
+        $n = number_format((float) $v, 0, ',', $l === 'en' ? ',' : '.');
+        return $l === 'en' ? '€' . $n : ($l === 'nl' ? "€\u{00A0}" . $n : $n . "\u{00A0}€");
+    };
+    $eur = fn(string $k) => $montant($k, 'fr');
     $recap = ['Séjour' => champ('sejour_libelle', 200) ?: champ('sejour', 80), 'Chambre' => champ('chambre_libelle', 120) ?: champ('chambre', 40),
               'Personnes' => champ('personnes', 5), 'Prix par personne' => $eur('prix_par_personne'), 'Total' => $eur('total'),
               'Montant à régler à la réservation' => $eur('acompte'), 'Solde' => in_array(champ('solde', 20), ['', '0'], true) ? '' : $eur('solde')];
@@ -263,7 +270,12 @@ if ($form === 'reservation-sejour') {
                   'Montant à régler à la réservation' => 'Amount due at booking', 'Solde' => 'Balance']],
     ][$lang];
     $recapAccuse = [];
-    foreach ($accuse[2] as $cle => $libelle) $recapAccuse[$libelle] = $recap[$cle] ?? '';
+    $montantsAccuse = ['Prix par personne' => 'prix_par_personne', 'Total' => 'total', 'Montant à régler à la réservation' => 'acompte', 'Solde' => 'solde'];
+    foreach ($accuse[2] as $cle => $libelle) {
+        $val = $recap[$cle] ?? '';
+        if ($val !== '' && isset($montantsAccuse[$cle])) $val = $montant($montantsAccuse[$cle], $lang);
+        $recapAccuse[$libelle] = $val;
+    }
     courriel($cfg, ['email' => $email, 'name' => "$prenom $nom"], $prefixe . $accuse[0],
              page_html(sprintf($accuse[1], h($prenom)) . tableau($recapAccuse) . $signatures[$lang]), $equipe);
     if ($lettre) inscrire($cfg, $email, $lang);
