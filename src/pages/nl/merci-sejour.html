@@ -50,7 +50,7 @@ noindex: true
     var n = parseInt(p.get("personnes"), 10) || 1;
     el.textContent = "Je aanvraag voor het verblijf van " + when + (n > 1 ? ", voor " + n + " personen," : "") +
       " is goed aangekomen. Binnen twee werkdagen komen we bij je terug, per e-mail of telefonisch, met de betaallink voor het verblijf" +
-      (acompte ? " (" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " €)" : "") + ".";
+      (acompte ? " (€\u00a0" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + ")" : "") + ".";
   }
 })();
 </script>

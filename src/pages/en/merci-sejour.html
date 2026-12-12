@@ -50,7 +50,7 @@ noindex: true
     var n = parseInt(p.get("personnes"), 10) || 1;
     el.textContent = "Your request for the stay starting on " + when + (n > 1 ? ", for " + n + " people," : "") +
       " has reached us. We come back to you within two working days, by email or by phone, with the payment link for the stay" +
-      (acompte ? " (" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + " €)" : "") + ".";
+      (acompte ? " (€" + String(acompte).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + ")" : "") + ".";
   }
 })();
 </script>
