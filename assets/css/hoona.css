@@ -3,7 +3,7 @@
  * theme: custom charte hoona · enrichment: vidéo plein cadre + fleur de vie SVG (Tier B) · nav: N12 · footer: Ft7
  * Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4
  */
-@import url("tokens.css?v=13");
+/* tokens.css est chargé par un <link> dans le <head> (layout.html, 404.html) : un @import ici retardait l'affichage d'une requête. */
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
