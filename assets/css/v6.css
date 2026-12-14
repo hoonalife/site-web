@@ -433,6 +433,17 @@ main > .strata:last-of-type { margin-bottom: var(--space-xl); }
 .rsv__date.is-full, .rsv__room.is-off { opacity: 0.45; cursor: not-allowed; }
 .rsv__date.is-full input, .rsv__room.is-off input { cursor: not-allowed; }
 .rsv__date.is-full:hover, .rsv__room.is-off:hover { border-color: var(--color-rule); }
+/* Bouton rond visible devant chaque date et chaque chambre : on comprend qu'il faut choisir (le vrai radio reste invisible, posé sur toute la carte) */
+.rsv__date-main::before, .rsv__room-name::before {
+  content: ""; display: inline-block; width: 1em; height: 1em; margin-right: 0.55em; vertical-align: -0.14em;
+  border: 1.5px solid var(--color-ink-2); border-radius: 50%; background: var(--color-paper); box-sizing: border-box;
+  transition: border-color var(--dur-short) var(--ease-out), background var(--dur-short) var(--ease-out);
+}
+.rsv__date:hover .rsv__date-main::before, .rsv__room:hover .rsv__room-name::before { border-color: var(--color-ink); }
+.rsv__date:has(input:checked) .rsv__date-main::before, .rsv__room:has(input:checked) .rsv__room-name::before {
+  border-color: var(--color-on-ink); background: radial-gradient(circle, var(--color-on-ink) 0 38%, var(--color-ink) 42%);
+}
+.rsv__date.is-full:hover .rsv__date-main::before, .rsv__room.is-off:hover .rsv__room-name::before { border-color: var(--color-ink-2); }
 .rsv__rooms { display: grid; gap: var(--space-xs); }
 .rsv__room { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name price" "desc price"; column-gap: var(--space-md); align-items: center; }
 .rsv__room-name { grid-area: name; font-weight: var(--weight-bold); }
