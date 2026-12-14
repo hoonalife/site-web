@@ -150,7 +150,7 @@ def render_next_short(t, lang, today):
 
 def render_next3(t, lang, today):
     return "\n".join(
-        '<li data-start="%s"><time datetime="%s">%s</time></li>' % (s["debut"], s["debut"], span(t, lang, s["debut"], s["fin"]))
+        '<li data-start="%s"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><time datetime="%s">%s</time></li>' % (s["debut"], s["debut"], span(t, lang, s["debut"], s["fin"]))
         for s in upcoming(today, open_only=True)[:3]
     )
 
