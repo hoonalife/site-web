@@ -1,70 +1,6 @@
 {
   "categories": [
     {
-      "slug": "mouvement",
-      "nom": "Mouvement",
-      "intro": "Bouger, renforcer le corps et cultiver la vitalité dans une énergie de groupe.",
-      "image": "assets/img/sessions-mouvement.webp",
-      "image_position": "center 20%",
-      "image_caption": "Le parc de Tervuren",
-      "sessions": [
-        {
-          "nom": "Coaching sportif & renforcement musculaire",
-          "description": "Ces séances de renforcement musculaire favorisent le bien-être physique et la vitalité au sein d'une dynamique de groupe stimulante.",
-          "horaire": [
-            {
-              "jour": "mar",
-              "heure": "11:00"
-            }
-          ],
-          "duree": 50,
-          "prix": 25,
-          "pack": 125,
-          "abo": null,
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Session%2520collective%2520%25C3%25A0%2520l%2527unit%25C3%25A9/appointment/84799101/calendar/12002631",
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071105",
-          "url_abo": "",
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ]
-        },
-        {
-          "nom": "Marche nordique",
-          "description": "La marche nordique est une activité physique en plein air : elle consiste à amplifier le balancement naturel des bras et à utiliser deux bâtons pour avancer activement.",
-          "horaire": [
-            {
-              "jour": "mar",
-              "heure": "9:30"
-            },
-            {
-              "jour": "jeu",
-              "heure": "12:30"
-            }
-          ],
-          "duree": 60,
-          "prix": 15,
-          "pack": 75,
-          "abo": 59,
-          "url": "https://hoonalife.as.me/?appointmentType=98126631",
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071094",
-          "url_abo": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071092",
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "voyagesonore",
       "nom": "Voyage sonore",
       "intro": "La vibration des gongs, en bain de gongs ou précédée d'un kriya de Kundalini yoga, pour une expérience immersive de ressourcement.",
@@ -102,7 +38,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "Une invitation à revenir à votre corps et à faire plus de place au calme. Pendant deux heures, laissez-vous guider à travers un kriya de Kundalini yoga, un mantra et une relaxation profonde portée par le son du gong. Un moment pour respirer, lâcher prise et revenir à vous-même. La séance se clôture par un temps libre, où vous pouvez rester, échanger et tirer une carte.",
+          "description": "Une invitation à revenir à votre corps et à faire plus de place au calme. Pendant deux heures, laissez-vous guider à travers un kriya de Kundalini yoga, un mantra et une relaxation profonde portée par le son du gong. Un moment pour respirer, lâcher prise et revenir à vous-même. La séance se clôture par un temps libre, où vous pouvez rester, échanger et tirer une carte. Cette session se réserve à l'unité : elle ne fait partie ni du pack 5+1 ni de l'abonnement.",
           "horaire": [
             {
               "jour": "jeu",
@@ -278,9 +214,19 @@
             "psycho-emotionnel",
             "sens"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "slug": "sur-demande",
+      "nom": "Nos sessions sur demande",
+      "intro": "Le Viniyoga, le coaching sportif et la marche nordique se pratiquent en petit groupe, au moment qui vous convient. Écrivez-nous ou appelez-nous pour convenir d'une date.",
+      "image": "assets/img/sessions-mouvement.webp",
+      "image_position": "center 20%",
+      "image_caption": "Le parc de Tervuren",
+      "sessions": [
         {
-          "nom": "Viniyoga, sur demande",
+          "nom": "Viniyoga",
           "description": "Le Viniyoga est une approche douce, progressive et profondément personnalisée. Adaptée à chaque individu selon son âge, sa condition physique et ses besoins, elle met l'accent sur le lien entre respiration et mouvement. Aucun prérequis. Yoga adapté à tous et recommandé pour les plus de 65 ans.",
           "horaire": [],
           "duree": 75,
@@ -293,6 +239,46 @@
           "axes": [
             "mouvement",
             "systeme-nerveux"
+          ]
+        },
+        {
+          "nom": "Coaching sportif & renforcement musculaire",
+          "description": "Ces séances de renforcement musculaire favorisent le bien-être physique et la vitalité au sein d'une dynamique de groupe stimulante.",
+          "horaire": [],
+          "duree": 50,
+          "prix": 25,
+          "pack": null,
+          "abo": null,
+          "url": "mailto:hello@hoona.life?subject=Demande%20d%27une%20session%20collective%20-%20Coaching%20sportif&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A%0D%0A",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "nutrition",
+            "sommeil",
+            "mouvement",
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
+          ]
+        },
+        {
+          "nom": "Marche nordique",
+          "description": "La marche nordique est une activité physique en plein air : elle consiste à amplifier le balancement naturel des bras et à utiliser deux bâtons pour avancer activement.",
+          "horaire": [],
+          "duree": 60,
+          "prix": 15,
+          "pack": null,
+          "abo": null,
+          "url": "mailto:hello@hoona.life?subject=Demande%20d%27une%20session%20collective%20-%20Marche%20nordique&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A%0D%0A",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "nutrition",
+            "sommeil",
+            "mouvement",
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
           ]
         }
       ]

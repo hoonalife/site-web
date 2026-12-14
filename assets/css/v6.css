@@ -1427,3 +1427,8 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
   .retreat__facts dd .nowrap { white-space: nowrap; }
   .retreat__facts dt { letter-spacing: 0.04em; }
 }
+
+/* Sessions collectives (14 déc. 2026) : le code promo en étiquette dans la carte « Votre première session ». */
+.offer__code { display: inline-flex; align-self: flex-start; align-items: baseline; gap: 0.5em; margin: 0; padding: 0.45em 0.95em; border: 1.5px dashed var(--color-ink); border-radius: 999px; background: var(--color-paper); }
+.offer__code span { font-size: var(--text-xs); letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-ink-2); }
+.offer__code strong { font-size: var(--text-md); font-weight: 600; letter-spacing: 0.12em; }

@@ -7,9 +7,9 @@ image: assets/img/chemin-prevenir.webp
 image_alt: Un groupe en marche nordique sous les arbres du parc de Tervuren
 image_caption: Marche nordique · parc de Tervuren
 author: L'équipe hoona
-cta_label: Rejoindre une marche nordique
+cta_label: Demander une marche nordique
 cta_url: sessions.html#s-marche-nordique
-cta_text: Nous marchons ensemble le mardi à 9h30 et le jeudi à 12h30 au départ du centre. Les bâtons sont fournis et la première session vous est offerte avec le code ENSEMBLE. Vous pouvez aussi offrir une initiation à un proche grâce au bon cadeau hoona.
+cta_text: Nous organisons des sorties en petit groupe sur demande, au départ du centre. Les bâtons sont fournis et le code ENSEMBLE vous permet de suivre votre première session à 15 €. Vous pouvez aussi offrir une initiation à un proche grâce au bon cadeau hoona.
 cta2_label: Offrir une initiation
 cta2_url: bon-cadeau.html
 ---
@@ -47,4 +47,4 @@ La récupération compte autant que la séance. Après la marche : boire, s'éti
 
 Entre deux sorties, une marche quotidienne même courte, quelques exercices de posture, un renforcement doux des jambes, du dos et des bras, un peu de mobilité des épaules et des hanches. Rien d'héroïque. Le corps aime la régularité bien plus que l'exploit.
 
-Chez hoona, la marche nordique se pratique en petit groupe le mardi matin et le jeudi midi, au départ du centre, ou en session individuelle pour apprendre la technique à son rythme. Elle est accessible à beaucoup de personnes, à tout âge ; en cas de doute ou de problème de santé, demandez l'avis de votre médecin avant de commencer.
+Chez hoona, la marche nordique se pratique en petit groupe sur demande, au départ du centre, ou en session individuelle pour apprendre la technique à son rythme. Elle est accessible à beaucoup de personnes, à tout âge ; en cas de doute ou de problème de santé, demandez l'avis de votre médecin avant de commencer.

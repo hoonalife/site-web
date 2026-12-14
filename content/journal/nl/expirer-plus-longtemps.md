@@ -9,7 +9,7 @@ image_caption: De dome · hoona
 author: Het hoona-team
 cta_label: De yogasessies bekijken
 cta_url: sessions.html#yoga
-cta_text: Deze lange uitademing oefen je ook in groep, tijdens de yogasessies in de dome. Je eerste sessie krijg je cadeau met de code ENSEMBLE. Wil je verder gaan, dan biedt de halve dag Diepe ontspanning je een echt moment van herbronning.
+cta_text: Deze lange uitademing oefen je ook in groep, tijdens de yogasessies in de dome. Met de code ENSEMBLE volg je je eerste sessie voor € 15. Wil je verder gaan, dan biedt de halve dag Diepe ontspanning je een echt moment van herbronning.
 cta2_label: De halve dag ontdekken
 cta2_url: journees.html#demi-diepe-ontspanning
 ---

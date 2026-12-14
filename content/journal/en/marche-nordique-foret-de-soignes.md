@@ -7,9 +7,9 @@ image: assets/img/chemin-prevenir.webp
 image_alt: A Nordic walking group under the trees of Tervuren park
 image_caption: Nordic walking · Tervuren park
 author: The hoona team
-cta_label: Join a Nordic walk
+cta_label: Request a Nordic walk
 cta_url: sessions.html#s-nordic-walking
-cta_text: We walk together on Tuesdays at 9:30 and Thursdays at 12:30, leaving from the centre. Poles are provided and your first session is free with the code ENSEMBLE. You can also give someone an introduction with a hoona gift voucher.
+cta_text: We organise small-group outings on request, leaving from the centre. Poles are provided and the code ENSEMBLE lets you take your first session for €15. You can also give someone an introduction with a hoona gift voucher.
 cta2_label: Give an introduction
 cta2_url: bon-cadeau.html
 ---
@@ -47,4 +47,4 @@ Recovery counts as much as the session. After the walk: drink, stretch gently, w
 
 Between two outings, take a daily walk, even a short one, and add a few posture exercises, gentle strengthening of the legs, back and arms, and a little mobility for the shoulders and hips. Nothing heroic. The body likes regularity far more than feats.
 
-At hoona, Nordic walking takes place in a small group on Tuesday mornings and Thursday lunchtimes, leaving from the centre, or in an individual session to learn the technique at your own pace. It is accessible to many people, at any age; if in doubt or if you have a health condition, ask your doctor first.
+At hoona, Nordic walking takes place in a small group on request, leaving from the centre, or in an individual session to learn the technique at your own pace. It is accessible to many people, at any age; if in doubt or if you have a health condition, ask your doctor first.

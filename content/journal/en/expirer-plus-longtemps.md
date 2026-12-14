@@ -9,7 +9,7 @@ image_caption: The dome · hoona
 author: The hoona team
 cta_label: See the yoga sessions
 cta_url: sessions.html#yoga
-cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. Your first session is free with the code ENSEMBLE. To go further, the Deep calm half-day gives you real time to recharge.
+cta_text: You can also practise this long exhale in a group, during the yoga sessions at the dome. The code ENSEMBLE lets you take your first session for €15. To go further, the Deep calm half-day gives you real time to recharge.
 cta2_label: Discover the half-day
 cta2_url: journees.html#demi-deep-calm
 ---

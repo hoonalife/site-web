@@ -10,7 +10,7 @@ image_caption: Le dôme · hoona
 author: L'équipe hoona
 cta_label: Voir les sessions de yoga
 cta_url: sessions.html#yoga
-cta_text: Ce souffle long se pratique aussi en groupe, lors des sessions de yoga au dôme. La première session vous est offerte avec le code ENSEMBLE. Pour aller plus loin, la demi-journée Apaisement profond offre un vrai temps de ressourcement.
+cta_text: Ce souffle long se pratique aussi en groupe, lors des sessions de yoga au dôme. Le code ENSEMBLE vous permet de suivre votre première session à 15 €. Pour aller plus loin, la demi-journée Apaisement profond offre un vrai temps de ressourcement.
 cta2_label: Découvrir la demi-journée
 cta2_url: journees.html#demi-apaisement-profond
 ---

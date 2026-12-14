@@ -1,70 +1,6 @@
 {
   "categories": [
     {
-      "slug": "mouvement",
-      "nom": "Movement",
-      "intro": "Move, strengthen the body and build vitality in the energy of a group.",
-      "image": "assets/img/sessions-mouvement.webp",
-      "image_position": "center 20%",
-      "image_caption": "Tervuren park",
-      "sessions": [
-        {
-          "nom": "Sports coaching & strength training",
-          "description": "These strength training sessions promote physical well-being and vitality within an energising group dynamic.",
-          "horaire": [
-            {
-              "jour": "mar",
-              "heure": "11:00"
-            }
-          ],
-          "duree": 50,
-          "prix": 25,
-          "pack": 125,
-          "abo": null,
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Session%2520collective%2520%25C3%25A0%2520l%2527unit%25C3%25A9/appointment/84799101/calendar/12002631",
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071105",
-          "url_abo": "",
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ]
-        },
-        {
-          "nom": "Nordic walking",
-          "description": "Nordic walking is an outdoor physical activity that involves amplifying the natural arm swing and using two poles to propel yourself actively forward.",
-          "horaire": [
-            {
-              "jour": "mar",
-              "heure": "9:30"
-            },
-            {
-              "jour": "jeu",
-              "heure": "12:30"
-            }
-          ],
-          "duree": 60,
-          "prix": 15,
-          "pack": 75,
-          "abo": 59,
-          "url": "https://hoonalife.as.me/?appointmentType=98126631",
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071094",
-          "url_abo": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071092",
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "voyagesonore",
       "nom": "Sound journey",
       "intro": "The vibration of the gongs, as a gong bath or after a Kundalini Yoga kriya, for an immersive experience of recharging.",
@@ -96,7 +32,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "An invitation to come back to your body and make more room for calm. For two hours, let yourself be guided through a Kundalini Yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open time where you are welcome to stay, share, and draw a card.",
+          "description": "An invitation to come back to your body and make more room for calm. For two hours, let yourself be guided through a Kundalini Yoga kriya, a mantra, and a deep relaxation carried by the sound of the gong. A moment to breathe, to let go, and to return to yourself. The session closes with an open time where you are welcome to stay, share, and draw a card. This session is booked individually: it is not part of the 5+1 pack or the subscription.",
           "horaire": [
             {
               "jour": "jeu",
@@ -272,9 +208,19 @@
             "psycho-emotionnel",
             "sens"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "slug": "sur-demande",
+      "nom": "Our sessions on request",
+      "intro": "Viniyoga, sports coaching and Nordic walking are practised in small groups, at a time that suits you. Write to us or call us to agree on a date.",
+      "image": "assets/img/sessions-mouvement.webp",
+      "image_position": "center 20%",
+      "image_caption": "Tervuren park",
+      "sessions": [
         {
-          "nom": "Viniyoga, on request",
+          "nom": "Viniyoga",
           "description": "Viniyoga is a gentle, progressive and deeply personalised approach. Adapted to each individual according to their age, physical condition and needs, it emphasises the link between breathing and movement. No prerequisites. Yoga suitable for all and recommended for those over 65.",
           "horaire": [],
           "duree": 75,
@@ -287,6 +233,46 @@
           "axes": [
             "mouvement",
             "systeme-nerveux"
+          ]
+        },
+        {
+          "nom": "Sports coaching & strength training",
+          "description": "These strength training sessions promote physical well-being and vitality within an energising group dynamic.",
+          "horaire": [],
+          "duree": 50,
+          "prix": 25,
+          "pack": null,
+          "abo": null,
+          "url": "mailto:hello@hoona.life?subject=Request%20for%20a%20group%20session%20-%20Sports%20coaching&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A%0D%0A",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "nutrition",
+            "sommeil",
+            "mouvement",
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
+          ]
+        },
+        {
+          "nom": "Nordic walking",
+          "description": "Nordic walking is an outdoor physical activity that involves amplifying the natural arm swing and using two poles to propel yourself actively forward.",
+          "horaire": [],
+          "duree": 60,
+          "prix": 15,
+          "pack": null,
+          "abo": null,
+          "url": "mailto:hello@hoona.life?subject=Request%20for%20a%20group%20session%20-%20Nordic%20walking&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A%0D%0A",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "nutrition",
+            "sommeil",
+            "mouvement",
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
           ]
         }
       ]

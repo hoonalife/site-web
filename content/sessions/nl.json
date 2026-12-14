@@ -1,70 +1,6 @@
 {
   "categories": [
     {
-      "slug": "mouvement",
-      "nom": "Beweging",
-      "intro": "Bewegen, het lichaam versterken en vitaliteit opbouwen in de energie van een groep.",
-      "image": "assets/img/sessions-mouvement.webp",
-      "image_position": "center 20%",
-      "image_caption": "Het park van Tervuren",
-      "sessions": [
-        {
-          "nom": "Sportcoaching & spierversterking",
-          "description": "Spierversterkende sessies voor fysiek welzijn en vitaliteit, in een stimulerende groepsdynamiek.",
-          "horaire": [
-            {
-              "jour": "mar",
-              "heure": "11:00"
-            }
-          ],
-          "duree": 50,
-          "prix": 25,
-          "pack": 125,
-          "abo": null,
-          "url": "https://hoonalife.as.me/schedule/584843fc/category/Session%2520collective%2520%25C3%25A0%2520l%2527unit%25C3%25A9/appointment/84799101/calendar/12002631",
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071105",
-          "url_abo": "",
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ]
-        },
-        {
-          "nom": "Nordic walking",
-          "description": "Nordic walking is een fysieke activiteit in de buitenlucht waarbij je de natuurlijke armzwaai versterkt en twee stokken gebruikt om je actief vooruit te stuwen.",
-          "horaire": [
-            {
-              "jour": "mar",
-              "heure": "9:30"
-            },
-            {
-              "jour": "jeu",
-              "heure": "12:30"
-            }
-          ],
-          "duree": 60,
-          "prix": 15,
-          "pack": 75,
-          "abo": 59,
-          "url": "https://hoonalife.as.me/?appointmentType=98126631",
-          "url_pack": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071094",
-          "url_abo": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2071092",
-          "axes": [
-            "nutrition",
-            "sommeil",
-            "mouvement",
-            "detox",
-            "systeme-nerveux",
-            "psycho-emotionnel"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "voyagesonore",
       "nom": "Klankreis",
       "intro": "De trilling van de gongs, als gongbad of na een Kundalini-kriya, voor een onderdompelende ervaring van herbronning.",
@@ -96,7 +32,7 @@
         },
         {
           "nom": "Body & Sound Experience",
-          "description": "Een uitnodiging om terug te keren naar je lichaam en meer ruimte te maken voor rust. Twee uur lang laat je je begeleiden door een Kundalini-kriya, een mantra en een diepe ontspanning gedragen door de klank van de gong. De sessie sluit af met een vrij moment.",
+          "description": "Een uitnodiging om terug te keren naar je lichaam en meer ruimte te maken voor rust. Twee uur lang laat je je begeleiden door een Kundalini-kriya, een mantra en een diepe ontspanning gedragen door de klank van de gong. De sessie sluit af met een vrij moment. Deze sessie reserveer je per stuk: ze maakt geen deel uit van het pakket 5+1 of het abonnement.",
           "horaire": [
             {
               "jour": "jeu",
@@ -272,9 +208,19 @@
             "psycho-emotionnel",
             "sens"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "slug": "sur-demande",
+      "nom": "Onze sessies op aanvraag",
+      "intro": "Viniyoga, sportcoaching en nordic walking beoefen je in kleine groep, op het moment dat jou past. Schrijf of bel ons om een datum af te spreken.",
+      "image": "assets/img/sessions-mouvement.webp",
+      "image_position": "center 20%",
+      "image_caption": "Het park van Tervuren",
+      "sessions": [
         {
-          "nom": "Viniyoga, op aanvraag",
+          "nom": "Viniyoga",
           "description": "Een zachte, progressieve en sterk gepersonaliseerde benadering, aangepast aan leeftijd, conditie en behoeften, met de nadruk op de band tussen adem en beweging. Aanbevolen vanaf 65 jaar.",
           "horaire": [],
           "duree": 75,
@@ -287,6 +233,46 @@
           "axes": [
             "mouvement",
             "systeme-nerveux"
+          ]
+        },
+        {
+          "nom": "Sportcoaching & spierversterking",
+          "description": "Spierversterkende sessies voor fysiek welzijn en vitaliteit, in een stimulerende groepsdynamiek.",
+          "horaire": [],
+          "duree": 50,
+          "prix": 25,
+          "pack": null,
+          "abo": null,
+          "url": "mailto:hello@hoona.life?subject=Aanvraag%20groepssessie%20-%20Sportcoaching&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A%0D%0A",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "nutrition",
+            "sommeil",
+            "mouvement",
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
+          ]
+        },
+        {
+          "nom": "Nordic walking",
+          "description": "Nordic walking is een fysieke activiteit in de buitenlucht waarbij je de natuurlijke armzwaai versterkt en twee stokken gebruikt om je actief vooruit te stuwen.",
+          "horaire": [],
+          "duree": 60,
+          "prix": 15,
+          "pack": null,
+          "abo": null,
+          "url": "mailto:hello@hoona.life?subject=Aanvraag%20groepssessie%20-%20Nordic%20walking&body=Pr%C3%A9nom%20%3A%0D%0ANom%20%3A%0D%0AN%C2%B0%20de%20t%C3%A9l%C3%A9phone%20%3A%0D%0A%0D%0AVotre%20message%20%3A%0D%0A%0D%0A%0D%0A",
+          "url_pack": "",
+          "url_abo": "",
+          "axes": [
+            "nutrition",
+            "sommeil",
+            "mouvement",
+            "detox",
+            "systeme-nerveux",
+            "psycho-emotionnel"
           ]
         }
       ]

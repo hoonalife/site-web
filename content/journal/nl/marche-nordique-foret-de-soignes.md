@@ -7,9 +7,9 @@ image: assets/img/chemin-prevenir.webp
 image_alt: Een groep nordic walkers onder de bomen van het park van Tervuren
 image_caption: Nordic walking · park van Tervuren
 author: Het hoona-team
-cta_label: Meewandelen
+cta_label: Een sessie aanvragen
 cta_url: sessions.html#s-nordic-walking
-cta_text: We wandelen samen op dinsdag om 9u30 en op donderdag om 12u30, met vertrek aan het centrum. De stokken zijn inbegrepen en je eerste sessie krijg je cadeau met de code ENSEMBLE. Met een cadeaubon van hoona kun je ook iemand een initiatie schenken.
+cta_text: We organiseren op aanvraag uitstappen in kleine groep, met vertrek aan het centrum. De stokken zijn inbegrepen en met de code ENSEMBLE volg je je eerste sessie voor € 15. Met een cadeaubon van hoona kun je ook iemand een initiatie schenken.
 cta2_label: Een initiatie schenken
 cta2_url: bon-cadeau.html
 ---
@@ -47,4 +47,4 @@ Herstel telt evenveel als de sessie. Na de wandeling: drinken, zacht rekken, rus
 
 Tussen twee uitstappen: een dagelijkse wandeling, ook al is ze kort, enkele houdingsoefeningen, zachte versterking van benen, rug en armen, wat mobiliteit voor schouders en heupen. Niets heroïsch. Het lichaam houdt veel meer van regelmaat dan van krachttoeren.
 
-Bij hoona gaat nordic walking door in kleine groep op dinsdagochtend en donderdagmiddag, met vertrek aan het centrum, of in een individuele sessie om de techniek op eigen tempo te leren. Het is toegankelijk voor veel mensen, op elke leeftijd; bij twijfel of een gezondheidsprobleem vraag je best eerst het advies van je arts.
+Bij hoona gaat nordic walking door in kleine groep op aanvraag, met vertrek aan het centrum, of in een individuele sessie om de techniek op eigen tempo te leren. Het is toegankelijk voor veel mensen, op elke leeftijd; bij twijfel of een gezondheidsprobleem vraag je best eerst het advies van je arts.
