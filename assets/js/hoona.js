@@ -308,17 +308,48 @@
   });
 
   /* ---------- Visionneuse : un bouton [data-zoom] qui contient une image l'ouvre en grand dans un <dialog>.
+     Un <template data-gallery> placé dans le bouton ajoute d'autres photos : flèches, touches ← →, glissement du doigt.
      Échap ou le bouton Fermer la referment, un clic hors de l'image aussi ; le focus revient au bouton d'origine. ---------- */
   var zooms = document.querySelectorAll("[data-zoom]");
   if (zooms.length && typeof HTMLDialogElement === "function") {
-    var closeLabel = { fr: "Fermer", nl: "Sluiten", en: "Close" }[T.lang] || "Fermer";
+    var LB = {
+      fr: ["Fermer", "Photo précédente", "Photo suivante"],
+      nl: ["Sluiten", "Vorige foto", "Volgende foto"],
+      en: ["Close", "Previous photo", "Next photo"]
+    }[T.lang] || ["Fermer", "Photo précédente", "Photo suivante"];
     var box = document.createElement("dialog");
     box.className = "lightbox";
-    box.innerHTML = '<button class="lightbox__close" type="button" aria-label="' + closeLabel + '">&times;</button>' +
-      '<img class="lightbox__img" alt="">';
+    box.innerHTML = '<button class="lightbox__close" type="button" aria-label="' + LB[0] + '">&times;</button>' +
+      '<img class="lightbox__img" alt="">' +
+      '<button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="' + LB[1] + '">&#8249;</button>' +
+      '<button class="lightbox__nav lightbox__nav--next" type="button" aria-label="' + LB[2] + '">&#8250;</button>' +
+      '<p class="lightbox__count" aria-live="polite"></p>';
     document.body.appendChild(box);
-    var boxImg = box.querySelector(".lightbox__img"), opener = null;
+    var boxImg = box.querySelector(".lightbox__img"), boxCount = box.querySelector(".lightbox__count");
+    var opener = null, photos = [], current = 0;
+    function showPhoto(i) {
+      current = (i + photos.length) % photos.length;
+      boxImg.src = photos[current].src;
+      boxImg.alt = photos[current].alt;
+      boxCount.textContent = photos.length > 1 ? (current + 1) + " / " + photos.length : "";
+      if (photos.length > 1) (new Image()).src = photos[(current + 1) % photos.length].src;
+    }
     box.querySelector(".lightbox__close").addEventListener("click", function () { box.close(); });
+    box.querySelector(".lightbox__nav--prev").addEventListener("click", function () { showPhoto(current - 1); });
+    box.querySelector(".lightbox__nav--next").addEventListener("click", function () { showPhoto(current + 1); });
+    box.addEventListener("keydown", function (ev) {
+      if (photos.length < 2) return;
+      if (ev.key === "ArrowLeft") { ev.preventDefault(); showPhoto(current - 1); }
+      if (ev.key === "ArrowRight") { ev.preventDefault(); showPhoto(current + 1); }
+    });
+    var touchX = null;
+    box.addEventListener("touchstart", function (ev) { touchX = ev.touches.length === 1 ? ev.touches[0].clientX : null; }, { passive: true });
+    box.addEventListener("touchend", function (ev) {
+      if (touchX === null || photos.length < 2) return;
+      var dx = ev.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 40) showPhoto(current + (dx < 0 ? 1 : -1));
+      touchX = null;
+    });
     box.addEventListener("click", function (ev) { if (ev.target === box) box.close(); });
     box.addEventListener("close", function () {
       doc.classList.remove("has-lightbox");
@@ -331,12 +362,17 @@
         ev.preventDefault();
         ev.stopPropagation();
         opener = btn;
-        boxImg.src = img.currentSrc || img.src;
-        boxImg.alt = img.alt;
-        box.setAttribute("aria-label", img.alt || btn.getAttribute("aria-label") || "");
+        photos = [{ src: img.currentSrc || img.src, alt: img.alt }];
+        var tpl = btn.querySelector("template[data-gallery]");
+        if (tpl) [].forEach.call(tpl.content.querySelectorAll("img"), function (p) {
+          photos.push({ src: p.getAttribute("src"), alt: p.getAttribute("alt") || "" });
+        });
+        box.classList.toggle("lightbox--gallery", photos.length > 1);
+        box.setAttribute("aria-label", btn.getAttribute("aria-label") || img.alt || "");
+        showPhoto(0);
         doc.classList.add("has-lightbox");
         box.showModal();
-        box.querySelector(".lightbox__close").focus();
+        box.querySelector(photos.length > 1 ? ".lightbox__nav--next" : ".lightbox__close").focus();
       });
     });
   }
