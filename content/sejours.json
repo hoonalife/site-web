@@ -84,6 +84,51 @@
       "debut": "2027-07-12",
       "fin": "2027-07-16",
       "complet": false
+    },
+    {
+      "debut": "2027-08-09",
+      "fin": "2027-08-13",
+      "complet": false
+    },
+    {
+      "debut": "2027-08-23",
+      "fin": "2027-08-27",
+      "complet": false
+    },
+    {
+      "debut": "2027-09-06",
+      "fin": "2027-09-10",
+      "complet": false
+    },
+    {
+      "debut": "2027-09-20",
+      "fin": "2027-09-24",
+      "complet": false
+    },
+    {
+      "debut": "2027-10-04",
+      "fin": "2027-10-08",
+      "complet": false
+    },
+    {
+      "debut": "2027-10-18",
+      "fin": "2027-10-22",
+      "complet": false
+    },
+    {
+      "debut": "2027-11-15",
+      "fin": "2027-11-19",
+      "complet": false
+    },
+    {
+      "debut": "2027-11-29",
+      "fin": "2027-12-03",
+      "complet": false
+    },
+    {
+      "debut": "2027-12-13",
+      "fin": "2027-12-17",
+      "complet": false
     }
   ]
 }
