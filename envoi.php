@@ -103,9 +103,9 @@ function tableau(array $lignes): string {
 /** Envoi sans JavaScript : rien n'est envoyé, le visiteur voit comment nous joindre autrement. */
 function refus_sans_js(string $lang): void {
     $t = [
-        'fr' => ["Votre message n'a pas pu être envoyé", "Notre formulaire a besoin de JavaScript, qui semble désactivé dans votre navigateur. Écrivez-nous directement à %s ou appelez-nous au %s.", 'Revenir au site'],
-        'nl' => ['Je bericht kon niet worden verzonden', 'Ons formulier heeft JavaScript nodig, maar dat lijkt uitgeschakeld in je browser. Schrijf ons rechtstreeks op %s of bel ons op %s.', 'Terug naar de site'],
-        'en' => ['Your message could not be sent', 'Our form needs JavaScript, which seems to be turned off in your browser. Write to us directly at %s or call us on %s.', 'Back to the site'],
+        'fr' => ["Votre message n'a pas pu être envoyé", "Un problème technique a empêché l'envoi du formulaire. Écrivez-nous directement à %s ou appelez-nous au %s : nous vous répondrons avec plaisir.", 'Revenir au site'],
+        'nl' => ['Je bericht kon niet worden verzonden', 'Door een technisch probleem kon het formulier niet worden verzonden. Schrijf ons rechtstreeks op %s of bel ons op %s: we helpen je graag verder.', 'Terug naar de site'],
+        'en' => ['Your message could not be sent', 'A technical problem stopped the form from being sent. Write to us directly at %s or call us on %s: we\'ll be glad to help.', 'Back to the site'],
     ];
     if (!isset($t[$lang])) $lang = 'fr';
     $t = $t[$lang];
