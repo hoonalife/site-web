@@ -1418,3 +1418,11 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
   .contact-quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact-card { padding: var(--space-2xl); }
 }
+
+/* Accueil, bloc séjour : lien « Toutes les dates » à la suite des pastilles (14 déc. 2026) */
+.dates li.dates__more { border-color: transparent; background: none; color: inherit; padding-inline: 0.4em; }
+@media (max-width: 30rem) {
+  .retreat__facts dd { font-size: var(--text-lg); white-space: normal; overflow-wrap: normal; hyphens: auto; }
+  .retreat__facts dd .nowrap { white-space: nowrap; }
+  .retreat__facts dt { letter-spacing: 0.04em; }
+}
