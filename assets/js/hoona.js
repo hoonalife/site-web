@@ -85,20 +85,21 @@
   }
 
   /* ---------- Vidéo plein cadre de l'accueil ----------
-     L'affiche est peinte d'abord. La vidéo ne se télécharge que sur grand écran,
-     hors mode économie de données et sans préférence « mouvement réduit ». */
+     L'affiche est peinte d'abord. Pas de vidéo en mode économie de données, en 2G ni avec « mouvement réduit ».
+     16 déc. 2026 : sous 48rem, version verticale dédiée (608x1080, ~1,7 Mo, chaque plan recadré sur son sujet),
+     chargée seulement après l'événement load pour ne pas concurrencer l'affichage de la page. */
   var video = document.querySelector("[data-hero-video]");
   var toggle = document.querySelector("[data-media-toggle]");
   if (video) {
     var conn = navigator.connection || {};
-    /* v5 : la vidéo joue aussi sur mobile (fichier ré-encodé, ~4 Mo), sauf économie de données ou mouvement réduit. */
-    var allowed = !reduce && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || "") && window.matchMedia("(min-width: 48rem)").matches;
-    if (allowed) {
-      var webm = video.getAttribute("data-src-webm");
+    var allowed = !reduce && !conn.saveData && !/(^|-)2g$/.test(conn.effectiveType || "");
+    var small = !window.matchMedia("(min-width: 48rem)").matches && video.hasAttribute("data-src-mobile");
+    var startVideo = function () {
+      var webm = video.getAttribute(small ? "data-src-mobile-webm" : "data-src-webm");
       if (webm && video.canPlayType("video/webm") ) {
         var s1 = document.createElement("source"); s1.src = webm; s1.type = "video/webm"; video.appendChild(s1);
       }
-      var s2 = document.createElement("source"); s2.src = video.getAttribute("data-src"); s2.type = "video/mp4"; video.appendChild(s2);
+      var s2 = document.createElement("source"); s2.src = video.getAttribute(small ? "data-src-mobile" : "data-src"); s2.type = "video/mp4"; video.appendChild(s2);
       video.load();
       video.addEventListener("playing", function () { video.classList.add("is-playing"); });
       var p = video.play(); if (p && p.catch) p.catch(function () {});
@@ -117,6 +118,10 @@
           else if (!userPaused) video.play().catch(function () {});
         }, { threshold: 0.15 }).observe(video);
       }
+    };
+    if (allowed) {
+      if (!small || document.readyState === "complete") startVideo();
+      else window.addEventListener("load", startVideo, { once: true });
     }
   }
 
