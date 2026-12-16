@@ -101,6 +101,11 @@ h2 { font-size: var(--text-2xl); line-height: 1.06; letter-spacing: var(--tracki
 .fold__media img, .fold__media video { transform: scale(1.06); animation: breathe 9s var(--ease-out) both; }
 @keyframes breathe { to { transform: scale(1); } }
 .fold::after { background: linear-gradient(180deg, var(--color-veil-1) 0%, transparent 26%, transparent 44%, oklch(20% 0.045 256 / 0.7) 100%); }
+/* Héros mobile, 16 déc. 2026 : depuis que la vidéo tourne sur mobile, le titre blanc passait sous 3:1 de contraste
+   pendant 20 s sur 36 (1,4:1 sur la façade). Voile renforcé derrière le titre et le chapô : 3,7:1 au pire moment. */
+@media (max-width: 47.99rem) {
+  .fold::after { background: linear-gradient(180deg, var(--color-veil-1) 0%, transparent 20%, oklch(20% 0.045 256 / 0.42) 40%, oklch(20% 0.045 256 / 0.52) 62%, oklch(20% 0.045 256 / 0.75) 100%); }
+}
 .fold__body { position: relative; z-index: 1; padding-block: calc(var(--banner-h) + var(--bar-h) + var(--space-2xl)) var(--space-2xl); gap: var(--space-xl); }
 .fold__title { animation: none; max-width: 12ch; }
 .fold__line { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
