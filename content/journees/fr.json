@@ -1,4 +1,7 @@
 {
+  "descriptions": {
+    "Papimi": "Allongé·e et habillé·e, vous recevez de très brèves impulsions électromagnétiques : vous sentez de légères pulsations et entendez un claquement régulier."
+  },
   "categories": [
     {
       "slug": "demi-journees",
@@ -8,50 +11,51 @@
           "nom": "Apaisement profond",
           "description": "Un programme pour vous détendre et vous ressourcer en douceur.",
           "inclus": [
-            "Réflexologie visage, pieds et voyage sonore",
-            "Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit",
-            "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)"
+            "[[Massage visage, pieds & voyage sonore]]",
+            "[[Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit]]",
+            "[[Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)]]"
           ],
-          "duree_txt": "2h50",
-          "prix": 307,
-          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2178228"
+          "prix": 235,
+          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2178228",
+          "note": "Le masque Mitovit vous est offert à la première séance.",
+          "duree_txt": "2h50"
         },
         {
           "nom": "Alimentation et confort digestif",
           "description": "Un programme pour explorer vos habitudes alimentaires et prendre un temps de détente.",
           "inclus": [
-            "Chi Nei Tsang ou Indiba",
-            "Réflexologie (1h)",
-            "Cataplasme du foie (avec le Chi Nei Tsang) ou Papimi (avec l'Indiba)"
+            "[[Massage du ventre Chi Nei Tsang]] ou [[Séance de radiofréquence - Indiba]]",
+            "Réflexologie",
+            "[[Cataplasme du foie]] (avec le Chi Nei Tsang) ou [[Papimi]] (avec l'Indiba)"
           ],
-          "duree_txt": "2h40",
           "prix": 226,
-          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342849"
+          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342849",
+          "duree_txt": "2h40"
         },
         {
           "nom": "Sérénité absolue",
           "description": "Un programme pour lâcher prise et se déconnecter, par les sens.",
           "inclus": [
-            "Massage spécifique (1h)",
-            "Sauna privé",
-            "Bain aux sels de magnésium"
+            "Un massage de 1h au choix",
+            "[[Sauna privé]]",
+            "[[Bain aux sels de magnésium]]"
           ],
-          "duree_txt": "2h30",
           "prix": 190,
-          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342860"
+          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342860",
+          "duree_txt": "2h30"
         },
         {
           "nom": "Vitalité au quotidien",
           "description": "Un programme pour cultiver votre vitalité au quotidien.",
           "inclus": [
-            "Indiba (1h)",
-            "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
-            "Exposition à la lumière infrarouge",
-            "Bain aux sels de magnésium"
+            "[[Séance de radiofréquence - Indiba]]",
+            "[[Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)]]",
+            "[[Exposition à la lumière infrarouge]]",
+            "[[Bain aux sels de magnésium]]"
           ],
-          "duree_txt": "2h50",
           "prix": 190,
-          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342865"
+          "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342865",
+          "duree_txt": "3h30"
         }
       ]
     },
@@ -63,94 +67,66 @@
           "nom": "Apaisement profond",
           "description": "Un programme pour vous détendre et vous ressourcer en douceur.",
           "inclus": [
-            "Accompagnement en naturopathie (1h20)",
-            "Massage spécifique (1h)",
-            "Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit",
-            "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
-            "Exposition à la lumière infrarouge",
-            "Bain aux sels de magnésium",
-            "Lunch"
+            "[[Accompagnement en naturopathie holistique]] (1h20)",
+            "Un massage de 1h au choix",
+            "[[Séance d'Hypoxie-Hyperoxie Intermittente (IHHT) - Mitovit]]",
+            "[[Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)]]",
+            "[[Exposition à la lumière infrarouge]]",
+            "[[Bain aux sels de magnésium]]",
+            "Lunch en compagnie d'une naturopathe"
           ],
-          "duree_txt": "5h + lunch",
-          "prix": 475,
+          "prix": 398,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342844",
-          "en_plus": [
-            "Accompagnement en naturopathie (1h20)",
-            "Massage spécifique (1h)",
-            "Exposition à la lumière infrarouge",
-            "Bain aux sels de magnésium",
-            "Lunch"
-          ],
-          "note": "Le massage spécifique remplace la réflexologie et le voyage sonore de la demi-journée."
+          "note": "Le masque Mitovit vous est offert à la première séance.",
+          "duree_txt": "6h"
         },
         {
           "nom": "Alimentation et confort digestif",
           "description": "Un programme pour explorer vos habitudes alimentaires et prendre un temps de détente.",
           "inclus": [
-            "Accompagnement en naturopathie (1h20)",
-            "Indiba du ventre",
-            "Chi Nei Tsang ou réflexologie",
-            "Papimi",
-            "Cataplasme du foie",
-            "Exposition à la lumière infrarouge",
-            "Lunch"
+            "[[Accompagnement en naturopathie holistique]] (1h20)",
+            "[[Séance de radiofréquence - Indiba]], sur le ventre",
+            "[[Massage du ventre Chi Nei Tsang]] ou réflexologie",
+            "[[Papimi]]",
+            "[[Cataplasme du foie]]",
+            "[[Exposition à la lumière infrarouge]]",
+            "Lunch en compagnie d'une naturopathe"
           ],
-          "duree_txt": "4h55 + lunch",
-          "prix": 470,
+          "prix": 461,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2342854",
-          "en_plus": [
-            "Accompagnement en naturopathie (1h20)",
-            "Indiba du ventre",
-            "Papimi",
-            "Exposition à la lumière infrarouge",
-            "Lunch"
-          ],
-          "note": "Le Chi Nei Tsang ou la réflexologie restent au choix. Le cataplasme du foie et le Papimi sont tous deux compris."
+          "duree_txt": "5h55"
         },
         {
           "nom": "Sérénité absolue",
           "description": "Un programme pour lâcher prise et se déconnecter, par les sens.",
           "inclus": [
-            "Deux massages spécifiques (2 × 1h)",
-            "Sauna privé",
-            "Bain aux sels de magnésium",
-            "Exposition à la lumière infrarouge",
-            "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
-            "Lunch"
+            "Deux massages de 1h au choix",
+            "[[Sauna privé]]",
+            "[[Bain aux sels de magnésium]]",
+            "[[Exposition à la lumière infrarouge]]",
+            "[[Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)]]",
+            "Lunch en compagnie d'une naturopathe"
           ],
-          "duree_txt": "4h40 + lunch",
-          "prix": 389,
+          "prix": 380,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2343058",
-          "en_plus": [
-            "Un second massage spécifique (1h)",
-            "Exposition à la lumière infrarouge",
-            "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
-            "Lunch"
-          ]
+          "duree_txt": "5h40"
         },
         {
           "nom": "Vitalité au quotidien",
           "description": "Un programme pour cultiver votre vitalité au quotidien.",
           "inclus": [
-            "Accompagnement en naturopathie (1h20)",
-            "Papimi",
-            "Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)",
-            "Sauna privé",
-            "Bain de pieds aux sels de magnésium",
-            "Exposition à la lumière infrarouge",
-            "Indiba (1h)",
-            "Lunch"
+            "[[Accompagnement en naturopathie holistique]] (1h20)",
+            "[[Papimi]]",
+            "[[Stimulation électromagnétique douce (QRS) et oxygène actif (Airnergy)]]",
+            "[[Sauna privé]]",
+            "[[Bain de pieds aux sels de magnésium]]",
+            "[[Exposition à la lumière infrarouge]]",
+            "[[Séance de radiofréquence - Indiba]]",
+            "Lunch en compagnie d'une naturopathe"
           ],
-          "duree_txt": "5h25 + lunch",
-          "prix": 461,
+          "prix": 452,
           "url": "https://app.acuityscheduling.com/catalog.php?owner=35255412&action=addCart&clear=1&id=2343060",
-          "en_plus": [
-            "Accompagnement en naturopathie (1h20)",
-            "Papimi",
-            "Sauna privé",
-            "Lunch"
-          ],
-          "note": "Le bain aux sels de magnésium devient un bain de pieds."
+          "duree_txt": "6h25"
         }
       ]
     }

@@ -560,6 +560,11 @@ def parcours_html(c, parcours, t, lang, arts):
     )
 
 
+def strip_tips(x):
+    """Le texte d'une séance sans les crochets [[…]] qui marquent les infobulles."""
+    return re.sub(r"\[\[|\]\]", "", x)
+
+
 def render_journees(t, lang):
     """Les journées et demi-journées, depuis content/journees/<langue>.json : chaque ligne a son bouton Réserver
     (lien direct vers le produit Acuity de la formule, relevé le 9 déc. 2026)."""
@@ -571,7 +576,7 @@ def render_journees(t, lang):
         # « Inclus : soin · soin · … » sur sa propre ligne, les soins qui ont une page sont reliés
         if not i.get("inclus"):
             return ""
-        return '<span class="row__inclus">%s %s</span>' % (e(t["included"]), link_products(" · ".join(e(x) for x in i["inclus"]), lang))
+        return '<span class="row__inclus">%s %s</span>' % (e(t["included"]), link_products(" · ".join(e(strip_tips(x)) for x in i["inclus"]), lang))
     out = {}
     for c in load_json(path).get("categories", []):
         demi = c["slug"] == "demi-journees"
@@ -592,13 +597,35 @@ def render_journees(t, lang):
     cats = load_json(path).get("categories", [])
     demi_list = next((c for c in cats if c["slug"] == "demi-journees"), {}).get("prestations", [])
     jour_map = {i.get("nom"): i for c in cats if c["slug"] == "journees" for i in c.get("prestations", [])}
+    # Séances nommées comme sur la page Soins ([[Nom]] dans le JSON) : le nom ouvre sa description,
+    # en infobulle sur ordinateur, en case dépliée sous la ligne sur mobile (hoona.js, « Infobulles des programmes »).
+    soins_desc = {}
+    sp = CONTENT / "soins" / ("%s.json" % lang)
+    if sp.exists():
+        for sc in load_json(sp).get("categories", []):
+            for si in sc.get("prestations", []):
+                soins_desc[si["nom"]] = re.sub(r"<br\s*/?>.*", "", si.get("description", ""), flags=re.S).strip()
+    # Séances sans fiche sur la page Soins (Papimi) : leur description vit dans le JSON des journées.
+    soins_desc.update(load_json(path).get("descriptions", {}))
+    tip_n = [0]
+    def tip(nom):
+        desc = soins_desc.get(nom)
+        if not desc:
+            return e(nom)
+        tip_n[0] += 1
+        tid = "tip-%d" % tip_n[0]
+        return ('<span class="tip"><span class="tip__btn" role="button" tabindex="0" aria-expanded="false" aria-describedby="%s">%s</span>'
+                '<span class="tip__box" id="%s" role="tooltip">%s</span></span>' % (tid, e(nom), tid, e(desc)))
+    def tips(x):
+        return "".join(tip(part[2:-2]) if part.startswith("[[") else e(part) for part in re.split(r"(\[\[[^\]]+\]\])", x))
     def formule(i, label, lead, items, note, jour):
-        li = "".join("<li>%s</li>" % link_products(e(x), lang) for x in items)
+        li = "".join("<li>%s</li>" % tips(x) for x in items)
         return ('<article class="formule%s" id="%s-%s"><header class="formule__head"><p class="formule__label">%s</p>%s</header>'
-                '<p class="formule__lead">%s</p><ul class="formule__list">%s</ul>%s'
+                '%s<ul class="formule__list">%s</ul>%s'
                 '<footer class="formule__foot">%s%s</footer></article>'
                 % (" formule--jour" if jour else "", "journee" if jour else "demi", slugify(i.get("nom", "")), e(label),
-                   pill(i["duree_txt"], ICON_CLOCK) if i.get("duree_txt") else "", e(lead), li,
+                   pill(i["duree_txt"], ICON_CLOCK) if i.get("duree_txt") else "",
+                   '<p class="formule__lead">%s</p>' % e(lead) if lead else "", li,
                    '<p class="formule__note">%s</p>' % e(note) if note else "", price_span(i.get("prix"), t, lang), actions(i, t, lang)))
     themes = []
     for d in demi_list:
@@ -607,7 +634,7 @@ def render_journees(t, lang):
             continue
         themes.append('      <div class="theme" id="theme-%s"><div class="theme__intro"><h3 class="theme__title">%s</h3><p class="muted">%s</p></div><div class="theme__formules">%s%s</div></div>'
                       % (slugify(d["nom"]), e(d["nom"]), link_products(e(d.get("description")), lang),
-                         formule(d, t["jt_demi"], t["jt_demi_lead"], d.get("inclus", []), "", False),
+                         formule(d, t["jt_demi"], t["jt_demi_lead"], d.get("inclus", []), d.get("note", ""), False),
                          formule(j, t["jt_jour"], t["jt_jour_lead"], j.get("en_plus") or j.get("inclus", []), j.get("note", ""), True)))
     out["{{JOURNEES_THEMES}}"] = '<div class="themes">\n%s\n    </div>' % "\n".join(themes)
     return out

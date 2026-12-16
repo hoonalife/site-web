@@ -1102,3 +1102,24 @@
     b.addEventListener("mouseleave", function () { light(null); });
   });
 })();
+
+/* Infobulles des programmes (page Journées, 16 déc. 2026) */
+(function () {
+  /* Infobulles des programmes, version mobile : un toucher sur le nom d'une séance ouvre sa description
+     dans une case sous la ligne ; un second toucher la referme. Sur ordinateur, la bulle s'ouvre au survol (CSS). */
+  var desk = window.matchMedia("(hover: hover) and (min-width: 48rem)");
+  document.addEventListener("keydown", function (e) {
+    var b = e.target.closest && e.target.closest(".tip__btn");
+    if (b && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); b.click(); }
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".tip__btn");
+    if (!b || desk.matches) return;
+    var li = b.closest("li"), panel = li.querySelector(".tip__panel"), open = b.getAttribute("aria-expanded") === "true";
+    li.querySelectorAll(".tip__btn").forEach(function (x) { x.setAttribute("aria-expanded", "false"); });
+    if (open) { if (panel) panel.remove(); return; }
+    if (!panel) { panel = document.createElement("span"); panel.className = "tip__panel"; panel.setAttribute("aria-live", "polite"); li.appendChild(panel); }
+    panel.textContent = b.nextElementSibling.textContent;
+    b.setAttribute("aria-expanded", "true");
+  });
+})();

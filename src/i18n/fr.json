@@ -275,6 +275,6 @@
   "colon": " : ",
   "jt_demi": "Demi-journée",
   "jt_jour": "Journée",
-  "jt_demi_lead": "Trois à quatre séances, avec une pause entre chacune.",
-  "jt_jour_lead": "Tout ce que comprend la demi-journée, et en plus :"
+  "jt_demi_lead": "",
+  "jt_jour_lead": ""
 }
