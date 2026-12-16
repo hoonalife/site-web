@@ -245,6 +245,7 @@ body.menu-open .site-head .bar { background: var(--color-paper) !important; colo
 /* ---------- Accueil : vidéo plein cadre ---------- */
 .fold { position: relative; min-height: 100svh; display: grid; align-items: end; color: var(--color-cream); background: var(--color-ink); isolation: isolate; }
 .fold__media { position: absolute; inset: 0; z-index: -2; }
+.fold__media picture { display: contents; }
 .fold__media img, .fold__media video { width: 100%; height: 100%; object-fit: cover; }
 .fold__media video { position: absolute; inset: 0; opacity: 0; transition: opacity var(--dur-long) var(--ease-out); }
 .fold__media video.is-playing { opacity: 1; }

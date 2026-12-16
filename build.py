@@ -1241,7 +1241,7 @@ def render_page(lang, t, page_id, meta, content, tokens, available, outpath, war
     html = re.sub(r"\{\{t:([a-z0-9_]+)\}\}", lambda m: htmllib.escape(tv(m.group(1)), quote=True), html)
     # Les pages vivent dans /<langue>/ : les médias partagés sont un niveau plus haut.
     up = "../" * (depth + 1)
-    html = re.sub(r'((?:src|href|data-src|data-src-webm|data-src-mobile|data-src-mobile-webm|data-video|content)=")assets/', r"\g<1>%s" % up + "assets/", html)
+    html = re.sub(r'((?:src|srcset|href|data-src|data-src-webm|data-src-mobile|data-src-mobile-webm|data-video|content)=")assets/', r"\g<1>%s" % up + "assets/", html)
     if depth:
         # Les liens internes sont écrits depuis la racine de la langue : on remonte d'autant.
         html = re.sub(r'(href=")((?:[a-z0-9-]+/)*[a-z0-9-]+\.html(?:[?#][^"]*)?")', r"\g<1>%s\g<2>" % ("../" * depth), html)
