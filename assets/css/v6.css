@@ -1523,6 +1523,9 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
 /* B8. Articles du Journal (17 déc. 2026) : cinq photos sur six sont en portrait (4:5). Dans le bandeau de 520 px,
    on n'en voyait que 22 à 30 % de la hauteur, centrés à 45 % : visages coupés. Bandeau plus haut sur ordinateur
    (comme la page Sessions) ; le point de cadrage de chaque photo vient de `image_position` dans l'article. */
+/* Même chose pour les bandeaux de tête des quatre parcours (photos 4:5 aussi) : à 520 px, la tête de la participante
+   du parcours Épuisement ne tenait pas entière. */
 @media (min-width: 56rem) {
-  [data-page^="journal-"] .plate--short img { height: min(72vh, 44rem); }
+  [data-page^="journal-"] .plate--short img,
+  [data-page^="parcours-"] .plate--short img { height: min(72vh, 44rem); }
 }
