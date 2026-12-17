@@ -4,6 +4,7 @@ description: Chewing, eating sitting down, choosing whole foods, drinking low-mi
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
+image_position: "center 35%"
 image_alt: A bowl of noodles with vegetables and fresh herbs, served at hoona
 image_caption: The guesthouse kitchen · hoona
 author: The hoona team

@@ -4,6 +4,7 @@ description: An out-breath longer than the in-breath can send the nervous system
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp
+image_position: "center 45%"
 image_alt: A participant, eyes closed, breathing under the timber frame of the dome
 image_caption: The dome · hoona
 author: The hoona team

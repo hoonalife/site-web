@@ -5,6 +5,7 @@ meta: Avant les cures et les jus verts, il y a le tri de l'assiette, de la salle
 date: 2026-10-19
 axes: [detox, nutrition]
 image: assets/img/lieu-bain.webp
+image_position: "center 55%"
 image_alt: Une personne détendue dans une baignoire blanche, devant une grande baie ouverte sur les arbres
 image_caption: Le bain · hoona
 author: L'équipe hoona

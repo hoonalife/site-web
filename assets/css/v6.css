@@ -1519,3 +1519,10 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
   .tip__box::after { content: ""; position: absolute; left: 1rem; top: 100%; border: .4rem solid transparent; border-top-color: var(--color-ink); }
   .tip:hover .tip__box, .tip__btn:focus-visible + .tip__box { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
 }
+
+/* B8. Articles du Journal (17 déc. 2026) : cinq photos sur six sont en portrait (4:5). Dans le bandeau de 520 px,
+   on n'en voyait que 22 à 30 % de la hauteur, centrés à 45 % : visages coupés. Bandeau plus haut sur ordinateur
+   (comme la page Sessions) ; le point de cadrage de chaque photo vient de `image_position` dans l'article. */
+@media (min-width: 56rem) {
+  [data-page^="journal-"] .plate--short img { height: min(72vh, 44rem); }
+}

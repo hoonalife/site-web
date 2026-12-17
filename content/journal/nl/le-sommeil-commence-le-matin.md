@@ -4,6 +4,7 @@ description: Wintertijd, schermen tot laat, gebroken nachten. Voor we naar een m
 date: 2026-11-02
 axes: [sommeil, systeme-nerveux]
 image: assets/img/sejour-chambre.webp
+image_position: "center 60%"
 image_alt: Een kamer in het gastenhuis van hoona, eiken bed en licht uit de tuin
 image_caption: Het gastenhuis · Tervuren
 author: Het hoona-team

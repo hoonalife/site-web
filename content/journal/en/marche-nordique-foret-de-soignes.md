@@ -4,6 +4,7 @@ description: Nordic walking sets the whole body in motion and the forest offers 
 date: 2026-10-12
 axes: [mouvement, systeme-nerveux]
 image: assets/img/chemin-prevenir.webp
+image_position: "center 70%"
 image_alt: A Nordic walking group under the trees of Tervuren park
 image_caption: Nordic walking · Tervuren park
 author: The hoona team

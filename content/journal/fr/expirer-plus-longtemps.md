@@ -5,6 +5,7 @@ meta: Une expiration plus longue que l'inspiration peut envoyer au système nerv
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp
+image_position: "center 45%"
 image_alt: Une participante, les yeux fermés, respire sous la charpente du dôme
 image_caption: Le dôme · hoona
 author: L'équipe hoona

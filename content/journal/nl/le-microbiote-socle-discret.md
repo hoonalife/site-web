@@ -4,6 +4,7 @@ description: Kauwen, zittend eten, onbewerkte voeding kiezen, licht gemineralise
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
+image_position: "center 35%"
 image_alt: Een kom noedels met groenten en verse kruiden, geserveerd bij hoona
 image_caption: De keuken van het gastenhuis · hoona
 author: Het hoona-team

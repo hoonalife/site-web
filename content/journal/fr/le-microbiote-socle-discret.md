@@ -4,6 +4,7 @@ description: Mastiquer, manger assis, choisir des aliments bruts, boire une eau 
 date: 2026-09-28
 axes: [nutrition, detox]
 image: assets/img/chemin-digestif.webp
+image_position: "center 35%"
 image_alt: Un bol de nouilles aux légumes et herbes fraîches, servi chez hoona
 image_caption: La cuisine de la maison d'hôtes · hoona
 author: L'équipe hoona

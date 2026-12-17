@@ -970,15 +970,21 @@ def load_articles(lang, today):
             "slug": p.stem, "title": meta.get("title", p.stem), "description": meta.get("description", ""), "meta": meta.get("meta", ""),
             "date": day, "axes": [a for a in ([axes] if isinstance(axes, str) else axes) if a in AXES],
             "image": (meta.get("image", "") or "").lstrip("/"), "image_alt": meta.get("image_alt", ""), "image_caption": meta.get("image_caption", ""),
+            "image_position": meta.get("image_position", ""),
             "author": meta.get("author", "hoona"), "cta_label": meta.get("cta_label", ""), "cta_url": meta.get("cta_url", ""),
             "cta_text": meta.get("cta_text", ""), "cta2_label": meta.get("cta2_label", ""), "cta2_url": meta.get("cta2_url", ""), "html": html, "minutes": max(1, round(words / 200)),
         })
     return sorted(arts, key=lambda a: (a["date"], a["slug"]), reverse=True)
 
 
+def img_pos(a):
+    """`image_position` d'un article (ex. "center 20%") : point de cadrage du bandeau et de la vignette."""
+    return (' style="object-position:%s"' % htmllib.escape(a["image_position"], quote=True)) if a.get("image_position") else ""
+
+
 def post_card(a, t, lang, level=2):
     e = lambda x: htmllib.escape(str(x or ""), quote=True)
-    img = ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (e(a["image"]), e(a["image_alt"]))) if a["image"] else ""
+    img = ('<img src="%s" alt="%s" loading="lazy" decoding="async"%s>' % (e(a["image"]), e(a["image_alt"]), img_pos(a))) if a["image"] else ""
     return (
         '<article class="post-card item" data-axes="%s">\n'
         '  <a class="post-card__link" href="journal/%s.html">\n'
@@ -1015,8 +1021,8 @@ def article_html(a, arts, t, lang):
     related += [b for b in arts if b["slug"] != a["slug"] and b not in related]
     figure = ""
     if a["image"]:
-        figure = ('<figure class="plate plate--short reveal reveal--scale"><img src="%s" alt="%s" width="1600" height="1000" loading="eager" decoding="async">%s</figure>'
-                  % (e(a["image"]), e(a["image_alt"]), ""))
+        figure = ('<figure class="plate plate--short reveal reveal--scale"><img src="%s" alt="%s" width="1600" height="1000" loading="eager" decoding="async"%s></figure>'
+                  % (e(a["image"]), e(a["image_alt"]), img_pos(a)))
     cta_url = a["cta_url"] or "echange-decouverte.html"
     cta_label = a["cta_label"] or t["call"]
     cta_text = a["cta_text"] or t["journal_cta_default"]

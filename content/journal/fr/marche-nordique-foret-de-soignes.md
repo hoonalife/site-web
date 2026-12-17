@@ -4,6 +4,7 @@ description: La marche nordique met tout le corps en mouvement et la forêt offr
 date: 2026-10-12
 axes: [mouvement, systeme-nerveux]
 image: assets/img/chemin-prevenir.webp
+image_position: "center 70%"
 image_alt: Un groupe en marche nordique sous les arbres du parc de Tervuren
 image_caption: Marche nordique · parc de Tervuren
 author: L'équipe hoona

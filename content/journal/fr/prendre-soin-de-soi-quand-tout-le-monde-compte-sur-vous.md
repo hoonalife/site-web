@@ -4,6 +4,7 @@ description: Vous êtes la personne sur qui les autres s'appuient et vous passez
 date: 2026-11-04
 axes: [psycho-emotionnel, systeme-nerveux, sens]
 image: assets/img/olivia.webp
+image_position: "center 20%"
 image_alt: Olivia De Stoop, fondatrice de hoona, assise sur un tronc dans la forêt de Soignes
 image_caption: La forêt de Soignes · hoona
 author: L'équipe hoona

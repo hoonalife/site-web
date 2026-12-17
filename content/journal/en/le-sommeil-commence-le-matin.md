@@ -4,6 +4,7 @@ description: Clocks going back, screens late at night, broken nights. Before loo
 date: 2026-11-02
 axes: [sommeil, systeme-nerveux]
 image: assets/img/sejour-chambre.webp
+image_position: "center 60%"
 image_alt: A room in the hoona guesthouse, oak bed and garden light
 image_caption: The guesthouse · Tervuren
 author: The hoona team

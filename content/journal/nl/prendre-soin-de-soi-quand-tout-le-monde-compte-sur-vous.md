@@ -4,6 +4,7 @@ description: Jij bent de persoon op wie de anderen steunen, en jij komt als laat
 date: 2026-11-04
 axes: [psycho-emotionnel, systeme-nerveux, sens]
 image: assets/img/olivia.webp
+image_position: "center 20%"
 image_alt: Olivia De Stoop, oprichtster van hoona, op een boomstam in het Zoniënwoud
 image_caption: Het Zoniënwoud · hoona
 author: Het hoona-team

@@ -4,6 +4,7 @@ description: Nordic walking zet het hele lichaam in beweging en het bos biedt ee
 date: 2026-10-12
 axes: [mouvement, systeme-nerveux]
 image: assets/img/chemin-prevenir.webp
+image_position: "center 70%"
 image_alt: Een groep nordic walkers onder de bomen van het park van Tervuren
 image_caption: Nordic walking · park van Tervuren
 author: Het hoona-team

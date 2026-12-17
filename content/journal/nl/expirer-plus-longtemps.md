@@ -4,6 +4,7 @@ description: Een uitademing die langer duurt dan de inademing kan het zenuwstels
 date: 2026-10-26
 axes: [systeme-nerveux, psycho-emotionnel]
 image: assets/img/chemin-nerveux.webp
+image_position: "center 45%"
 image_alt: Een deelneemster ademt met gesloten ogen onder het houten gebinte van de dome
 image_caption: De dome · hoona
 author: Het hoona-team

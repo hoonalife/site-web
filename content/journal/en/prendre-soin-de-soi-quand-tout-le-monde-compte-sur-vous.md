@@ -4,6 +4,7 @@ description: You are the person others lean on, and you come last. Changing that
 date: 2026-11-04
 axes: [psycho-emotionnel, systeme-nerveux, sens]
 image: assets/img/olivia.webp
+image_position: "center 20%"
 image_alt: Olivia De Stoop, founder of hoona, sitting on a trunk in the Sonian Forest
 image_caption: The Sonian Forest · hoona
 author: The hoona team

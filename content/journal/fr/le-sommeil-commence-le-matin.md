@@ -4,6 +4,7 @@ description: Changement d'heure, écrans tard le soir, nuits hachées : avant de
 date: 2026-11-02
 axes: [sommeil, systeme-nerveux]
 image: assets/img/sejour-chambre.webp
+image_position: "center 60%"
 image_alt: Une chambre de la maison d'hôtes hoona, lit en chêne et lumière du jardin
 image_caption: La maison d'hôtes · Tervuren
 author: L'équipe hoona
