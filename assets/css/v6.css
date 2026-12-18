@@ -1296,7 +1296,8 @@ html.has-lightbox { overflow: hidden; }
 @media (max-width: 59.99rem) {
   .space img[src*="espace-workshop-groupe"] { object-position: center 60%; }
   .space img[src*="dome-yoga"] { object-position: center 65%; }
-  .space img[src*="espace-consultation-bureau"] { object-position: center 35%; }
+  .space img[src*="espace-consultation-bureau"] { object-position: center 45%; }
+  .space img[src*="espace-soins-bain"] { object-position: center 70%; }
 }
 /* Bons cadeaux, 4 déc. 2026 : chaque carte porte ses actions. La carte « journée » reçoit deux boutons,
    la carte « montant libre » les trois montants ; le filet vient déjà de .offer__meta. */
@@ -1528,4 +1529,20 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
 @media (min-width: 56rem) {
   [data-page^="journal-"] .plate--short img,
   [data-page^="parcours-"] .plate--short img { height: min(72vh, 44rem); }
+}
+
+/* ---------- Pied de page mobile resserré, 18 déc. 2026 ---------- */
+/* Sur mobile : liens à 36 px de haut au lieu de 44 px, coordonnées sans espace entre elles, blocs plus proches,
+   « Les 7 axes » et « La maison d'hôtes » (deux ancres de pages déjà listées) masqués. */
+@media (max-width: 55.99rem) {
+  .foot-meta { gap: var(--space-md); padding-block: var(--space-md) var(--space-lg); }
+  .foot-meta .foot-desk { display: none; }
+  .foot-meta nav:not(.social) > ul { gap: 0 0.75rem; }
+  .foot-meta nav:not(.social) > ul a { min-height: 2.25rem; }
+  .foot-meta .contact-lines { gap: 0; }
+  .foot-meta .contact-lines a, .foot-meta .contact-lines p { min-height: 2.25rem; margin: 0; }
+  .foot-meta .social { margin-top: var(--space-sm); }
+  .foot-meta .social__title { margin-bottom: var(--space-2xs); }
+  .foot-legal { gap: 0 var(--space-sm); }
+  .foot-legal a { min-height: 2rem; }
 }
