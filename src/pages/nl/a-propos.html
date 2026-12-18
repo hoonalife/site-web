@@ -149,9 +149,29 @@ nav: APROPOS
         <p><a class="link" href="assets/docs/hoona-charte-deontologique-avril-2025.pdf" target="_blank" rel="noopener">De code lezen <span class="ap-charte__meta">(pdf, april 2025)</span></a></p>
       </div>
     </div>
-    <figure class="team__figure reveal reveal--scale">
-      <img src="assets/img/equipe-marche.webp" alt="Het hoona-team wandelt in het park, onder de grote bomen" width="914" height="1600" loading="lazy" decoding="async" style="object-position:center 80%">
-    </figure>
+    <div class="team__figure team__carousel carousel reveal reveal--scale" data-carousel role="region" aria-roledescription="carrousel" aria-label="Het hoona-team in beeld">
+      <ul class="carousel__track" tabindex="0">
+        <li class="carousel__slide" role="group" aria-roledescription="dia" aria-label="1 van 4">
+          <img src="assets/img/equipe-maison.webp" alt="Het hele hoona-team, armen in de lucht, op het gazon voor het centrum" width="1181" height="886" loading="lazy" decoding="async">
+        </li>
+        <li class="carousel__slide" role="group" aria-roledescription="dia" aria-label="2 van 4">
+          <img src="assets/img/equipe-arbre.webp" alt="Het hoona-team samen aan de voet van een grote boom in het park" width="1181" height="886" loading="lazy" decoding="async">
+        </li>
+        <li class="carousel__slide" role="group" aria-roledescription="dia" aria-label="3 van 4">
+          <img src="assets/img/equipe-marche.webp" alt="Het hoona-team wandelt in het park" width="808" height="606" loading="lazy" decoding="async">
+        </li>
+        <li class="carousel__slide" role="group" aria-roledescription="dia" aria-label="4 van 4">
+          <img src="assets/img/equipe-duo.webp" alt="Twee leden van het hoona-team, glimlachend, in de bloemenweide van het park" width="1181" height="886" loading="lazy" decoding="async">
+        </li>
+      </ul>
+      <div class="carousel__bar">
+        <div class="carousel__nav">
+          <button type="button" class="carousel__prev" data-carousel-prev aria-label="Vorige foto"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button type="button" data-carousel-next aria-label="Volgende foto"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <p class="carousel__count" aria-live="polite" aria-atomic="true"><span class="visually-hidden">Foto </span><span data-carousel-current>1</span><span aria-hidden="true"> / </span><span class="visually-hidden"> van </span>4</p>
+      </div>
+    </div>
   </div>
 </section>
 

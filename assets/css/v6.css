@@ -1539,10 +1539,14 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
   .foot-meta .foot-desk { display: none; }
   .foot-meta nav:not(.social) > ul { gap: 0 0.75rem; }
   .foot-meta nav:not(.social) > ul a { min-height: 2.25rem; }
-  .foot-meta .contact-lines { gap: 0; }
-  .foot-meta .contact-lines a, .foot-meta .contact-lines p { min-height: 2.25rem; margin: 0; }
+  .foot-meta .contact-lines { gap: 0.3rem; }
+  .foot-meta .contact-lines a, .foot-meta .contact-lines p { min-height: 0; margin: 0; line-height: 1.4; }
   .foot-meta .social { margin-top: var(--space-sm); }
   .foot-meta .social__title { margin-bottom: var(--space-2xs); }
   .foot-legal { gap: 0 var(--space-sm); }
   .foot-legal a { min-height: 2rem; }
 }
+
+/* ---------- Équipe (a-propos) : carrousel de quatre photos au lieu d'une, 18 déc. 2026 ---------- */
+.team__carousel { min-width: 0; }
+.team__carousel .carousel__slide img { aspect-ratio: 4 / 3; border-radius: var(--radius-card); }

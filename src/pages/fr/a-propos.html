@@ -149,9 +149,29 @@ nav: APROPOS
         <p><a class="link" href="assets/docs/hoona-charte-deontologique-avril-2025.pdf" target="_blank" rel="noopener">Lire la charte <span class="ap-charte__meta">(PDF, avril 2025)</span></a></p>
       </div>
     </div>
-    <figure class="team__figure reveal reveal--scale">
-      <img src="assets/img/equipe-marche.webp" alt="L'équipe hoona marche dans le parc, sous les grands arbres" width="914" height="1600" loading="lazy" decoding="async" style="object-position:center 80%">
-    </figure>
+    <div class="team__figure team__carousel carousel reveal reveal--scale" data-carousel role="region" aria-roledescription="carrousel" aria-label="L'équipe hoona en images">
+      <ul class="carousel__track" tabindex="0">
+        <li class="carousel__slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 4">
+          <img src="assets/img/equipe-maison.webp" alt="Toute l'équipe hoona, bras levés, sur la pelouse devant le centre" width="1181" height="886" loading="lazy" decoding="async">
+        </li>
+        <li class="carousel__slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 4">
+          <img src="assets/img/equipe-arbre.webp" alt="L'équipe hoona réunie au pied d'un grand arbre du parc" width="1181" height="886" loading="lazy" decoding="async">
+        </li>
+        <li class="carousel__slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 4">
+          <img src="assets/img/equipe-marche.webp" alt="L'équipe hoona marche dans le parc" width="808" height="606" loading="lazy" decoding="async">
+        </li>
+        <li class="carousel__slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 4">
+          <img src="assets/img/equipe-duo.webp" alt="Deux membres de l'équipe hoona, souriantes, dans la prairie fleurie du parc" width="1181" height="886" loading="lazy" decoding="async">
+        </li>
+      </ul>
+      <div class="carousel__bar">
+        <div class="carousel__nav">
+          <button type="button" class="carousel__prev" data-carousel-prev aria-label="Photo précédente"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button type="button" data-carousel-next aria-label="Photo suivante"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <p class="carousel__count" aria-live="polite" aria-atomic="true"><span class="visually-hidden">Photo </span><span data-carousel-current>1</span><span aria-hidden="true"> / </span><span class="visually-hidden"> sur </span>4</p>
+      </div>
+    </div>
   </div>
 </section>
 
