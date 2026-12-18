@@ -8,15 +8,19 @@
 /nl	301	/nl/
 /en/	200	-
 # Adresses sans .html (URL propres) et barre finale
-/fr/soins	200	-
+/fr/seances-et-accompagnements	200	-
+/fr/soins	301	/fr/seances-et-accompagnements
+/fr/soins.html	301	/fr/seances-et-accompagnements
+/fr/soins?utm_source=test	301	/fr/seances-et-accompagnements?utm_source=test
 /en/journal	200	-
 /fr/journal/	301	/fr/journal
 /fr/journal/la-premiere-detox	200	-
-/fr/soins/	301	/fr/soins
+/fr/soins/	301	/fr/seances-et-accompagnements
+/fr/seances-et-accompagnements/	301	/fr/seances-et-accompagnements
 /fr/parcours-epuisement	200	-
 /fr/chemin-epuisement.html	301	/fr/parcours-epuisement
 # Casse, accents encodés, paramètres conservés
-/fr/Soins-Consultations	301	/fr/soins
+/fr/Soins-Consultations	301	/fr/seances-et-accompagnements
 /fr/sejours-experiences/	301	/fr/sejours
 /fr/sejours-experiences?utm_source=test&gclid=1	301	/fr/sejours?utm_source=test&gclid=1
 /fr/politique-de-confidentialit%c3%a9	301	/fr/confidentialite

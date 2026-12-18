@@ -149,7 +149,7 @@ RewriteRule ^sites/default/ - [G,NC]
 
 # 6a. Français (crawl du 20 nov., par trafic décroissant)
 RewriteRule ^fr/sejours-experiences/?$ https://%{HTTP_HOST}/fr/sejours [R=301,L,NC]
-RewriteRule ^fr/soins-consultations/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/soins-consultations/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^fr/lapproche-hoona/?$ https://%{HTTP_HOST}/fr/approche [R=301,L,NC]
 RewriteRule ^fr/a-propos-de-hoona/?$ https://%{HTTP_HOST}/fr/a-propos [R=301,L,NC]
 RewriteRule ^fr/workshop/?$ https://%{HTTP_HOST}/fr/journees [R=301,L,NC]
@@ -158,7 +158,7 @@ RewriteRule ^fr/a-propos/?$ https://%{HTTP_HOST}/fr/a-propos [R=301,L,NC]
 RewriteRule ^fr/bilan-hoona/?$ https://%{HTTP_HOST}/fr/consultation [R=301,L,NC]
 RewriteRule ^fr/bon-cadeau-hoona(_[12])?/?$ https://%{HTTP_HOST}/fr/bon-cadeau [R=301,L,NC]
 RewriteRule ^fr/comment-arriver-chez-hoona/?$ https://%{HTTP_HOST}/fr/contact [R=301,L,NC]
-RewriteRule ^fr/consultations/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/consultations/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^fr/feedback/?$ https://%{HTTP_HOST}/fr/contact [R=301,L,NC]
 RewriteRule ^fr/groupes/?$ https://%{HTTP_HOST}/fr/sessions [R=301,L,NC]
 RewriteRule ^fr/homepage2?/?$ https://%{HTTP_HOST}/fr/ [R=301,L,NC]
@@ -167,14 +167,14 @@ RewriteRule ^fr/retraite-immersive(-test-quentin)?/?$ https://%{HTTP_HOST}/fr/se
 RewriteRule ^fr/retraites/?$ https://%{HTTP_HOST}/fr/sejours [R=301,L,NC]
 RewriteRule ^fr/yoga2?/?$ https://%{HTTP_HOST}/fr/sessions [R=301,L,NC]
 # Complément du 28 nov. (anciennes redirections et alias Drupal à préfixe fr)
-RewriteRule ^fr/services/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/services/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^fr/cours/?$ https://%{HTTP_HOST}/fr/sessions [R=301,L,NC]
 RewriteRule ^fr/about/?$ https://%{HTTP_HOST}/fr/a-propos [R=301,L,NC]
 RewriteRule ^fr/propos/?$ https://%{HTTP_HOST}/fr/a-propos [R=301,L,NC]
 RewriteRule ^fr/accueil-new/?$ https://%{HTTP_HOST}/fr/ [R=301,L,NC]
 RewriteRule ^fr/one-day/?$ https://%{HTTP_HOST}/fr/journees [R=301,L,NC]
 RewriteRule ^fr/half-days/?$ https://%{HTTP_HOST}/fr/journees [R=301,L,NC]
-RewriteRule ^fr/contre-indications-0/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/contre-indications-0/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^fr/hoona-approach(/team)?/?$ https://%{HTTP_HOST}/fr/approche [R=301,L,NC]
 
 # 6b. Anglais (crawl du 20 nov.)
@@ -216,7 +216,7 @@ RewriteRule ^en/lapproche-hoona/?$ https://%{HTTP_HOST}/en/approach [R=301,L,NC]
 
 # 6c. Liens courts sans préfixe de langue (imprimés, annonces, réseaux : à reprendre à l'identique)
 RewriteRule ^sejours(-experiences)?/?$ https://%{HTTP_HOST}/fr/sejours [R=301,L,NC]
-RewriteRule ^(soins|accompagnements|services|soins-consultations)/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^(soins|accompagnements|services|soins-consultations)/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^(sessions|cours)/?$ https://%{HTTP_HOST}/fr/sessions [R=301,L,NC]
 RewriteRule ^bon-cadeau(-hoona_2)?/?$ https://%{HTTP_HOST}/fr/bon-cadeau [R=301,L,NC]
 RewriteRule ^gift-voucher_2/?$ https://%{HTTP_HOST}/fr/bon-cadeau [R=301,L,NC]
@@ -257,7 +257,7 @@ RewriteRule ^fr/termes-et-conditions/?$ https://%{HTTP_HOST}/fr/conditions-gener
 #     les autres par la règle générale (deux sauts : /fr/fr/x → /fr/x → cible).
 RewriteRule ^fr/fr/(lapproche-hoona)/?$ https://%{HTTP_HOST}/fr/approche [R=301,L,NC]
 RewriteRule ^fr/fr/(half-days)/?$ https://%{HTTP_HOST}/fr/journees [R=301,L,NC]
-RewriteRule ^fr/fr/(contre-indications-0|soins-consultations)/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/fr/(contre-indications-0|soins-consultations)/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^fr/fr/(propos)/?$ https://%{HTTP_HOST}/fr/a-propos [R=301,L,NC]
 RewriteRule ^fr/fr/(sejours-experiences)/?$ https://%{HTTP_HOST}/fr/sejours [R=301,L,NC]
 RewriteRule ^(fr|en)/(fr|en)/(.+)$ https://%{HTTP_HOST}/$1/$3 [R=301,L,NC]
@@ -291,9 +291,9 @@ RewriteRule ^node/52/?$ https://%{HTTP_HOST}/fr/conditions-generales [R=301,L,NC
 RewriteRule ^fr/node/53/?$ https://%{HTTP_HOST}/fr/non-responsabilite [R=301,L,NC]
 RewriteRule ^en/node/53/?$ https://%{HTTP_HOST}/en/disclaimer [R=301,L,NC]
 RewriteRule ^node/53/?$ https://%{HTTP_HOST}/fr/non-responsabilite [R=301,L,NC]
-RewriteRule ^fr/node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^en/node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/en/sessions-and-guidance [R=301,L,NC]
-RewriteRule ^node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^node/(26|35|50|74|77)/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^fr/node/(39|40|41|42|43|51|66)/?$ https://%{HTTP_HOST}/fr/sessions [R=301,L,NC]
 RewriteRule ^en/node/(39|40|41|42|43|51|66)/?$ https://%{HTTP_HOST}/en/group-sessions [R=301,L,NC]
 RewriteRule ^node/(39|40|41|42|43|51|66)/?$ https://%{HTTP_HOST}/fr/sessions [R=301,L,NC]
@@ -314,11 +314,12 @@ RewriteRule ^feed/?$ https://%{HTTP_HOST}/fr/journal.xml [R=301,L,NC]
 RewriteRule ^fr/chemin-(epuisement|digestif|ressourcer|prevenir)(\.html)?/?$ https://%{HTTP_HOST}/fr/parcours-$1 [R=301,L,NC]
 
 # 6i. Fiche Papimi suspendue (V9, 4 déc. 2026 ; repris du .htaccess du 4 déc.)
-RewriteRule ^fr/papimi(\.html)?/?$ https://%{HTTP_HOST}/fr/soins [R=301,L,NC]
+RewriteRule ^fr/papimi(\.html)?/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 
 # 6j. Adresses NL et EN traduites (10 déc. 2026) : BEGIN, bloc généré par deploy/redirections-slugs.py
 #    Ancien nom (repris des pages françaises) → nom traduit. Les ancres ne passent pas par le serveur :
 #    elles restent à la charge des liens du site, déjà réécrits par build.py.
+RewriteRule ^fr/soins(\.html)?/?$ https://%{HTTP_HOST}/fr/seances-et-accompagnements [R=301,L,NC]
 RewriteRule ^nl/a-propos(\.html)?/?$ https://%{HTTP_HOST}/nl/over-hoona [R=301,L,NC]
 RewriteRule ^nl/approche(\.html)?/?$ https://%{HTTP_HOST}/nl/aanpak [R=301,L,NC]
 RewriteRule ^nl/bon-cadeau(\.html)?/?$ https://%{HTTP_HOST}/nl/cadeaubonnen [R=301,L,NC]

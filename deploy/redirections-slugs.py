@@ -15,6 +15,9 @@
    c) ajoute à la section 6j une règle « ancien slug → nouveau slug » (avec ou sans .html, avec ou sans barre finale,
       sans tenir compte de la casse ; la chaîne de requête est conservée par Apache).
    Un ancien slug dont le nom actuel change encore doit rester dans la liste : on ajoute le nouveau slug à la suite.
+5. Français (18 déc. 2026) : slugs.json peut aussi renommer une page FR (« soins » → « seances-et-accompagnements ») ;
+   la langue « fr » suit les mêmes étapes (cibles réécrites, règle ancien nom → nouveau nom en section 6j).
+   Les cibles sont réécrites qu'elles aient ou non le .html (urls-propres.py les a déjà raccourcies).
 4. NEVER_ONLINE : pages NL et EN ajoutées au site après le 10 déc. 2026 (jamais en ligne sous leur nom français) :
    aucune redirection n'est générée pour elles.
 Ensuite : deploy/make-htaccess-bascule.sh puis deploy/genere-tests.py.
@@ -37,6 +40,7 @@ OLD_SLUGS = {
 }
 # Pages jamais en ligne en NL ou EN sous leur nom français (ajoutées le 12 déc. 2026) : pas de redirection.
 NEVER_ONLINE = {
+    "fr": set(),
     "nl": {"bain-de-gongs", "entreprises", "hoona-soutien", "merci-entreprise", "merci-sejour", "reserver-sejour",
            "conditions-generales", "confidentialite", "cookies", "non-responsabilite"},
     "en": {"bain-de-gongs", "entreprises", "hoona-soutien", "merci-entreprise", "merci-sejour", "reserver-sejour"},
@@ -44,12 +48,14 @@ NEVER_ONLINE = {
 
 text = PROD.read_text(encoding="utf-8")
 
-# 1. Cibles existantes vers les anciens noms.
-for lang in ("nl", "en"):
+LANGS = [l for l in ("fr", "nl", "en") if l in SLUGS]
+
+# 1. Cibles existantes vers les anciens noms (avec ou sans .html).
+for lang in LANGS:
     for old, new in SLUGS[lang]["pages"].items():
         if old != new:
-            text = text.replace("https://%%{HTTP_HOST}/%s/%s.html " % (lang, old),
-                                "https://%%{HTTP_HOST}/%s/%s.html " % (lang, new))
+            text = re.sub(r"(https://%%\{HTTP_HOST\}/%s/)%s(\.html)?(?=[ #?])" % (lang, re.escape(old)),
+                          lambda m: m.group(1) + new + (m.group(2) or ""), text)
 
 # 1 ter. Anciens slugs : cibles réécrites vers le slug actuel, garde-fous périmés retirés.
 for lang, table in OLD_SLUGS.items():
@@ -68,8 +74,9 @@ def split_node(m):
     en = SLUGS["en"]["pages"].get(page, page)
     if en == page:
         return m.group(0)
+    fr = SLUGS.get("fr", {}).get("pages", {}).get(page, page)
     return ("RewriteRule ^fr/node/%s https://%%{HTTP_HOST}/fr/%s.html %s\n"
-            "RewriteRule ^en/node/%s https://%%{HTTP_HOST}/en/%s.html %s" % (nodes, page, flags, nodes, en, flags))
+            "RewriteRule ^en/node/%s https://%%{HTTP_HOST}/en/%s.html %s" % (nodes, fr, flags, nodes, en, flags))
 
 
 text = re.sub(r"^RewriteRule \^\(fr\|en\)/node/(\S+) https://%\{HTTP_HOST\}/\$1/([a-z0-9-]+)\.html (\[[^\]]+\])$",
@@ -79,11 +86,11 @@ text = re.sub(r"^RewriteRule \^\(fr\|en\)/node/(\S+) https://%\{HTTP_HOST\}/\$1/
 lines = [BEGIN,
          "#    Ancien nom (repris des pages françaises) → nom traduit. Les ancres ne passent pas par le serveur :",
          "#    elles restent à la charge des liens du site, déjà réécrits par build.py."]
-for lang in ("nl", "en"):
+for lang in LANGS:
     for old, new in SLUGS[lang]["pages"].items():
         if old == new or old in NEVER_ONLINE[lang]:
             continue
-        for src in [old] + OLD_SLUGS[lang].get(old, []):
+        for src in [old] + OLD_SLUGS.get(lang, {}).get(old, []):
             lines.append("RewriteRule ^%s/%s(\\.html)?/?$ https://%%{HTTP_HOST}/%s/%s.html [R=301,L,NC]"
                          % (lang, re.escape(src).replace("\\-", "-").replace("\\/", "/"), lang, new))
     # Page du Journal renommée : sans .html, l'adresse tomberait sur le dossier des articles (barre ajoutée par Apache).

@@ -13,7 +13,7 @@ Ces fichiers ne sont pas copiés par `build.py` dans `dist/` : ils sont posés �
 | `test-redirections.sh` | Rejoue par curl les cas de `test-redirections.tsv` contre une adresse (`--netrc` par défaut, `-n` sans, `-H` en-têtes, `-q` échecs seulement). |
 | `test-redirections.tsv` | 557 cas : générés depuis `htaccess-prod` par `genere-tests.py`, puis les cas manuels. Ne pas éditer à la main. |
 | `test-cas-manuels.tsv` | Cas écrits à la main (racine, URL sans `.html`, accents, paramètres, 403, 404, 200, deux sauts). |
-| `redirections-slugs.py` | Génère la section 6j (anciens noms français → slugs NL et EN actuels) et réécrit les cibles de `htaccess-prod`. Table `OLD_SLUGS` : anciens slugs traduits déjà en ligne (`/nl/retreats` et `/en/retreats` → `immersieve-verblijven` et `immersive-stays`, 12 déc. 2026). Ordre : `redirections-slugs.py`, `urls-propres.py`, `make-htaccess-bascule.sh`, `genere-tests.py`. |
+| `redirections-slugs.py` | Génère la section 6j (anciens noms français → slugs NL et EN actuels, et depuis le 18 déc. 2026 pages FR renommées : `/fr/soins` → `/fr/seances-et-accompagnements`) et réécrit les cibles de `htaccess-prod`. Table `OLD_SLUGS` : anciens slugs traduits déjà en ligne (`/nl/retreats` et `/en/retreats` → `immersieve-verblijven` et `immersive-stays`, 12 déc. 2026). Ordre : `redirections-slugs.py`, `urls-propres.py`, `make-htaccess-bascule.sh`, `genere-tests.py`. |
 | `genere-tests.py` | Génère `test-redirections.tsv`. À relancer après toute modification de `htaccess-prod`. |
 
 ## Avant la bascule : test sur new.hoona.life (sur demande de Romuald seulement)

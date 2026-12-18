@@ -1,5 +1,11 @@
 {
   "_note": "10 déc. 2026 : noms d'adresses traduits pour les pages NL et EN. Les sources gardent les noms français (identifiants internes) ; build.py renomme les fichiers générés et réécrit les liens, hreflang, sitemap et index de recherche. Les anciennes adresses sont redirigées en 301 par deploy/htaccess-bascule (section générée par deploy/redirections-slugs.py). Les ancres listées dans « anchors » sont traduites aussi ; les ancres « journee-… » et « demi-… » de la page des journées prennent les préfixes de « anchor_prefixes ».",
+  "fr": {
+    "_note": "18 déc. 2026 : /fr/soins devient /fr/seances-et-accompagnements (nouveau wording : séances et accompagnements, plus de « soins »). 301 de l'ancienne adresse dans deploy/htaccess-prod (section 6j).",
+    "pages": {
+      "soins": "seances-et-accompagnements"
+    }
+  },
   "nl": {
     "pages": {
       "a-propos": "over-hoona",
