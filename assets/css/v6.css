@@ -1538,7 +1538,7 @@ ul.formule__list li::before { content: ""; position: absolute; left: 0.1rem; top
   .foot-meta { gap: var(--space-md); padding-block: var(--space-md) var(--space-lg); }
   .foot-meta .foot-desk { display: none; }
   .foot-meta nav:not(.social) > ul { gap: 0 0.75rem; }
-  .foot-meta nav:not(.social) > ul a { min-height: 2.25rem; }
+  .foot-meta nav:not(.social) > ul a { display: block; min-height: 0; padding-block: 0.45rem; }
   .foot-meta .contact-lines { gap: 0.3rem; }
   .foot-meta .contact-lines a, .foot-meta .contact-lines p { min-height: 0; margin: 0; line-height: 1.4; }
   .foot-meta .social { margin-top: var(--space-sm); }
